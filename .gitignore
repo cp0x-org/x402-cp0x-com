@@ -10,3 +10,8 @@ dist-ipfs
 .claude
 public/config.js
 .vite
+
+# facilitator discovery dumps (scripts/facilitators): raw + normalised are large, digests are committed
+data/facilitators/*/raw/
+data/facilitators/*/normalized/
+data/facilitators/*/download.log

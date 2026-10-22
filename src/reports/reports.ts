@@ -6,6 +6,10 @@
 
 import x402Bazaar20260708En from './content/x402-bazaar-2026-07-08.md?raw';
 import x402Bazaar20260708Ru from './content/x402-bazaar-2026-07-08.ru.md?raw';
+import x402Bazaar20261021En from './content/x402-bazaar-2026-10-21.md?raw';
+import x402Bazaar20261021Ru from './content/x402-bazaar-2026-10-21.ru.md?raw';
+import x402Facilitators20261021En from './content/x402-facilitators-2026-10-21.md?raw';
+import x402Facilitators20261021Ru from './content/x402-facilitators-2026-10-21.ru.md?raw';
 
 export type Lang = 'en' | 'ru';
 
@@ -35,6 +39,40 @@ export interface Report {
 }
 
 export const reports: Report[] = [
+  {
+    id: 'x402-facilitators-2026-10-21',
+    date: '2026-10-21',
+    defaultLang: 'en',
+    variants: {
+      en: {
+        title: 'x402 Discovery Beyond Coinbase',
+        blurb: 'Seven facilitator catalogs compared — 94,702 listings, 50,618 unique resources: who mirrors whom, which metrics are real.',
+        content: x402Facilitators20261021En,
+      },
+      ru: {
+        title: 'Discovery x402 за пределами Coinbase',
+        blurb: 'Сравнение каталогов семи фасилитаторов — 94 702 листинга, 50 618 уникальных ресурсов: кто кого зеркалит, какие метрики настоящие.',
+        content: x402Facilitators20261021Ru,
+      },
+    },
+  },
+  {
+    id: 'x402-bazaar-2026-10-21',
+    date: '2026-10-21',
+    defaultLang: 'en',
+    variants: {
+      en: {
+        title: 'The x402 Marketplace, Three Months Later',
+        blurb: 'Coinbase discovery catalog, October 2026 — 28,428 resources, compared with the July snapshot: churn, keep-alive economy, new demand.',
+        content: x402Bazaar20261021En,
+      },
+      ru: {
+        title: 'Рынок x402 три месяца спустя',
+        blurb: 'Discovery-каталог Coinbase, октябрь 2026 — 28 428 ресурсов в сравнении с июльским снимком: ротация, экономика keep-alive, новый спрос.',
+        content: x402Bazaar20261021Ru,
+      },
+    },
+  },
   {
     id: 'x402-bazaar-2026-07-08',
     date: '2026-07-08',

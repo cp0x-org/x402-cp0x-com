@@ -60,6 +60,14 @@ The interface expects an **x402-api** backend (see the parent `x402-api` repo, p
 - `GET /api/free/facilitators/{id}/resources` — a facilitator's discovery catalog (proxied)
 - `GET /api/free/facilitators/{id}/search` — semantic search across a facilitator
 
+## Facilitator snapshots & report pipeline
+
+- `scripts/facilitators/` — download every facilitator's discovery catalog, normalise and digest it
+  (`scripts/facilitators/run-all.sh <date> [<prev-date>]`); see its README.
+- `prompts/` — prompts for writing the reports from the digests with an AI coding agent.
+- `docs/facilitators-landscape.md` — which facilitators expose discovery, which need a key, which are down.
+- `data/facilitators/<date>/digest/` — committed digests; raw dumps are gitignored.
+
 ## Docker
 
 ```sh
