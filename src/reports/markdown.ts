@@ -27,8 +27,20 @@ export function slugify(text: string): string {
     .replace(/^-|-$/g, '');
 }
 
+// Wrap every table in a scroll container so a wide table scrolls on its own
+// instead of stretching the page (the cells themselves wrap normally).
+md.renderer.rules.table_open = () => '<div class="table-wrap"><table>';
+md.renderer.rules.table_close = () => '</table></div>';
+
+// A cell that is only a number / money / percentage / range must not wrap, so a
+// wide text column cannot push "15,517" onto two lines.
+const NUMERIC_CELL = /^[\s\d.,%$~×x+\-–—−/k<>≤≥()]*$/i;
+
 export function renderMarkdown(source: string): string {
-  return md.render(source);
+  return md.render(source).replace(/<td>([\s\S]*?)<\/td>/g, (cell, inner: string) => {
+    const text = inner.replace(/<[^>]+>/g, '').trim();
+    return text !== '' && NUMERIC_CELL.test(text) ? `<td class="num">${inner}</td>` : cell;
+  });
 }
 
 export interface TocEntry {
