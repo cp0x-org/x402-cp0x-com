@@ -135,6 +135,25 @@ const ADAPTERS = {
     };
   },
   openx402: (it, fac) => ({ ...baseRecord(it, fac, it.resource), extra: {} }),
+  goplausible: (it, fac) => {
+    const base = baseRecord(it, fac, it.resourceUrl ?? it.resource);
+    const di = it.discoveryInfo ?? {};
+    return {
+      ...base,
+      method: base.method ?? str(di.input?.method) ?? null,
+      type: base.type ?? str(di.input?.type) ?? null,
+      lastUpdated: iso(it.lastSeen) ?? base.lastUpdated,
+      callsTotal: num(it.settleCount),
+      lastCalledAt: iso(it.lastSeen),
+      hasInputSchema: Boolean(di.input) || base.hasInputSchema,
+      extra: { merchantId: str(it.merchantId), firstSeen: iso(it.firstSeen), lastSeen: iso(it.lastSeen), mimeType: str(it.mimeType), hasOutputExample: Boolean(di.output?.example) },
+    };
+  },
+  p2flux: (it, fac) => {
+    const md = it.metadata ?? {};
+    const base = baseRecord(it, fac, it.resource, { serviceName: md.siteName, description: md.title });
+    return { ...base, extra: { site: str(md.site), title: str(md.title) } };
+  },
   openfacilitator: (it, fac) => {
     const pr = it.paymentRequirements ?? {};
     const ts = it.trustScore ?? {};

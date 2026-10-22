@@ -211,6 +211,15 @@ function extras(id, rows) {
       };
     case 'openfacilitator':
       return { successRate: histogram(rows.map((r) => r.extra?.successRate).filter((v) => v != null), [0, 50, 90, 99, 100.1]) };
+    case 'goplausible':
+      return {
+        firstSeen: ageBuckets(rows.map((r) => r.extra?.firstSeen)),
+        lastSeen: ageBuckets(rows.map((r) => r.extra?.lastSeen)),
+        merchants: new Set(rows.map((r) => r.extra?.merchantId).filter(Boolean)).size,
+        withOutputExample: rows.filter((r) => r.extra?.hasOutputExample).length,
+      };
+    case 'p2flux':
+      return { site: countBy(rows, (r) => r.extra?.site ?? '(none)') };
     case 'payai':
       return { withToolName: rows.filter((r) => r.extra?.toolName).length, mimeType: ex('mimeType') };
     default:

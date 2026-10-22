@@ -1,7 +1,7 @@
 # Facilitator discovery snapshots
 
 Zero-dependency Node scripts that download every x402 facilitator's Bazaar
-discovery catalog, normalise the seven different response shapes into one
+discovery catalog, normalise the nine different response shapes into one
 schema and build digests small enough to hand to an LLM.
 
 ```

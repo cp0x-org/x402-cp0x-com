@@ -1,5 +1,5 @@
 {
-  "_comment": "Registry of x402 facilitators with a Bazaar discovery endpoint. Verified 2026-10-21. pageSize = largest `limit` the facilitator honours; pagination: 'offset' (limit/offset + pagination.total) or 'none' (single request). auth: what is needed to call discovery (null = public). See docs/facilitators-landscape.md for the ones without discovery.",
+  "_comment": "Registry of x402 facilitators with a Bazaar discovery endpoint. Verified 2026-10-21 (goplausible, p2flux added 2026-10-22). pageSize = largest `limit` the facilitator honours; pagination: 'offset' (limit/offset + pagination.total) or 'none' (single request). auth: what is needed to call discovery (null = public). See docs/facilitators-landscape.md for the ones without discovery.",
   "facilitators": [
     {
       "id": "coinbase-cdp",
@@ -78,13 +78,75 @@
       "auth": null,
       "itemsKey": "resources",
       "notes": "Legacy shape: {success, resources[], cachedAt, ttlSeconds}; 100 items, no pagination; url/name/paymentRequirements/trustScore{calls,lastCalled,valueProcessed}."
+    },
+    {
+      "id": "goplausible",
+      "name": "GoPlausible",
+      "url": "https://facilitator.goplausible.xyz",
+      "pageSize": 1000,
+      "pagination": "offset",
+      "search": false,
+      "auth": null,
+      "itemsKey": "items",
+      "notes": "Algorand-centric (USDC ASA 31566704); also Base/Solana. Uses `resourceUrl`; per-item settleCount (lifetime), firstSeen, lastSeen, merchantId, discoveryInfo{input,output}. `includeTestnets=true` accepted but total is the same. /discovery/search 404. Added 2026-10-22 — previously believed to be reachable only via ThirdWeb."
+    },
+    {
+      "id": "p2flux",
+      "name": "P2Flux",
+      "url": "https://api.p2flux.com/x402",
+      "pageSize": 100,
+      "pagination": "offset",
+      "search": false,
+      "auth": null,
+      "itemsKey": "items",
+      "notes": "Paid web content (WordPress posts) and a few APIs; limit > 100 → INVALID_REQUEST. metadata.{title,site,siteName}. Test env api-test.p2flux.com (eip155:84532). Added 2026-10-22."
     }
   ],
   "needsKeyOrDown": [
-    { "id": "aurracloud", "name": "AurraCloud", "url": "https://x402-facilitator.aurracloud.com", "auth": "api key in URL path (/api/v1/<key>)", "status": "DNS does not resolve (2026-10-21)" },
-    { "id": "questflow", "name": "Questflow", "url": "https://facilitator.questflow.ai", "auth": "Bearer token", "status": "/discovery/resources returns the web app HTML without a token (2026-10-21)" },
-    { "id": "kamiyo", "name": "KAMIYO", "url": "https://kamiyo.ai/api/v1/x402", "auth": "unknown", "status": "HTTP 503 (2026-10-21)" },
-    { "id": "x402scan-auto", "name": "x402scan Auto (load-balancing proxy)", "url": "https://facilitators.x402scan.com", "auth": null, "status": "HTTP 504 (2026-10-21)" },
-    { "id": "near-x402", "name": "NEAR x402 (mikedotexe)", "url": "https://x402.mikedotexe.com", "auth": null, "status": "discovery works but catalog is empty (total 0)" }
+    {
+      "id": "aurracloud",
+      "name": "AurraCloud",
+      "url": "https://x402-facilitator.aurracloud.com",
+      "auth": "api key in URL path (/api/v1/<key>)",
+      "status": "DNS does not resolve (2026-10-21)"
+    },
+    {
+      "id": "questflow",
+      "name": "Questflow",
+      "url": "https://facilitator.questflow.ai",
+      "auth": "Bearer token",
+      "status": "/discovery/resources 302 → questflow.ai home page without a token (2026-10-22)"
+    },
+    {
+      "id": "kamiyo",
+      "name": "KAMIYO",
+      "url": "https://kamiyo.ai/api/v1/x402",
+      "auth": "unknown",
+      "status": "HTTP 503 \"Service Suspended\" (2026-10-22)"
+    },
+    {
+      "id": "x402scan-auto",
+      "name": "x402scan Auto (load-balancing proxy)",
+      "url": "https://facilitators.x402scan.com",
+      "auth": null,
+      "status": "HTTP 504 \"Service Deprecated\" — shut down (2026-10-22)"
+    },
+    {
+      "id": "near-x402",
+      "name": "NEAR x402 (mikedotexe)",
+      "url": "https://x402.mikedotexe.com",
+      "auth": null,
+      "status": "discovery works but catalog is empty (total 0)"
+    }
+  ],
+  "ownCatalogNotBazaar": [
+    {
+      "id": "fluxa",
+      "name": "FluxA",
+      "facilitatorUrl": "https://facilitator.fluxapay.xyz",
+      "catalogUrl": "https://monetize.fluxapay.xyz/api/discover?type=api&limit=500&offset=0",
+      "auth": null,
+      "notes": "Facilitator exposes /supported, /verify, /settle (no key) but no /discovery. Own marketplace catalog in a non-Bazaar shape: 472 items (slug, name, description, tags, priceUsd{min,max}, source=fluxa, urls.access via router.fluxapay.xyz); `search=` also returns curated external items with source=bazaar. No activity metrics. Wallet API (walletapi.fluxapay.xyz) needs a JWT; the catalog does not. 2026-10-22."
+    }
   ]
 }
