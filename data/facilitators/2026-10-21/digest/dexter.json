@@ -1,0 +1,810 @@
+{
+ "facilitator": "dexter",
+ "date": "2026-10-21",
+ "total": 3177,
+ "uniqueResources": 3177,
+ "duplicates": 0,
+ "uniqueHosts": 536,
+ "hasActivityMetrics": false,
+ "x402Version": {
+  "2": 3177
+ },
+ "type": {
+  "http": 3177
+ },
+ "method": {
+  "GET": 1979,
+  "POST": 1198
+ },
+ "scheme": {
+  "exact": 3175,
+  "upto": 2
+ },
+ "networks": [
+  {
+   "network": "eip155:8453",
+   "name": "Base",
+   "count": 3023
+  },
+  {
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "name": "Solana",
+   "count": 1464
+  },
+  {
+   "network": "eip155:137",
+   "name": "Polygon",
+   "count": 568
+  },
+  {
+   "network": "eip155:42161",
+   "name": "Arbitrum",
+   "count": 495
+  },
+  {
+   "network": "eip155:143",
+   "name": "Monad",
+   "count": 481
+  },
+  {
+   "network": "eip155:4663",
+   "name": "Chain 4663",
+   "count": 429
+  },
+  {
+   "network": "eip155:43114",
+   "name": "Avalanche",
+   "count": 427
+  },
+  {
+   "network": "eip155:10",
+   "name": "Optimism",
+   "count": 412
+  },
+  {
+   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
+   "name": "Algorand",
+   "count": 274
+  },
+  {
+   "network": "eip155:1329",
+   "name": "Sei",
+   "count": 260
+  },
+  {
+   "network": "eip155:42220",
+   "name": "Celo",
+   "count": 257
+  },
+  {
+   "network": "stellar:pubnet",
+   "name": "Stellar",
+   "count": 252
+  },
+  {
+   "network": "eip155:56",
+   "name": "BNB Chain",
+   "count": 182
+  },
+  {
+   "network": "eip155:480",
+   "name": "Chain 480",
+   "count": 181
+  },
+  {
+   "network": "eip155:1187947933",
+   "name": "Chain 1187947933",
+   "count": 167
+  }
+ ],
+ "multiNetworkListings": 1336,
+ "assets": [
+  [
+   "USD Coin",
+   2773
+  ],
+  [
+   "USDC",
+   336
+  ],
+  [
+   "USD",
+   54
+  ],
+  [
+   "GatewayWalletBatched",
+   7
+  ],
+  [
+   "Palmyr",
+   3
+  ],
+  [
+   "x402-label-service",
+   3
+  ],
+  [
+   "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+   1
+  ]
+ ],
+ "price": {
+  "withPrice": 3173,
+  "free": 10,
+  "buckets": {
+   "<$0.001": 3,
+   "$0.001–0.01": 1073,
+   "$0.01–0.1": 1725,
+   "$0.1–1": 294,
+   "$1–10": 14,
+   "≥$10": 54
+  },
+  "median": 0.014,
+  "p90": 0.1,
+  "max": 100,
+  "topPrices": [
+   {
+    "resource": "https://applestore.x402.fi/store/buy/app-store-itunes-100",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://celebritycruises.x402.fi/store/buy/celebrity-cruises-100",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://autoparts.x402.fi/store/buy/advance-auto-parts-100",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://adidas.x402.fi/store/buy/adidas-100",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://xbox.x402.fi/store/buy/xbox-100",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://columbiasportswear.x402.fi/store/buy/columbia-sportswear-100",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://homegoods.x402.fi/store/buy/homegoods-100",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://amazon.x402.fi/store/buy/amazon-100",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://chicos.x402.fi/store/buy/chico-s-100",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://cratebarrel.x402.fi/store/buy/crate-barrel-100",
+    "priceUsd": 100,
+    "calls30d": null
+   }
+  ]
+ },
+ "freshness": {
+  "lastUpdated": {
+   "≤1d": 2058,
+   "1–7d": 1065,
+   "7–30d": 0,
+   "30–90d": 54,
+   ">90d": 0,
+   "none": 0
+  },
+  "lastUpdatedRange": {
+   "min": "2026-08-27T22:23:49.425Z",
+   "max": "2026-10-21T19:38:18.945Z"
+  }
+ },
+ "listing": {
+  "withDescription": 3177,
+  "medianDescriptionLength": 66,
+  "descriptionOver300": 1,
+  "withTags": 0,
+  "withServiceName": 3173,
+  "withBazaarExtension": 0,
+  "withInputSchema": 1293
+ },
+ "topHostsByCount": [
+  {
+   "host": "www.apinow.fun",
+   "listings": 487,
+   "metric": 487,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.03
+  },
+  {
+   "host": "agent402.tools",
+   "listings": 254,
+   "metric": 254,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.002
+  },
+  {
+   "host": "api.x402gle.com",
+   "listings": 137,
+   "metric": 137,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.05
+  },
+  {
+   "host": "payai.agentstools.dev",
+   "listings": 125,
+   "metric": 125,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "api.myceliasignal.com",
+   "listings": 88,
+   "metric": 88,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "data.greeneris.io",
+   "listings": 61,
+   "metric": 61,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.003
+  },
+  {
+   "host": "2s.io",
+   "listings": 50,
+   "metric": 50,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.0018
+  },
+  {
+   "host": "twitter.surf.cascade.fyi",
+   "listings": 49,
+   "metric": 49,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.004
+  },
+  {
+   "host": "mpp.hyreagent.fun",
+   "listings": 47,
+   "metric": 47,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.15
+  },
+  {
+   "host": "alpha.palmvox.com",
+   "listings": 36,
+   "metric": 36,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.005
+  },
+  {
+   "host": "api.interzoid.com",
+   "listings": 35,
+   "metric": 35,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.25
+  },
+  {
+   "host": "netintel.dev",
+   "listings": 31,
+   "metric": 31,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.03
+  },
+  {
+   "host": "x402stock.xyz",
+   "listings": 25,
+   "metric": 25,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "store.agentexchange.work",
+   "listings": 24,
+   "metric": 24,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "api.the402.ai",
+   "listings": 24,
+   "metric": 24,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.001
+  },
+  {
+   "host": "stablecrypto.dev",
+   "listings": 23,
+   "metric": 23,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "x402.ottoai.services",
+   "listings": 22,
+   "metric": 22,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.001
+  },
+  {
+   "host": "blockrun.ai",
+   "listings": 21,
+   "metric": 21,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.0085
+  },
+  {
+   "host": "api.syraa.fun",
+   "listings": 20,
+   "metric": 20,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.005
+  },
+  {
+   "host": "api.seerium.xyz",
+   "listings": 20,
+   "metric": 20,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.006
+  },
+  {
+   "host": "relay402.georgespring.workers.dev",
+   "listings": 19,
+   "metric": 19,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.015
+  },
+  {
+   "host": "pro-api.coingecko.com",
+   "listings": 18,
+   "metric": 18,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "api.xona-agent.com",
+   "listings": 18,
+   "metric": 18,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.08
+  },
+  {
+   "host": "social.gedx402.com",
+   "listings": 18,
+   "metric": 18,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.014
+  },
+  {
+   "host": "quartermaster.surewhynot.app",
+   "listings": 17,
+   "metric": 17,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.001
+  },
+  {
+   "host": "gateway.spraay.app",
+   "listings": 17,
+   "metric": 17,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.005
+  },
+  {
+   "host": "fanfare-api.fly.dev",
+   "listings": 17,
+   "metric": 17,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.001
+  },
+  {
+   "host": "blockrun-web-vbsbhh7lea-uc.a.run.app",
+   "listings": 17,
+   "metric": 17,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.001
+  },
+  {
+   "host": "underground.substratesymposium.com",
+   "listings": 16,
+   "metric": 16,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "api.invoket.com",
+   "listings": 16,
+   "metric": 16,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  }
+ ],
+ "categories": {
+  "segment": "all listings",
+  "total": 3177,
+  "buckets": [
+   {
+    "category": "Other / unclassified",
+    "resources": 1576,
+    "hosts": 325,
+    "leaders": [
+     "www.apinow.fun",
+     "agent402.tools",
+     "payai.agentstools.dev"
+    ]
+   },
+   {
+    "category": "Crypto / DeFi data",
+    "resources": 720,
+    "hosts": 188,
+    "leaders": [
+     "api.x402gle.com",
+     "agent402.tools",
+     "mpp.hyreagent.fun"
+    ]
+   },
+   {
+    "category": "Trading signals",
+    "resources": 260,
+    "hosts": 97,
+    "leaders": [
+     "alpha.palmvox.com",
+     "api.myceliasignal.com",
+     "api.x402gle.com"
+    ]
+   },
+   {
+    "category": "Utilities (weather, geo, conversion)",
+    "resources": 135,
+    "hosts": 56,
+    "leaders": [
+     "agent402.tools",
+     "data.greeneris.io",
+     "aviationapis.com"
+    ]
+   },
+   {
+    "category": "Web & social search / scraping",
+    "resources": 108,
+    "hosts": 31,
+    "leaders": [
+     "twitter.surf.cascade.fyi",
+     "social.gedx402.com",
+     "stableenrich.dev"
+    ]
+   },
+   {
+    "category": "Identity & verification",
+    "resources": 83,
+    "hosts": 37,
+    "leaders": [
+     "api.x402gle.com",
+     "payai.agentstools.dev",
+     "www.apinow.fun"
+    ]
+   },
+   {
+    "category": "News & information",
+    "resources": 64,
+    "hosts": 38,
+    "leaders": [
+     "www.apinow.fun",
+     "api.printmoneylab.com",
+     "v402pay.onvoyage.ai"
+    ]
+   },
+   {
+    "category": "AI inference & generation",
+    "resources": 61,
+    "hosts": 20,
+    "leaders": [
+     "www.apinow.fun",
+     "api.xona-agent.com",
+     "agent402.tools"
+    ]
+   },
+   {
+    "category": "Developer tools / infra",
+    "resources": 53,
+    "hosts": 40,
+    "leaders": [
+     "www.apinow.fun",
+     "agent402.tools",
+     "payai.agentstools.dev"
+    ]
+   },
+   {
+    "category": "Finance / stocks",
+    "resources": 50,
+    "hosts": 12,
+    "leaders": [
+     "blockrun-web-vbsbhh7lea-uc.a.run.app",
+     "x402stock.xyz",
+     "api.tickersfeed.net"
+    ]
+   },
+   {
+    "category": "Agent email / communications",
+    "resources": 42,
+    "hosts": 23,
+    "leaders": [
+     "agent402.tools",
+     "www.apinow.fun",
+     "relay402.georgespring.workers.dev"
+    ]
+   },
+   {
+    "category": "People / company enrichment",
+    "resources": 25,
+    "hosts": 15,
+    "leaders": [
+     "data.greeneris.io",
+     "stableenrich.dev",
+     "api.qonoro.ai"
+    ]
+   }
+  ]
+ },
+ "extras": {
+  "tier": {
+   "verified": 3173,
+   "own": 4
+  },
+  "verificationStatus": {
+   "pass": 2595,
+   "fail": 547,
+   "inconclusive": 31,
+   "(none)": 4
+  },
+  "category": {
+   "Data": 906,
+   "DeFi": 122,
+   "Analytics": 717,
+   "Tools": 460,
+   "Infrastructure": 97,
+   "AI": 593,
+   "Trading": 113,
+   "Social": 93,
+   "tools": 2,
+   "Other": 61,
+   "data": 5,
+   "ai": 3,
+   "social": 1,
+   "(none)": 4
+  },
+  "qualityScore": {
+   "0–50": 0,
+   "50–70": 313,
+   "70–80": 409,
+   "80–90": 975,
+   "90–95": 1076,
+   "95–101": 400
+  }
+ },
+ "samples": {
+  "activeDescriptions": [
+   {
+    "resource": "https://pro-api.coingecko.com/api/v3/x402/onchain/simple/networks/base/token_price/0x4200000000000000000000000000000000000006,0x940181a94a35a4569e4529a3cdfb74e38fd98631,0x9b5e262cf9bb04869ab40b19af91d2dc85761722",
+    "host": "pro-api.coingecko.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "Base Token Price Lookup",
+    "description": "Fetches live prices for multiple Base network token contracts."
+   },
+   {
+    "resource": "https://proxy.suverse.io/v1/data/suverse-perp-open-interest",
+    "host": "proxy.suverse.io",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.1,
+    "lastCalledAt": null,
+    "serviceName": "Perp OI Feed",
+    "description": "Returns Suverse perpetual open interest data for trading and market analysis."
+   },
+   {
+    "resource": "https://market2000.xyz/macro_analog",
+    "host": "market2000.xyz",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "Macro Analog",
+    "description": "Returns macroeconomic analog signals and comparable market context data."
+   },
+   {
+    "resource": "https://telesint-api.onrender.com/intent",
+    "host": "telesint-api.onrender.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "Intent Insight API",
+    "description": "Analyzes user intent from text or activity signals."
+   },
+   {
+    "resource": "https://www.paylog.dev/api/v1/content/x402-implementation",
+    "host": "www.paylog.dev",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "x402 Implementation Guide",
+    "description": "Returns a paid article on 8 things that tripped up x402 implementation."
+   },
+   {
+    "resource": "https://ot-intel-api.onrender.com/ot/report",
+    "host": "ot-intel-api.onrender.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.25,
+    "lastCalledAt": null,
+    "serviceName": "OT Intel Report",
+    "description": "Returns an on-chain intelligence report for the requested target."
+   },
+   {
+    "resource": "https://fieldpulse.theaslangroupllc.com/api/soil-intel",
+    "host": "fieldpulse.theaslangroupllc.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.08,
+    "lastCalledAt": null,
+    "serviceName": "Soil Intel",
+    "description": "Returns soil intelligence data and insights for analysis and decision-making."
+   },
+   {
+    "resource": "https://x402.coinstats.app/insights/fear-and-greed",
+    "host": "x402.coinstats.app",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "Fear & Greed Insight",
+    "description": "Returns the current crypto fear and greed sentiment index and related insight data."
+   },
+   {
+    "resource": "https://api.invoket.com/legal/diff/batch",
+    "host": "api.invoket.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.015,
+    "lastCalledAt": null,
+    "serviceName": "Legal Diff Batch",
+    "description": "Compares legal documents in batch and returns their differences."
+   },
+   {
+    "resource": "https://twitter.surf.cascade.fyi/users/beincrypto",
+    "host": "twitter.surf.cascade.fyi",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "BeInCrypto Profile Feed",
+    "description": "Returns the BeInCrypto user profile data from X/Twitter."
+   },
+   {
+    "resource": "https://mpp.hyreagent.fun/trenches/token/3d1qHSAkQhoN7kN1C6tvpAArCkXWxwYdBng6taXCDM6u/verdict",
+    "host": "mpp.hyreagent.fun",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.15,
+    "lastCalledAt": null,
+    "serviceName": "Token Verdict AI",
+    "description": "Returns a full AI risk verdict for a Solana token using holders, snipers, dev history, and authority checks."
+   },
+   {
+    "resource": "https://agent402.tools/api/csv-to-md",
+    "host": "agent402.tools",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.002,
+    "lastCalledAt": null,
+    "serviceName": "CSV to Markdown",
+    "description": "Converts CSV files into clean Markdown tables."
+   },
+   {
+    "resource": "https://payai.agentstools.dev/notarize",
+    "host": "payai.agentstools.dev",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.008,
+    "lastCalledAt": null,
+    "serviceName": "NotaryPay",
+    "description": "Notarizes documents or data in exchange for a small crypto payment."
+   },
+   {
+    "resource": "https://www.apinow.fun/api/endpoints/ai-factory/paper_key_claim_extraction",
+    "host": "www.apinow.fun",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.03,
+    "lastCalledAt": null,
+    "serviceName": "Paper Key Claim Extractor",
+    "description": "Extracts key claims from research papers using AI."
+   },
+   {
+    "resource": "https://www.apinow.fun/api/endpoints/ai-factory/legal_statute_section_extractor",
+    "host": "www.apinow.fun",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.03,
+    "lastCalledAt": null,
+    "serviceName": "Statute Section Extractor",
+    "description": "Extracts section-level references from legal statutes and documents."
+   }
+  ],
+  "inactiveDescriptions": []
+ }
+}

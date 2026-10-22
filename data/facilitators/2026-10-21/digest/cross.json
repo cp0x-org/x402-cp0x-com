@@ -1,0 +1,568 @@
+{
+ "date": "2026-10-21",
+ "facilitators": [
+  "coinbase-cdp",
+  "dexter",
+  "openfacilitator",
+  "openx402",
+  "payai",
+  "thirdweb",
+  "ultravioletadao"
+ ],
+ "unionResources": 50618,
+ "unionHosts": 4065,
+ "perFacilitator": [
+  {
+   "facilitator": "coinbase-cdp",
+   "resources": 28428,
+   "hosts": 2711,
+   "uniqueResources": 341,
+   "uniqueHosts": 90,
+   "notInCoinbase": null
+  },
+  {
+   "facilitator": "dexter",
+   "resources": 3177,
+   "hosts": 536,
+   "uniqueResources": 29,
+   "uniqueHosts": 2,
+   "notInCoinbase": 1974
+  },
+  {
+   "facilitator": "openfacilitator",
+   "resources": 100,
+   "hosts": 22,
+   "uniqueResources": 57,
+   "uniqueHosts": 7,
+   "notInCoinbase": 91
+  },
+  {
+   "facilitator": "openx402",
+   "resources": 47,
+   "hosts": 3,
+   "uniqueResources": 47,
+   "uniqueHosts": 3,
+   "notInCoinbase": 47
+  },
+  {
+   "facilitator": "payai",
+   "resources": 21954,
+   "hosts": 1282,
+   "uniqueResources": 9792,
+   "uniqueHosts": 164,
+   "notInCoinbase": 17764
+  },
+  {
+   "facilitator": "thirdweb",
+   "resources": 39406,
+   "hosts": 3756,
+   "uniqueResources": 1734,
+   "uniqueHosts": 154,
+   "notInCoinbase": 11330
+  },
+  {
+   "facilitator": "ultravioletadao",
+   "resources": 1530,
+   "hosts": 107,
+   "uniqueResources": 935,
+   "uniqueHosts": 41,
+   "notInCoinbase": 1355
+  }
+ ],
+ "resourceOverlap": {
+  "coinbase-cdp": {
+   "coinbase-cdp": 28428,
+   "dexter": 1203,
+   "openfacilitator": 9,
+   "openx402": 0,
+   "payai": 4190,
+   "thirdweb": 28076,
+   "ultravioletadao": 175
+  },
+  "dexter": {
+   "coinbase-cdp": 1203,
+   "dexter": 3177,
+   "openfacilitator": 7,
+   "openx402": 0,
+   "payai": 620,
+   "thirdweb": 3137,
+   "ultravioletadao": 5
+  },
+  "openfacilitator": {
+   "coinbase-cdp": 9,
+   "dexter": 7,
+   "openfacilitator": 100,
+   "openx402": 0,
+   "payai": 30,
+   "thirdweb": 43,
+   "ultravioletadao": 2
+  },
+  "openx402": {
+   "coinbase-cdp": 0,
+   "dexter": 0,
+   "openfacilitator": 0,
+   "openx402": 47,
+   "payai": 0,
+   "thirdweb": 0,
+   "ultravioletadao": 0
+  },
+  "payai": {
+   "coinbase-cdp": 4190,
+   "dexter": 620,
+   "openfacilitator": 30,
+   "openx402": 0,
+   "payai": 21954,
+   "thirdweb": 12162,
+   "ultravioletadao": 452
+  },
+  "thirdweb": {
+   "coinbase-cdp": 28076,
+   "dexter": 3137,
+   "openfacilitator": 43,
+   "openx402": 0,
+   "payai": 12162,
+   "thirdweb": 39406,
+   "ultravioletadao": 595
+  },
+  "ultravioletadao": {
+   "coinbase-cdp": 175,
+   "dexter": 5,
+   "openfacilitator": 2,
+   "openx402": 0,
+   "payai": 452,
+   "thirdweb": 595,
+   "ultravioletadao": 1530
+  }
+ },
+ "hostOverlap": {
+  "coinbase-cdp": {
+   "coinbase-cdp": 2711,
+   "dexter": 322,
+   "openfacilitator": 9,
+   "openx402": 0,
+   "payai": 291,
+   "thirdweb": 2619,
+   "ultravioletadao": 15
+  },
+  "dexter": {
+   "coinbase-cdp": 322,
+   "dexter": 536,
+   "openfacilitator": 6,
+   "openx402": 0,
+   "payai": 99,
+   "thirdweb": 533,
+   "ultravioletadao": 4
+  },
+  "openfacilitator": {
+   "coinbase-cdp": 9,
+   "dexter": 6,
+   "openfacilitator": 22,
+   "openx402": 0,
+   "payai": 7,
+   "thirdweb": 15,
+   "ultravioletadao": 1
+  },
+  "openx402": {
+   "coinbase-cdp": 0,
+   "dexter": 0,
+   "openfacilitator": 0,
+   "openx402": 3,
+   "payai": 0,
+   "thirdweb": 0,
+   "ultravioletadao": 0
+  },
+  "payai": {
+   "coinbase-cdp": 291,
+   "dexter": 99,
+   "openfacilitator": 7,
+   "openx402": 0,
+   "payai": 1282,
+   "thirdweb": 1117,
+   "ultravioletadao": 59
+  },
+  "thirdweb": {
+   "coinbase-cdp": 2619,
+   "dexter": 533,
+   "openfacilitator": 15,
+   "openx402": 0,
+   "payai": 1117,
+   "thirdweb": 3756,
+   "ultravioletadao": 66
+  },
+  "ultravioletadao": {
+   "coinbase-cdp": 15,
+   "dexter": 4,
+   "openfacilitator": 1,
+   "openx402": 0,
+   "payai": 59,
+   "thirdweb": 66,
+   "ultravioletadao": 107
+  }
+ },
+ "hostsOnManyFacilitators": [
+  {
+   "host": "api.agentstools.dev",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb",
+    "ultravioletadao"
+   ]
+  },
+  {
+   "host": "api.xona-agent.com",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "openfacilitator",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb",
+    "ultravioletadao"
+   ]
+  },
+  {
+   "host": "x402factory.ai",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "openfacilitator",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "stableenrich.dev",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "x402.ottoai.services",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "api.nansen.ai",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "headers.use.x402atlas.com",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "x402.twit.sh",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "stabletravel.dev",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "dns.use.x402atlas.com",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "intel.twzrd.xyz",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "email-auth.use.x402atlas.com",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "signals.nsgoods.org",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "squeezeos-api.onrender.com",
+   "facilitators": [
+    "coinbase-cdp",
+    "payai",
+    "thirdweb",
+    "ultravioletadao"
+   ]
+  },
+  {
+   "host": "agent402.tools",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "wallet-sanctions.use.x402atlas.com",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "marketdata.use.x402atlas.com",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "http-status-checker.underscoredone.com",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "places.use.x402atlas.com",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "twitter.surf.cascade.fyi",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "cycle.lonestaroracle.xyz",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "api.orcatrace.dev",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "api.gitbeacon.dev",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "x402.ochinimus.app",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "thirdweb",
+    "ultravioletadao"
+   ]
+  },
+  {
+   "host": "sqlguard.io",
+   "facilitators": [
+    "coinbase-cdp",
+    "payai",
+    "thirdweb",
+    "ultravioletadao"
+   ]
+  },
+  {
+   "host": "x402-seller.opencovenant.org",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "mena.lonestaroracle.xyz",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "qr-code-generator.underscoredone.com",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "api.signalis.dev",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "api.moltalyzer.xyz",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "api.delx.ai",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "stake.lonestaroracle.xyz",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "api.aurelianflo.com",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "polymarket-signal-api.pwnker-polymarket-signals.workers.dev",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "vu.velvetdao.xyz",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "api.vindexapi.dev",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "47620.xyz",
+   "facilitators": [
+    "coinbase-cdp",
+    "payai",
+    "thirdweb",
+    "ultravioletadao"
+   ]
+  },
+  {
+   "host": "x402.fablerlabs.com",
+   "facilitators": [
+    "coinbase-cdp",
+    "dexter",
+    "payai",
+    "thirdweb"
+   ]
+  },
+  {
+   "host": "apexfaucet.xyz",
+   "facilitators": [
+    "coinbase-cdp",
+    "payai",
+    "thirdweb",
+    "ultravioletadao"
+   ]
+  }
+ ]
+}

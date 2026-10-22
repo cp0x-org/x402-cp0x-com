@@ -1,0 +1,175 @@
+{
+ "facilitator": "openx402",
+ "date": "2026-10-21",
+ "total": 47,
+ "uniqueResources": 47,
+ "duplicates": 0,
+ "uniqueHosts": 3,
+ "hasActivityMetrics": false,
+ "x402Version": {
+  "2": 47
+ },
+ "type": {
+  "http": 47
+ },
+ "method": {
+  "unknown": 47
+ },
+ "scheme": {
+  "exact": 47
+ },
+ "networks": [
+  {
+   "network": "eip155:8453",
+   "name": "Base",
+   "count": 47
+  }
+ ],
+ "multiNetworkListings": 0,
+ "assets": [
+  [
+   "USD Coin",
+   47
+  ]
+ ],
+ "price": {
+  "withPrice": 47,
+  "free": 0,
+  "buckets": {
+   "<$0.001": 1,
+   "$0.001–0.01": 35,
+   "$0.01–0.1": 9,
+   "$0.1–1": 1,
+   "$1–10": 0,
+   "≥$10": 1
+  },
+  "median": 0.001,
+  "p90": 0.02,
+  "max": 13.8125,
+  "topPrices": [
+   {
+    "resource": "http://api.conway.domains/domains/register",
+    "priceUsd": 13.8125,
+    "calls30d": null
+   },
+   {
+    "resource": "https://nano.stacknodehost.com/api/seo-report",
+    "priceUsd": 0.99,
+    "calls30d": null
+   },
+   {
+    "resource": "https://nano.stacknodehost.com/api/trends-region",
+    "priceUsd": 0.02,
+    "calls30d": null
+   },
+   {
+    "resource": "https://nano.stacknodehost.com/api/trends-related",
+    "priceUsd": 0.02,
+    "calls30d": null
+   },
+   {
+    "resource": "https://nano.stacknodehost.com/api/trends",
+    "priceUsd": 0.02,
+    "calls30d": null
+   },
+   {
+    "resource": "https://nano.stacknodehost.com/api/screenshot",
+    "priceUsd": 0.02,
+    "calls30d": null
+   },
+   {
+    "resource": "https://nano.stacknodehost.com/api/pdf",
+    "priceUsd": 0.02,
+    "calls30d": null
+   },
+   {
+    "resource": "https://nano.stacknodehost.com/api/og-image",
+    "priceUsd": 0.015,
+    "calls30d": null
+   },
+   {
+    "resource": "https://nano.stacknodehost.com/api/render-text",
+    "priceUsd": 0.015,
+    "calls30d": null
+   },
+   {
+    "resource": "https://nano.stacknodehost.com/api/serp-yandex",
+    "priceUsd": 0.01,
+    "calls30d": null
+   }
+  ]
+ },
+ "freshness": {
+  "lastUpdated": {
+   "≤1d": 1,
+   "1–7d": 46,
+   "7–30d": 0,
+   "30–90d": 0,
+   ">90d": 0,
+   "none": 0
+  },
+  "lastUpdatedRange": {
+   "min": "2026-10-19T03:54:46.000Z",
+   "max": "2026-10-21T02:25:31.000Z"
+  }
+ },
+ "listing": {
+  "withDescription": 0,
+  "medianDescriptionLength": 0,
+  "descriptionOver300": 0,
+  "withTags": 0,
+  "withServiceName": 0,
+  "withBazaarExtension": 0,
+  "withInputSchema": 0
+ },
+ "topHostsByCount": [
+  {
+   "host": "nano.stacknodehost.com",
+   "listings": 45,
+   "metric": 45,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.001
+  },
+  {
+   "host": "www.x402api.app",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.0001
+  },
+  {
+   "host": "api.conway.domains",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 13.8125
+  }
+ ],
+ "categories": {
+  "segment": "all listings",
+  "total": 47,
+  "buckets": [
+   {
+    "category": "Other / unclassified",
+    "resources": 47,
+    "hosts": 3,
+    "leaders": [
+     "nano.stacknodehost.com",
+     "www.x402api.app",
+     "api.conway.domains"
+    ]
+   }
+  ]
+ },
+ "extras": {},
+ "samples": {
+  "activeDescriptions": [],
+  "inactiveDescriptions": []
+ }
+}

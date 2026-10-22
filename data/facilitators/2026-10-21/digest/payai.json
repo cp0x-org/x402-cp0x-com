@@ -1,0 +1,808 @@
+{
+ "facilitator": "payai",
+ "date": "2026-10-21",
+ "total": 22014,
+ "uniqueResources": 21954,
+ "duplicates": 60,
+ "uniqueHosts": 1282,
+ "hasActivityMetrics": false,
+ "x402Version": {
+  "1": 1525,
+  "2": 20489
+ },
+ "type": {
+  "http": 21922,
+  "mcp": 92
+ },
+ "method": {
+  "GET": 16842,
+  "POST": 4793,
+  "unknown": 364,
+  "HEAD": 15
+ },
+ "scheme": {
+  "exact": 22012,
+  "upto": 2
+ },
+ "networks": [
+  {
+   "network": "eip155:84532",
+   "name": "Base Sepolia",
+   "count": 9500
+  },
+  {
+   "network": "eip155:8453",
+   "name": "Base",
+   "count": 8990
+  },
+  {
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "name": "Solana",
+   "count": 3439
+  },
+  {
+   "network": "eip155:137",
+   "name": "Polygon",
+   "count": 44
+  },
+  {
+   "network": "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1",
+   "name": "Solana Devnet",
+   "count": 17
+  },
+  {
+   "network": "eip155:196",
+   "name": "Chain 196",
+   "count": 7
+  },
+  {
+   "network": "eip155:42161",
+   "name": "Arbitrum",
+   "count": 4
+  },
+  {
+   "network": "eip155:1329",
+   "name": "Sei",
+   "count": 3
+  },
+  {
+   "network": "eip155:80002",
+   "name": "Polygon Amoy",
+   "count": 2
+  },
+  {
+   "network": "eip155:1952",
+   "name": "Chain 1952",
+   "count": 2
+  },
+  {
+   "network": "eip155:43114",
+   "name": "Avalanche",
+   "count": 1
+  },
+  {
+   "network": "eip155:1187947933",
+   "name": "Chain 1187947933",
+   "count": 1
+  },
+  {
+   "network": "xlayer-testnet",
+   "name": "Xlayer-testnet",
+   "count": 1
+  },
+  {
+   "network": "xlayer",
+   "name": "Xlayer",
+   "count": 1
+  },
+  {
+   "network": "eip155:1328",
+   "name": "Chain 1328",
+   "count": 1
+  }
+ ],
+ "multiNetworkListings": 0,
+ "assets": [
+  [
+   "USDC",
+   12883
+  ],
+  [
+   "USD Coin",
+   9087
+  ],
+  [
+   "USD Coin (Solana)",
+   22
+  ],
+  [
+   "euro5sNHrZC2wu2RoLvy6xxoVMc3Qnd1vjxoWf4MftA",
+   6
+  ],
+  [
+   "Global Dollar",
+   2
+  ],
+  [
+   "0xfde4C96c8593536E31F229EA8f37b2ADa2699bb2",
+   1
+  ],
+  [
+   "nansen_smart_money_trades",
+   1
+  ],
+  [
+   "Wrapped SOL",
+   1
+  ],
+  [
+   "Relay Agent Search",
+   1
+  ],
+  [
+   "getPumpFunTokens",
+   1
+  ]
+ ],
+ "price": {
+  "withPrice": 22003,
+  "free": 575,
+  "buckets": {
+   "<$0.001": 79,
+   "$0.001–0.01": 5066,
+   "$0.01–0.1": 15189,
+   "$0.1–1": 831,
+   "$1–10": 229,
+   "≥$10": 34
+  },
+  "median": 0.01,
+  "p90": 0.02,
+  "max": 100,
+  "topPrices": [
+   {
+    "resource": "https://api.hypercli.com/agents/x402/5aiu",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://apidashboard.cryptohunt.ai/deposit/100?wallet=0xd3bdc9db02ca27b420e62e9a069575e68bd3d8e9",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://apidashboard.cryptohunt.ai/deposit/100?wallet=0x686e358cd8fa46d79b372e1bd8d6b27c2fc869f6",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://aoe-tip-seller.magicalcifer.workers.dev/send?price=100&to=0x8634EC8De71f71DBea121132d719F33C01eCf8d7",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://agentlayer.xyz/x402/airdrop/v1/xxxl",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://x402.elixir.games/dynamic-pay",
+    "priceUsd": 59.63,
+    "calls30d": null
+   },
+   {
+    "resource": "https://shop.blocklabs.nl/api/order",
+    "priceUsd": 50.966109,
+    "calls30d": null
+   },
+   {
+    "resource": "https://apidashboard.xclaw.info/deposit/50",
+    "priceUsd": 50,
+    "calls30d": null
+   },
+   {
+    "resource": "https://x402factory.ai/solana/bridge",
+    "priceUsd": 50,
+    "calls30d": null
+   },
+   {
+    "resource": "https://www.quicknode.com/api/v1/agent/subscriptions",
+    "priceUsd": 49,
+    "calls30d": null
+   }
+  ]
+ },
+ "freshness": {
+  "lastUpdated": {
+   "≤1d": 1192,
+   "1–7d": 2237,
+   "7–30d": 13559,
+   "30–90d": 2347,
+   ">90d": 2679,
+   "none": 0
+  },
+  "lastUpdatedRange": {
+   "min": "2025-10-02T12:06:04.057Z",
+   "max": "2026-10-21T19:38:09.317Z"
+  }
+ },
+ "listing": {
+  "withDescription": 19161,
+  "medianDescriptionLength": 248,
+  "descriptionOver300": 6733,
+  "withTags": 15713,
+  "withServiceName": 14801,
+  "withBazaarExtension": 17238,
+  "withInputSchema": 21740
+ },
+ "topHostsByCount": [
+  {
+   "host": "dev.intel.rallylive.ca",
+   "listings": 1583,
+   "metric": 1583,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "monitor.intel.rallylive.ca",
+   "listings": 1344,
+   "metric": 1344,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "data.intel.rallylive.ca",
+   "listings": 1143,
+   "metric": 1143,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "ip.intel.rallylive.ca",
+   "listings": 1067,
+   "metric": 1067,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "site.intel.rallylive.ca",
+   "listings": 1063,
+   "metric": 1063,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "library.intel.rallylive.ca",
+   "listings": 1033,
+   "metric": 1033,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "api.delx.ai",
+   "listings": 1011,
+   "metric": 1011,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.001
+  },
+  {
+   "host": "page.intel.rallylive.ca",
+   "listings": 949,
+   "metric": 949,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "dns.intel.rallylive.ca",
+   "listings": 854,
+   "metric": 854,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "email.intel.rallylive.ca",
+   "listings": 824,
+   "metric": 824,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "saylorinnovations.com",
+   "listings": 775,
+   "metric": 775,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "intel.rallylive.ca",
+   "listings": 712,
+   "metric": 712,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "agent402.tools",
+   "listings": 633,
+   "metric": 633,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.002
+  },
+  {
+   "host": "api.x402node.dev",
+   "listings": 492,
+   "metric": 492,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.005
+  },
+  {
+   "host": "payai.agentstools.dev",
+   "listings": 362,
+   "metric": 362,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "x402.asrai.me",
+   "listings": 318,
+   "metric": 318,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.005
+  },
+  {
+   "host": "www.cloudworldmodel.ai",
+   "listings": 311,
+   "metric": 311,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.001
+  },
+  {
+   "host": "agents.daedalusdevelopmentgroup.com",
+   "listings": 280,
+   "metric": 280,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "tanod.dev",
+   "listings": 232,
+   "metric": 232,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.002
+  },
+  {
+   "host": "fastx402.tools",
+   "listings": 181,
+   "metric": 181,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.001
+  },
+  {
+   "host": "mpp.hyreagent.fun",
+   "listings": 180,
+   "metric": 180,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.04
+  },
+  {
+   "host": "x402.aurelianflo.com",
+   "listings": 178,
+   "metric": 178,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "x402broker.com",
+   "listings": 141,
+   "metric": 141,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "agentdiet.dev",
+   "listings": 140,
+   "metric": 140,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "gpt55.558686.xyz",
+   "listings": 127,
+   "metric": 127,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.006
+  },
+  {
+   "host": "agentstoolshub.com",
+   "listings": 108,
+   "metric": 108,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "api.losbeto.xyz",
+   "listings": 91,
+   "metric": 91,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.05
+  },
+  {
+   "host": "x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev",
+   "listings": 90,
+   "metric": 90,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.008
+  },
+  {
+   "host": "changelog-state-api.replit.app",
+   "listings": 84,
+   "metric": 84,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "chainray.online",
+   "listings": 80,
+   "metric": 80,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  }
+ ],
+ "categories": {
+  "segment": "all listings",
+  "total": 22014,
+  "buckets": [
+   {
+    "category": "Other / unclassified",
+    "resources": 9016,
+    "hosts": 743,
+    "leaders": [
+     "library.intel.rallylive.ca",
+     "site.intel.rallylive.ca",
+     "ip.intel.rallylive.ca"
+    ]
+   },
+   {
+    "category": "Crypto / DeFi data",
+    "resources": 3449,
+    "hosts": 342,
+    "leaders": [
+     "dev.intel.rallylive.ca",
+     "api.delx.ai",
+     "saylorinnovations.com"
+    ]
+   },
+   {
+    "category": "Utilities (weather, geo, conversion)",
+    "resources": 2669,
+    "hosts": 117,
+    "leaders": [
+     "data.intel.rallylive.ca",
+     "dns.intel.rallylive.ca",
+     "intel.rallylive.ca"
+    ]
+   },
+   {
+    "category": "Developer tools / infra",
+    "resources": 1640,
+    "hosts": 77,
+    "leaders": [
+     "monitor.intel.rallylive.ca",
+     "site.intel.rallylive.ca",
+     "dev.intel.rallylive.ca"
+    ]
+   },
+   {
+    "category": "Agent email / communications",
+    "resources": 1289,
+    "hosts": 119,
+    "leaders": [
+     "email.intel.rallylive.ca",
+     "dns.intel.rallylive.ca",
+     "intel.rallylive.ca"
+    ]
+   },
+   {
+    "category": "Web & social search / scraping",
+    "resources": 1220,
+    "hosts": 167,
+    "leaders": [
+     "page.intel.rallylive.ca",
+     "intel.rallylive.ca",
+     "dev.intel.rallylive.ca"
+    ]
+   },
+   {
+    "category": "Identity & verification",
+    "resources": 797,
+    "hosts": 180,
+    "leaders": [
+     "ip.intel.rallylive.ca",
+     "api.delx.ai",
+     "dns.intel.rallylive.ca"
+    ]
+   },
+   {
+    "category": "People / company enrichment",
+    "resources": 636,
+    "hosts": 50,
+    "leaders": [
+     "page.intel.rallylive.ca",
+     "ip.intel.rallylive.ca",
+     "site.intel.rallylive.ca"
+    ]
+   },
+   {
+    "category": "AI inference & generation",
+    "resources": 445,
+    "hosts": 108,
+    "leaders": [
+     "gpt55.558686.xyz",
+     "agent402.tools",
+     "tanod.dev"
+    ]
+   },
+   {
+    "category": "Trading signals",
+    "resources": 401,
+    "hosts": 141,
+    "leaders": [
+     "agent402.tools",
+     "payai.agentstools.dev",
+     "api.delx.ai"
+    ]
+   },
+   {
+    "category": "News & information",
+    "resources": 351,
+    "hosts": 69,
+    "leaders": [
+     "library.intel.rallylive.ca",
+     "intel.rallylive.ca",
+     "payai.agentstools.dev"
+    ]
+   },
+   {
+    "category": "Finance / stocks",
+    "resources": 101,
+    "hosts": 32,
+    "leaders": [
+     "agent402.tools",
+     "payai.agentstools.dev",
+     "saylorinnovations.com"
+    ]
+   }
+  ]
+ },
+ "extras": {
+  "withToolName": 92,
+  "mimeType": {
+   "application/json": 18816,
+   "(none)": 3172,
+   "text/html": 6,
+   "text/plain": 5,
+   "text/csv": 3,
+   "application/gzip": 2,
+   "image/jpeg": 3,
+   "application/xml": 1,
+   "text/markdown": 2,
+   "application/octet-stream": 1,
+   "application/pdf": 1,
+   "application/zip": 1,
+   "multipart/form-data": 1
+  }
+ },
+ "samples": {
+  "activeDescriptions": [
+   {
+    "resource": "https://intel.rallylive.ca/library/audiobooks/history",
+    "host": "intel.rallylive.ca",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "free-audiobooks-history",
+    "description": "Free History audiobooks: public-domain recordings in LibriVox's \"History\" genre (553 titles and growing) with runtime, language and direct mp3 zip / RSS / archive.org links, plus matching audio from Internet Archive. Add"
+   },
+   {
+    "resource": "https://dns.intel.rallylive.ca/dns/tld/law",
+    "host": "dns.intel.rallylive.ca",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "tld-info-law",
+    "description": "About the .law top-level domain: registry operator, type (generic, country-code, sponsored), IANA/RDAP details, WHOIS server, creation date, DNSSEC signing status and the registry's nameservers. Registration research and"
+   },
+   {
+    "resource": "https://saylorinnovations.com/api/crypto/brazil/ticker",
+    "host": "saylorinnovations.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "Saylor Innovations Data Desk",
+    "description": "Bitcoin and crypto price in Brazilian reais (BRL) from Mercado Bitcoin - last, bid, ask, 24h range, volume and best order book levels"
+   },
+   {
+    "resource": "https://tanod.dev/v1/space/asteroids",
+    "host": "tanod.dev",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "Tanod skypeek",
+    "description": "skypeek (Tanod) asteroid close approaches to Earth (NASA/JPL). Use when an agent needs upcoming asteroid close approaches to Earth."
+   },
+   {
+    "resource": "https://btc-tx-toolkit.stackstats.workers.dev/address/validate",
+    "host": "btc-tx-toolkit.stackstats.workers.dev",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "BTC Tx Toolkit",
+    "description": "Bitcoin address validator and BIP21 bitcoin: URI parser: validity, network (mainnet/testnet/regtest), type (p2pkh, p2sh, p2wpkh, p2wsh, p2tr), encoding (base58/bech32/bech32m), scriptPubKey, and BIP21 fields (amount, lab"
+   },
+   {
+    "resource": "https://dev.intel.rallylive.ca/dev/convert/gbps-to-mbps",
+    "host": "dev.intel.rallylive.ca",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "convert-gbps-to-mbps",
+    "description": "Convert gigabits per second to megabits per second: send a number, get the converted value with the exact factor (or formula for temperature), the unit category and a rounded human-readable form. Deterministic, no networ"
+   },
+   {
+    "resource": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/in-sec",
+    "host": "x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.032,
+    "lastCalledAt": null,
+    "serviceName": "P0 x402 Market Index",
+    "description": "Use when an agent needs the top x402 services tagged 'sec'. Returns Highest-demand x402 services tagged 'sec': ranked by 30-day unique paying wallets, with calls, price, network and calls-per-payer for each. 172 provider"
+   },
+   {
+    "resource": "https://page.intel.rallylive.ca/page/paragraphs/pt",
+    "host": "page.intel.rallylive.ca",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "page-paragraphs-pt",
+    "description": "Paragraphs of a page as clean Portuguese text: every <p> with more than 20 characters in reading order, with word counts and the detected language, so agents can quote or summarise Portuguese content without HTML noise. "
+   },
+   {
+    "resource": "https://site.intel.rallylive.ca/site/meta/twitter-title",
+    "host": "site.intel.rallylive.ca",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "meta-tag-twitter-title",
+    "description": "The twitter:title meta tag of a page: whether it is present and its content (name= or property= form), plus length and a note when the value looks wrong (empty, too long, or a placeholder). One tag, one answer, for SEO a"
+   },
+   {
+    "resource": "https://ip.intel.rallylive.ca/bulk/ip/convert/binary",
+    "host": "ip.intel.rallylive.ca",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "ipv4-binary-bulk",
+    "description": "Bulk ipv4 binary: up to 20 ips in one call, processed concurrently, results in input order with a per-item error field and a failure count. Same answer per item as the single endpoint. Batch enrichment for agents that ho"
+   },
+   {
+    "resource": "https://email.intel.rallylive.ca/bulk/email/webmail/bigpond",
+    "host": "email.intel.rallylive.ca",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "is-bigpond-address-bulk",
+    "description": "Bulk is bigpond address: up to 20 emails in one call, processed concurrently, results in input order with a per-item error field and a failure count. Same answer per item as the single endpoint. Batch enrichment for agen"
+   },
+   {
+    "resource": "https://monitor.intel.rallylive.ca/monitor/cert/clickup-com",
+    "host": "monitor.intel.rallylive.ca",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "ssl-certificate-clickup-com",
+    "description": "TLS certificate status for clickup.com: issuer, common name, valid-from/valid-to, days until expiry and whether it is valid now, from certificate-transparency logs and a live HTTPS check, plus HSTS and redirect-to-HTTPS."
+   },
+   {
+    "resource": "https://data.intel.rallylive.ca/data/air-quality/monterrey",
+    "host": "data.intel.rallylive.ca",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "air-quality-monterrey",
+    "description": "Air quality in Monterrey right now: European and US AQI, PM2.5, PM10, ozone, nitrogen dioxide, sulphur dioxide and carbon monoxide with a health label, from Open-Meteo Air Quality (CAMS). Outdoor-activity and health deci"
+   },
+   {
+    "resource": "https://intel.rallylive.ca/dev/pypi-requires",
+    "host": "intel.rallylive.ca",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "pypi-requires",
+    "description": "Dependencies of a PyPI project's latest release: requires_dist parsed into name, version specifier, extras and environment markers; requires_python; license; and the list of optional extras. One-hop Python supply-chain v"
+   },
+   {
+    "resource": "https://api.delx.ai/api/v1/x402/seeded-backoff-schedule",
+    "host": "api.delx.ai",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "Seeded Backoff Schedule: Seeded Backoff Schedule builds a reproducible jittered exponential backoff schedule from bounded caller-supplied values without an external provider. Call Seeded Backoff Schedule when an agent ne"
+   }
+  ],
+  "inactiveDescriptions": []
+ }
+}
