@@ -8,6 +8,18 @@
   <meta name="description"
     content="x402 Facilitators — browse known x402 facilitators and search paid services across all of them." />
   <title>x402 Facilitators</title>
+
+  <!-- Google Analytics (GA4). Disabled on localhost so dev sessions don't pollute stats. -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-G824LXXGBP"></script>
+  <script>
+    if (window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1') {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function gtag() { dataLayer.push(arguments); };
+      gtag('js', new Date());
+      // SPA: page views are sent from Vue Router (router.afterEach in src/router/index.ts)
+      gtag('config', 'G-G824LXXGBP', { send_page_view: false });
+    }
+  </script>
 </head>
 
 <body>

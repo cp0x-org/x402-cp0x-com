@@ -29,4 +29,18 @@ const router = createRouter({
   },
 });
 
+// GA4 page views for the SPA. gtag is initialised in index.html with
+// send_page_view: false (and not at all on localhost), so every navigation
+// — including the initial one — is reported from here. window.location is
+// already updated when afterEach fires, so this is correct for both clean
+// history and hash (IPFS) routing.
+router.afterEach((to) => {
+  if (typeof window.gtag !== 'function') return;
+  window.gtag('event', 'page_view', {
+    page_path: to.fullPath,
+    page_title: document.title,
+    page_location: window.location.href,
+  });
+});
+
 export default router;
