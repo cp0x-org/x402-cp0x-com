@@ -1,0 +1,9 @@
+# x402 Facilitators and Services by cp0x
+
+> cp0x runs this open-source web interface for the x402 machine-payments ecosystem. Browse known facilitators, check their health, search paid services across facilitator catalogs and read marketplace research.
+
+## Links
+
+- [App](https://x402.cp0x.com/): the live site
+- [Source code](https://github.com/cp0x-org/x402-cp0x-com): open-source repository
+- [cp0x](https://cp0x.com): the community behind the site
