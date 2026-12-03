@@ -1,0 +1,20 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://x402-api.cp0x.com/api/v1/x402",
+      "service-desc": [
+        { "href": "https://x402-api.cp0x.com/openapi.json", "type": "application/vnd.oai.openapi+json;version=3.0" }
+      ],
+      "service-doc": [
+        { "href": "https://x402.cp0x.com/services", "type": "text/html" },
+        { "href": "https://x402-api.cp0x.com/swagger/index.html", "type": "text/html" }
+      ],
+      "service-meta": [
+        { "href": "https://x402-api.cp0x.com/api/v1/free/cp0x-resources", "type": "application/json" }
+      ],
+      "status": [
+        { "href": "https://x402-api.cp0x.com/health", "type": "application/json" }
+      ]
+    }
+  ]
+}

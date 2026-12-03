@@ -1,0 +1,21 @@
+# cp0x x402 services
+
+> Paid DeFi data APIs by cp0x for people and AI agents: Morpho lending markets and vaults, DeFi yields, perp funding rates, token safety, wallet sanctions screening, Pendle fixed yields, liquid staking and cross-protocol lending rates. Every endpoint is a plain HTTP GET priced per request and paid over the x402 protocol (USDC on Base). No API key, no signup.
+
+How to call a service: send the request; the server answers `402 Payment Required` with the payment terms in the `PAYMENT-REQUIRED` header; sign a USDC authorization with an x402 client and retry with the `PAYMENT-SIGNATURE` header to get the data.
+
+## Machine-readable
+
+- [OpenAPI 3.0 spec](https://x402-api.cp0x.com/openapi.json): every paid operation with parameters, response schemas and its price (`x-price`, `x-payment-info`)
+- [Bazaar catalog](https://x402-api.cp0x.com/api/v1/free/cp0x-resources): paid endpoints with name, description, search tags and price (free, JSON)
+- [API catalog](https://x402.cp0x.com/.well-known/api-catalog): RFC 9727 linkset pointing at the spec and docs
+
+## Human-readable
+
+- [Services page](https://x402.cp0x.com/services): searchable catalog rendered from the OpenAPI spec; `?q=<words>` filters it, `#<id>` links to one service
+- [Swagger UI](https://x402-api.cp0x.com/swagger/index.html): try the endpoints
+
+## Optional
+
+- [x402 facilitators](https://x402.cp0x.com/): browse and search paid services across x402 facilitators
+- [Reports](https://x402.cp0x.com/reports): research on the x402 marketplace

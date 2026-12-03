@@ -16,8 +16,8 @@ function ipfsHtmlPlugin() {
   return {
     name: 'ipfs-html',
     transformIndexHtml(html) {
-      // The runtime `/config.js` file does not exist on IPFS; window._env_ is
-      // optional and the app falls back to sane defaults, so drop the tag.
+      // The runtime `/config.js` file does not exist on IPFS; without it the
+      // app uses the production backend (DEFAULT_X402_API_URL), so drop the tag.
       let out = html.replace(/\s*<script[^>]*src=["']\/config\.js["'][^>]*><\/script>/i, '');
 
       // Inline the favicon as a data URI so the page has zero external requests.
@@ -42,13 +42,6 @@ export default defineConfig(({ mode }) => {
       __HASH_ROUTER__: JSON.stringify(isIpfs),
     },
     plugins: [vue(), ...(isIpfs ? [ipfsHtmlPlugin(), viteSingleFile()] : [])],
-    server: {
-      // Dev convenience: forward /api calls to a locally running x402-api
-      // backend so empty FACILITATORS_API_URL / CP0X_SERVICES_API_URL work in dev.
-      proxy: {
-        '/api': 'http://localhost:8080',
-      },
-    },
     build: isIpfs
       ? {
           // Inline every asset (images, fonts) as a base64 data URI.

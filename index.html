@@ -9,6 +9,13 @@
     content="x402 Facilitators — browse known x402 facilitators and search paid services across all of them." />
   <title>x402 Facilitators</title>
 
+  <!-- Discovery for AI agents and crawlers: the API's machine-readable spec
+       (RFC 8631 service-desc), the API catalog (RFC 9727) and llms.txt. -->
+  <link rel="service-desc" type="application/vnd.oai.openapi+json" href="https://x402-api.cp0x.com/openapi.json" title="cp0x x402 API — OpenAPI 3.0" />
+  <link rel="service-doc" type="text/html" href="https://x402.cp0x.com/services" title="cp0x services" />
+  <link rel="api-catalog" href="https://x402.cp0x.com/.well-known/api-catalog" />
+  <link rel="alternate" type="text/markdown" href="https://x402.cp0x.com/llms.txt" title="llms.txt" />
+
   <!-- Google Analytics (GA4). Disabled on localhost so dev sessions don't pollute stats. -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-G824LXXGBP"></script>
   <script>
@@ -24,6 +31,15 @@
 
 <body>
   <div id="app"></div>
+  <noscript>
+    <h1>cp0x x402 services</h1>
+    <p>Paid DeFi data APIs payable per request over x402 (USDC on Base). This page needs JavaScript; machine-readable alternatives:</p>
+    <ul>
+      <li><a href="https://x402-api.cp0x.com/openapi.json">OpenAPI 3.0 spec with prices</a></li>
+      <li><a href="https://x402-api.cp0x.com/api/v1/free/cp0x-resources">Catalog of paid endpoints (JSON)</a></li>
+      <li><a href="https://x402.cp0x.com/llms.txt">llms.txt</a></li>
+    </ul>
+  </noscript>
   <script src="/config.js"></script>
   <script type="module" src="/src/main.ts"></script>
 </body>
