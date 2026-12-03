@@ -6,8 +6,30 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
-    content="x402 Facilitators — browse known x402 facilitators and search paid services across all of them." />
-  <title>x402 Facilitators</title>
+    content="Browse x402 facilitators, check their status, search paid services, find cp0x's own paid x402 data APIs and read research on the x402 marketplace in this web interface by cp0x." />
+  <title>x402 Facilitators and Services by cp0x</title>
+  <link rel="canonical" href="https://x402.cp0x.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://x402.cp0x.com/" />
+  <meta property="og:title" content="x402 Facilitators and Services by cp0x" />
+  <meta property="og:description" content="Browse x402 facilitators, check their status, search paid services, find cp0x's own paid x402 data APIs and read research on the x402 marketplace in this web interface by cp0x." />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "x402 Facilitators and Services by cp0x",
+      "url": "https://x402.cp0x.com/",
+      "description": "Browse x402 facilitators, check their status, search paid services, find cp0x's own paid x402 data APIs and read research on the x402 marketplace in this web interface by cp0x.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "cp0x",
+        "url": "https://cp0x.com"
+      },
+      "sameAs": [
+        "https://github.com/cp0x-org/x402-cp0x-com"
+      ]
+    }
+  </script>
 
   <!-- Discovery for AI agents and crawlers: the API's machine-readable spec
        (RFC 8631 service-desc), the API catalog (RFC 9727) and llms.txt. -->
@@ -30,16 +52,21 @@
 </head>
 
 <body>
-  <div id="app"></div>
-  <noscript>
-    <h1>cp0x x402 services</h1>
-    <p>Paid DeFi data APIs payable per request over x402 (USDC on Base). This page needs JavaScript; machine-readable alternatives:</p>
-    <ul>
-      <li><a href="https://x402-api.cp0x.com/openapi.json">OpenAPI 3.0 spec with prices</a></li>
-      <li><a href="https://x402-api.cp0x.com/api/v1/free/cp0x-resources">Catalog of paid endpoints (JSON)</a></li>
-      <li><a href="https://x402.cp0x.com/llms.txt">llms.txt</a></li>
-    </ul>
-  </noscript>
+  <div id="app">
+    <!-- Static content for crawlers and agents that don't run JavaScript; the app replaces it on mount. -->
+    <main style="max-width:720px;margin:40px auto;padding:0 16px;font-family:system-ui,sans-serif;line-height:1.5">
+      <h1>x402 Facilitators and Services by cp0x</h1>
+      <p>x402 Facilitators and Services is a web interface for the x402 machine-payments ecosystem, run by cp0x. It brings the directory of known facilitators, paid service catalogs and marketplace reports together.</p>
+      <ul>
+        <li>Browse known facilitators and check their health.</li>
+        <li>Search for paid services across facilitators or browse one facilitator's catalog.</li>
+        <li>Find <a href="https://x402.cp0x.com/services">cp0x's own paid DeFi data APIs</a>, payable per request over x402 (USDC on Base) without an API key.</li>
+        <li>Read reports on the x402 marketplace.</li>
+      </ul>
+      <p>Machine-readable: the <a href="https://x402-api.cp0x.com/openapi.json">OpenAPI 3.0 spec with prices</a>, the <a href="https://x402-api.cp0x.com/api/v1/free/cp0x-resources">catalog of paid endpoints (JSON)</a> and <a href="https://x402.cp0x.com/llms.txt">llms.txt</a>.</p>
+      <p>View the <a href="https://github.com/cp0x-org/x402-cp0x-com">source code on GitHub</a> and learn about <a href="https://cp0x.com">cp0x</a>.</p>
+    </main>
+  </div>
   <script src="/config.js"></script>
   <script type="module" src="/src/main.ts"></script>
 </body>

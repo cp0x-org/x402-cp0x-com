@@ -1,5 +1,7 @@
 # x402-cp0x-com
 
+Live at [x402.cp0x.com](https://x402.cp0x.com/).
+
 Web interface for the **x402** machine-payments ecosystem, by [cp0x](https://cp0x.com).
 
 The app lets you:
