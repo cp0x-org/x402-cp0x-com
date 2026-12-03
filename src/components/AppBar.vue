@@ -7,6 +7,7 @@
         </router-link>
         <div class="product-links flex align-center">
           <router-link to="/" rel="noopener" class="product-link">Home</router-link>
+          <router-link to="/services" rel="noopener" class="product-link">Services</router-link>
           <router-link to="/reports" rel="noopener" class="product-link">Reports</router-link>
           <a href="https://xpaywall.io" target="_blank" rel="noopener" class="product-link">xPaywall</a>
         </div>
@@ -35,6 +36,7 @@
       <div class="mobile-nav__content">
         <div class="mobile-nav__items">
           <router-link to="/" class="mobile-nav-link" @click="menuOpen = false">Home</router-link>
+          <router-link to="/services" class="mobile-nav-link" @click="menuOpen = false">Services</router-link>
           <router-link to="/reports" class="mobile-nav-link" @click="menuOpen = false">Reports</router-link>
           <a href="https://xpaywall.io" target="_blank" rel="noopener" class="mobile-nav-link" @click="menuOpen = false">xPaywall</a>
           <a href="https://cp0x.com/" target="_blank" rel="noopener" class="mobile-nav-link" @click="menuOpen = false">cp0x</a>

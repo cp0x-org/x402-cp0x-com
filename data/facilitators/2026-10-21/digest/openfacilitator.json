@@ -1,0 +1,749 @@
+{
+ "facilitator": "openfacilitator",
+ "date": "2026-10-21",
+ "total": 100,
+ "uniqueResources": 100,
+ "duplicates": 0,
+ "uniqueHosts": 22,
+ "hasActivityMetrics": false,
+ "x402Version": {
+  "unknown": 100
+ },
+ "type": {
+  "unknown": 100
+ },
+ "method": {
+  "unknown": 100
+ },
+ "scheme": {
+  "exact": 100
+ },
+ "networks": [
+  {
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "name": "Solana",
+   "count": 74
+  },
+  {
+   "network": "eip155:8453",
+   "name": "Base",
+   "count": 26
+  }
+ ],
+ "multiNetworkListings": 0,
+ "assets": [
+  [
+   "USDC",
+   100
+  ]
+ ],
+ "price": {
+  "withPrice": 100,
+  "free": 100,
+  "buckets": {
+   "<$0.001": 0,
+   "$0.001–0.01": 0,
+   "$0.01–0.1": 0,
+   "$0.1–1": 0,
+   "$1–10": 0,
+   "≥$10": 0
+  },
+  "median": 0,
+  "p90": 0,
+  "max": 0,
+  "topPrices": [
+   {
+    "resource": "https://api.openfacilitator.io/stats/solana",
+    "priceUsd": 0,
+    "calls30d": null
+   },
+   {
+    "resource": "https://api.openfacilitator.io/stats/base",
+    "priceUsd": 0,
+    "calls30d": null
+   },
+   {
+    "resource": "https://wurkapi.fun/solana/xlikes/20",
+    "priceUsd": 0,
+    "calls30d": null
+   },
+   {
+    "resource": "https://wurkapi.fun/solana/comments/7",
+    "priceUsd": 0,
+    "calls30d": null
+   },
+   {
+    "resource": "https://wurkapi.fun/solana/reposts/9",
+    "priceUsd": 0,
+    "calls30d": null
+   },
+   {
+    "resource": "https://wurkapi.fun/solana/xraid/custom/18/10/10/0",
+    "priceUsd": 0,
+    "calls30d": null
+   },
+   {
+    "resource": "https://x402factory.ai/solana/llm/gpt/6JAF5PYRGEC8X9XYFC",
+    "priceUsd": 0,
+    "calls30d": null
+   },
+   {
+    "resource": "https://x402factory.ai/solana/llm/gpt/KR92MHBFNW9Z7MST4E",
+    "priceUsd": 0,
+    "calls30d": null
+   },
+   {
+    "resource": "https://x402factory.ai/solana/llm/gpt/T6G59ANZRFBKRHXTHG",
+    "priceUsd": 0,
+    "calls30d": null
+   },
+   {
+    "resource": "https://x402factory.ai/solana/tts/100",
+    "priceUsd": 0,
+    "calls30d": null
+   }
+  ]
+ },
+ "freshness": {
+  "lastUpdated": {
+   "≤1d": 0,
+   "1–7d": 0,
+   "7–30d": 0,
+   "30–90d": 0,
+   ">90d": 0,
+   "none": 100
+  },
+  "lastUpdatedRange": {
+   "min": null,
+   "max": null
+  }
+ },
+ "listing": {
+  "withDescription": 88,
+  "medianDescriptionLength": 143,
+  "descriptionOver300": 41,
+  "withTags": 0,
+  "withServiceName": 100,
+  "withBazaarExtension": 0,
+  "withInputSchema": 0
+ },
+ "topHostsByCount": [
+  {
+   "host": "x402factory.ai",
+   "listings": 27,
+   "metric": 27,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "wurkapi.fun",
+   "listings": 24,
+   "metric": 24,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "api.x402.jobs",
+   "listings": 13,
+   "metric": 13,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "api.xona-agent.com",
+   "listings": 8,
+   "metric": 8,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "x402.sniperx.fun",
+   "listings": 6,
+   "metric": 6,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "api.openfacilitator.io",
+   "listings": 3,
+   "metric": 3,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "amber-maple-3b054208.tunnl.gg",
+   "listings": 3,
+   "metric": 3,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "x402.bannerchefbot.com",
+   "listings": 2,
+   "metric": 2,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "x402-api.aubr.ai",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "x402api.vercel.app",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "www.jesuschrist.sh",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "agents.samedaydesk.com",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "api.logos.readia.io",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "x402api.onrender.com",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "api.dexter.cash",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "augurrisk.com",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "api.syraa.fun",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "x402.aispace.bot",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "www.api-xpay.com",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "one-search.one-engine.workers.dev",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "defi.hugen.tokyo",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  },
+  {
+   "host": "ausca.com",
+   "listings": 1,
+   "metric": 1,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0
+  }
+ ],
+ "categories": {
+  "segment": "all listings",
+  "total": 100,
+  "buckets": [
+   {
+    "category": "Crypto / DeFi data",
+    "resources": 29,
+    "hosts": 9,
+    "leaders": [
+     "wurkapi.fun",
+     "x402.sniperx.fun",
+     "x402factory.ai"
+    ]
+   },
+   {
+    "category": "Agent email / communications",
+    "resources": 21,
+    "hosts": 1,
+    "leaders": [
+     "x402factory.ai"
+    ]
+   },
+   {
+    "category": "Other / unclassified",
+    "resources": 20,
+    "hosts": 11,
+    "leaders": [
+     "api.x402.jobs",
+     "api.openfacilitator.io",
+     "x402-api.aubr.ai"
+    ]
+   },
+   {
+    "category": "Web & social search / scraping",
+    "resources": 15,
+    "hosts": 4,
+    "leaders": [
+     "wurkapi.fun",
+     "x402factory.ai",
+     "api.xona-agent.com"
+    ]
+   },
+   {
+    "category": "AI inference & generation",
+    "resources": 5,
+    "hosts": 2,
+    "leaders": [
+     "api.xona-agent.com",
+     "x402.aispace.bot"
+    ]
+   },
+   {
+    "category": "Utilities (weather, geo, conversion)",
+    "resources": 4,
+    "hosts": 3,
+    "leaders": [
+     "api.x402.jobs",
+     "api.openfacilitator.io",
+     "amber-maple-3b054208.tunnl.gg"
+    ]
+   },
+   {
+    "category": "Identity & verification",
+    "resources": 3,
+    "hosts": 2,
+    "leaders": [
+     "amber-maple-3b054208.tunnl.gg",
+     "augurrisk.com"
+    ]
+   },
+   {
+    "category": "News & information",
+    "resources": 3,
+    "hosts": 3,
+    "leaders": [
+     "api.xona-agent.com",
+     "api.x402.jobs",
+     "api.syraa.fun"
+    ]
+   }
+  ]
+ },
+ "extras": {
+  "successRate": {
+   "0–50": 1,
+   "50–90": 0,
+   "90–99": 0,
+   "99–100.1": 99
+  }
+ },
+ "samples": {
+  "activeDescriptions": [
+   {
+    "resource": "https://api.openfacilitator.io/stats/base",
+    "host": "api.openfacilitator.io",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": "2026-05-15T00:00:00.000Z",
+    "serviceName": "open-facilitator/stats-base",
+    "description": "OpenFacilitator Platform Statistics"
+   },
+   {
+    "resource": "https://x402factory.ai/solana/llm/gpt/6JAF5PYRGEC8X9XYFC",
+    "host": "x402factory.ai",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": "2026-01-22T00:00:00.000Z",
+    "serviceName": "x402factory-ai/solanallmgpt6jaf5pyrgec8x9xyfc",
+    "description": "Solana GPT wrapper API using x402 payments. Default direct call: model gpt-5-mini, max_output_tokens=2000, fixed price 0.01 USDC for up to 1000 input tokens. For all other settings the price is computed per model as (inp"
+   },
+   {
+    "resource": "https://x402factory.ai/solana/llm/gpt/4TC64D7MFFRX5DNRZ9",
+    "host": "x402factory.ai",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": "2025-12-15T00:00:00.000Z",
+    "serviceName": "x402factory-ai/solanallmgpt4tc64d7mffrx5dnrz9",
+    "description": "Solana GPT wrapper API using x402 payments. Default direct call: model gpt-5-mini, max_output_tokens=2000, fixed price 0.01 USDC for up to 1000 input tokens. For all other settings the price is computed per model as (inp"
+   },
+   {
+    "resource": "https://x402.bannerchefbot.com/solana/banner/ca",
+    "host": "x402.bannerchefbot.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": "2026-01-13T00:00:00.000Z",
+    "serviceName": "banner-chef-bot/solana-banner-ca",
+    "description": "Generate a banner image from a Solana token contract address"
+   },
+   {
+    "resource": "https://x402factory.ai/solana/stt",
+    "host": "x402factory.ai",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": "2025-12-19T00:00:00.000Z",
+    "serviceName": "x402factory-ai/solanastt",
+    "description": "Solana speech-to-text endpoint using x402 payments. Provide either a YouTube URL/ID or a direct audio file URL; the server downloads the audio, runs speech-to-text, and returns the transcript text. Pricing: 0.01 USDC per"
+   },
+   {
+    "resource": "https://wurkapi.fun/solana/xlikes/5",
+    "host": "wurkapi.fun",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": "2025-12-19T00:00:00.000Z",
+    "serviceName": "wurk/solanaxlikes5",
+    "description": "Solana 5 Likes"
+   },
+   {
+    "resource": "https://x402factory.ai/solana/llm/gpt/J38T6ZGANCNB8SLZJZ",
+    "host": "x402factory.ai",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": "2025-12-15T00:00:00.000Z",
+    "serviceName": "x402factory-ai/solanallmgptj38t6zgancnb8slzjz",
+    "description": "Solana GPT wrapper API using x402 payments. Default direct call: model gpt-5-mini, max_output_tokens=2000, fixed price 0.01 USDC for up to 1000 input tokens. For all other settings the price is computed per model as (inp"
+   },
+   {
+    "resource": "https://wurkapi.fun/solana/xraid/custom/50/20/23/5",
+    "host": "wurkapi.fun",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": "2026-01-26T00:00:00.000Z",
+    "serviceName": "wurk/wurk-quick-jobs-solana-7",
+    "description": "Solana X Raid (custom) — one payment creates a custom cluster of jobs for a single X post: 50 likes (≈ 1.25 USDC), 20 reposts (≈ 0.5 USDC), 23 comments (≈ 0.5750000000000001 USDC), 5 bookmarks (≈ 0.125 USDC). Per-slot pr"
+   },
+   {
+    "resource": "https://x402Factory.ai/solana/llm/gpt",
+    "host": "x402factory.ai",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": "2025-12-18T00:00:00.000Z",
+    "serviceName": "x402factory-ai/solanallmgpt-2",
+    "description": "Solana GPT wrapper API using x402 payments. Default direct call: model gpt-5-mini, max_output_tokens=2000, fixed price 0.01 USDC for up to 1000 input tokens. For all other settings the price is computed per model as (inp"
+   },
+   {
+    "resource": "https://x402.bannerchefbot.com/base/banner/ca",
+    "host": "x402.bannerchefbot.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": null,
+    "serviceName": "banner-chef-bot/base-banner-ca",
+    "description": "Generate a banner image from a Base token contract address"
+   },
+   {
+    "resource": "https://agents.samedaydesk.com/commerce/payment-offer-preflight",
+    "host": "agents.samedaydesk.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": null,
+    "serviceName": "agents-samedaydesk-com/samedaydesk-payment-offer-preflight-2",
+    "description": "Compare x402 and MPP challenges before authorization and return normalized terms, binding checks, parity, and a bounded decision. The workflow-safe POST form accepts the target URL in a JSON body."
+   },
+   {
+    "resource": "https://api.logos.readia.io/api/donate",
+    "host": "api.logos.readia.io",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": "2026-02-21T00:00:00.000Z",
+    "serviceName": "api-logos-readia-io/logos-by-readia-platform-donation-solana",
+    "description": "Donate to support Logos by Readia"
+   },
+   {
+    "resource": "https://api.xona-agent.com/image-model/seedream-4.5",
+    "host": "api.xona-agent.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": "2026-01-25T00:00:00.000Z",
+    "serviceName": "xona-agent/image-model-seedream-45-x402v2",
+    "description": "Generate image using ByteDance Seedream-4.5 model using x402 v2 scheme"
+   },
+   {
+    "resource": "https://x402.sniperx.fun/api/v1/smarttraders/ranking/net_inflow_value",
+    "host": "x402.sniperx.fun",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": null,
+    "serviceName": "sniperxfun/get-smarttraders-net-inflow-value-ranking-multiple-timeframe",
+    "description": "Get SmartTraders net inflow value ranking (multiple timeframes: 5min-1day)"
+   },
+   {
+    "resource": "https://x402.aispace.bot/api/v1/image/generate",
+    "host": "x402.aispace.bot",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": null,
+    "serviceName": "x402-aispace-bot/generate",
+    "description": "Text-to-image generation on Venice models (Flux, SD3.5, GPT-Image, HunyuanImage, and more), paid per request in USDC on Base via x402, no API key. Charge is catalog unit × variants (1–4). Resolve a model id from GET /api"
+   }
+  ],
+  "inactiveDescriptions": []
+ },
+ "callsTotal": {
+  "sum": 42232,
+  "withCalls": 92,
+  "lastCalled": {
+   "≤1d": 0,
+   "1–7d": 0,
+   "7–30d": 0,
+   "30–90d": 0,
+   ">90d": 74,
+   "none": 26
+  },
+  "top": [
+   {
+    "resource": "https://api.openfacilitator.io/stats/solana",
+    "name": "open-facilitator/stats-solana",
+    "callsTotal": 22400,
+    "lastCalledAt": "2026-03-08T00:00:00.000Z",
+    "valueProcessed": "$79.5k",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://api.openfacilitator.io/stats/base",
+    "name": "open-facilitator/stats-base",
+    "callsTotal": 17453,
+    "lastCalledAt": "2026-05-15T00:00:00.000Z",
+    "valueProcessed": "$60.4k",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://wurkapi.fun/solana/xlikes/20",
+    "name": "wurk/solanaxlikes20",
+    "callsTotal": 244,
+    "lastCalledAt": "2026-01-14T00:00:00.000Z",
+    "valueProcessed": "$105.50",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://wurkapi.fun/solana/comments/7",
+    "name": "wurk/solanacomments7",
+    "callsTotal": 223,
+    "lastCalledAt": "2026-01-14T00:00:00.000Z",
+    "valueProcessed": "$31.68",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://wurkapi.fun/solana/reposts/9",
+    "name": "wurk/solanareposts9",
+    "callsTotal": 212,
+    "lastCalledAt": "2026-01-14T00:00:00.000Z",
+    "valueProcessed": "$38.70",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://wurkapi.fun/solana/xraid/custom/18/10/10/0",
+    "name": "wurk/wurk-quick-jobs-solana-6",
+    "callsTotal": 188,
+    "lastCalledAt": "2026-02-18T00:00:00.000Z",
+    "valueProcessed": "$111.15",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://x402factory.ai/solana/llm/gpt/6JAF5PYRGEC8X9XYFC",
+    "name": "x402factory-ai/solanallmgpt6jaf5pyrgec8x9xyfc",
+    "callsTotal": 108,
+    "lastCalledAt": "2026-01-22T00:00:00.000Z",
+    "valueProcessed": "$1.66",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://x402factory.ai/solana/llm/gpt/KR92MHBFNW9Z7MST4E",
+    "name": "x402factory-ai/solanallmgptkr92mhbfnw9z7mst4e",
+    "callsTotal": 88,
+    "lastCalledAt": "2025-12-30T00:00:00.000Z",
+    "valueProcessed": "$1.50",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://x402factory.ai/solana/llm/gpt/T6G59ANZRFBKRHXTHG",
+    "name": "x402factory-ai/solanallmgptt6g59anzrfbkrhxthg",
+    "callsTotal": 80,
+    "lastCalledAt": "2025-12-30T00:00:00.000Z",
+    "valueProcessed": "$2.20",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://x402factory.ai/solana/tts/100",
+    "name": "x402factory-ai/solanatts100",
+    "callsTotal": 75,
+    "lastCalledAt": "2026-01-26T00:00:00.000Z",
+    "valueProcessed": "$71.00",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://api.x402.jobs/@rawgroundbeef/a-cat-fact",
+    "name": "@rawgroundbeef/a-cat-fact",
+    "callsTotal": 70,
+    "lastCalledAt": null,
+    "valueProcessed": "$0.63",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://x402factory.ai/solana/llm/gpt/6BNTBUF2DASXXWCAD2",
+    "name": "x402factory-ai/solanallmgpt6bntbuf2dasxxwcad2",
+    "callsTotal": 58,
+    "lastCalledAt": "2026-01-26T00:00:00.000Z",
+    "valueProcessed": "$0.95",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://api.x402.jobs/@rawgroundbeef/banana-image",
+    "name": "@rawgroundbeef/banana-image",
+    "callsTotal": 52,
+    "lastCalledAt": "2026-02-26T00:00:00.000Z",
+    "valueProcessed": "$0.50",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://x402factory.ai/solana/llm/gpt/4TC64D7MFFRX5DNRZ9",
+    "name": "x402factory-ai/solanallmgpt4tc64d7mffrx5dnrz9",
+    "callsTotal": 39,
+    "lastCalledAt": "2025-12-15T00:00:00.000Z",
+    "valueProcessed": "$0.66",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://wurkapi.fun/solana/xraid/small",
+    "name": "wurk/wurk-quick-jobs-solana",
+    "callsTotal": 38,
+    "lastCalledAt": "2026-01-16T00:00:00.000Z",
+    "valueProcessed": "$20.00",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://x402factory.ai/solana/xprofile",
+    "name": "x402factory-ai/x402factory",
+    "callsTotal": 34,
+    "lastCalledAt": "2025-12-22T00:00:00.000Z",
+    "valueProcessed": "$0.03",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://api.x402.jobs/@rawgroundbeef/testing-images",
+    "name": "@rawgroundbeef/testing-images",
+    "callsTotal": 33,
+    "lastCalledAt": "2026-02-02T00:00:00.000Z",
+    "valueProcessed": "$0.32",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://x402factory.ai/solana/llm/gpt/H32KZAUGYY5MPHEX62",
+    "name": "x402factory-ai/solanallmgpth32kzaugyy5mphex62",
+    "callsTotal": 33,
+    "lastCalledAt": "2025-12-30T00:00:00.000Z",
+    "valueProcessed": "$2.83",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://api.xona-agent.com/ai/x-persona",
+    "name": "xona-agent/x-persona",
+    "callsTotal": 31,
+    "lastCalledAt": "2026-01-30T00:00:00.000Z",
+    "valueProcessed": "$1.10",
+    "priceUsd": 0
+   },
+   {
+    "resource": "https://x402.bannerchefbot.com/solana/banner/ca",
+    "name": "banner-chef-bot/solana-banner-ca",
+    "callsTotal": 31,
+    "lastCalledAt": "2026-01-13T00:00:00.000Z",
+    "valueProcessed": "$3.00",
+    "priceUsd": 0
+   }
+  ]
+ }
+}

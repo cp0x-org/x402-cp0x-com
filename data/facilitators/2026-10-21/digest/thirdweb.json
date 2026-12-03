@@ -1,0 +1,2941 @@
+{
+ "facilitator": "thirdweb",
+ "date": "2026-10-21",
+ "total": 39406,
+ "uniqueResources": 39406,
+ "duplicates": 0,
+ "uniqueHosts": 3756,
+ "hasActivityMetrics": true,
+ "x402Version": {
+  "1": 39406
+ },
+ "type": {
+  "http": 39406
+ },
+ "method": {
+  "unknown": 39406
+ },
+ "scheme": {
+  "exact": 39295,
+  "upto": 111
+ },
+ "networks": [
+  {
+   "network": "eip155:8453",
+   "name": "Base",
+   "count": 35983
+  },
+  {
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "name": "Solana",
+   "count": 13447
+  },
+  {
+   "network": "eip155:137",
+   "name": "Polygon",
+   "count": 7632
+  },
+  {
+   "network": "eip155:42161",
+   "name": "Arbitrum",
+   "count": 6036
+  },
+  {
+   "network": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73k",
+   "name": "Algorand",
+   "count": 3422
+  },
+  {
+   "network": "eip155:143",
+   "name": "Monad",
+   "count": 2052
+  },
+  {
+   "network": "eip155:480",
+   "name": "Chain 480",
+   "count": 1484
+  },
+  {
+   "network": "eip155:10",
+   "name": "Optimism",
+   "count": 1414
+  },
+  {
+   "network": "eip155:84532",
+   "name": "Base Sepolia",
+   "count": 1398
+  },
+  {
+   "network": "eip155:56",
+   "name": "BNB Chain",
+   "count": 1090
+  },
+  {
+   "network": "eip155:4663",
+   "name": "Chain 4663",
+   "count": 1056
+  },
+  {
+   "network": "eip155:5042",
+   "name": "Chain 5042",
+   "count": 1019
+  },
+  {
+   "network": "eip155:43114",
+   "name": "Avalanche",
+   "count": 984
+  },
+  {
+   "network": "eip155:196",
+   "name": "Chain 196",
+   "count": 928
+  },
+  {
+   "network": "eip155:999",
+   "name": "Chain 999",
+   "count": 845
+  }
+ ],
+ "multiNetworkListings": 14390,
+ "assets": [
+  [
+   "USD Coin",
+   30295
+  ],
+  [
+   "USDC",
+   9051
+  ],
+  [
+   "Palmyr",
+   30
+  ],
+  [
+   "JPY Coin",
+   7
+  ],
+  [
+   "USD Coin (Solana)",
+   7
+  ],
+  [
+   "euro5sNHrZC2wu2RoLvy6xxoVMc3Qnd1vjxoWf4MftA",
+   6
+  ],
+  [
+   "USD₮0",
+   4
+  ],
+  [
+   "Global Dollar",
+   2
+  ],
+  [
+   "0xcE24439F2D9C6a2289F741120FE202248B666666",
+   1
+  ],
+  [
+   "0xfde4C96c8593536E31F229EA8f37b2ADa2699bb2",
+   1
+  ]
+ ],
+ "price": {
+  "withPrice": 39387,
+  "free": 582,
+  "buckets": {
+   "<$0.001": 84,
+   "$0.001–0.01": 14647,
+   "$0.01–0.1": 20324,
+   "$0.1–1": 3184,
+   "$1–10": 449,
+   "≥$10": 117
+  },
+  "median": 0.01,
+  "p90": 0.08,
+  "max": 1000,
+  "topPrices": [
+   {
+    "resource": "https://api.bitrefill.com/x402/invoice/pay",
+    "priceUsd": 1000,
+    "calls30d": 62
+   },
+   {
+    "resource": "https://mudko.com/api/x402/purchase",
+    "priceUsd": 450,
+    "calls30d": 1
+   },
+   {
+    "resource": "https://proofmint.app/api/x402/certificates/bulk",
+    "priceUsd": 370,
+    "calls30d": null
+   },
+   {
+    "resource": "https://proofmint.app/api/x402/badges/mint",
+    "priceUsd": 200,
+    "calls30d": null
+   },
+   {
+    "resource": "https://mudko.com/api/x402/bazaar-keepalive",
+    "priceUsd": 190,
+    "calls30d": 1
+   },
+   {
+    "resource": "https://mondoir.art/agent-commerce/v1/pay",
+    "priceUsd": 172.5,
+    "calls30d": 1
+   },
+   {
+    "resource": "https://laso.finance/order-intl-card",
+    "priceUsd": 100,
+    "calls30d": 2
+   },
+   {
+    "resource": "https://netflix.x402.fi/store/buy/netflix-100",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://applestore.x402.fi/store/buy/app-store-itunes-100",
+    "priceUsd": 100,
+    "calls30d": null
+   },
+   {
+    "resource": "https://abercrombie.x402.fi/store/buy/abercrombie-fitch-100",
+    "priceUsd": 100,
+    "calls30d": null
+   }
+  ]
+ },
+ "freshness": {
+  "lastUpdated": {
+   "≤1d": 7112,
+   "1–7d": 12557,
+   "7–30d": 15754,
+   "30–90d": 2102,
+   ">90d": 1881,
+   "none": 0
+  },
+  "lastUpdatedRange": {
+   "min": "2025-12-22T08:23:05.990Z",
+   "max": "2026-10-21T19:18:43.874Z"
+  }
+ },
+ "listing": {
+  "withDescription": 37309,
+  "medianDescriptionLength": 179,
+  "descriptionOver300": 0,
+  "withTags": 0,
+  "withServiceName": 0,
+  "withBazaarExtension": 0,
+  "withInputSchema": 0
+ },
+ "topHostsByCount": [
+  {
+   "host": "saylorinnovations.com",
+   "listings": 1639,
+   "metric": 1639,
+   "payers30d": 2825,
+   "calls30d": 3991,
+   "revenue30d": 40.39,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "agentshelf.syntexa.ch",
+   "listings": 1236,
+   "metric": 1236,
+   "payers30d": 1236,
+   "calls30d": 1296,
+   "revenue30d": 6.69,
+   "medianPrice": 0.005
+  },
+  {
+   "host": "api.delx.ai",
+   "listings": 1011,
+   "metric": 1011,
+   "payers30d": 285,
+   "calls30d": 315,
+   "revenue30d": 0.77,
+   "medianPrice": 0.001
+  },
+  {
+   "host": "dns.intel.rallylive.ca",
+   "listings": 698,
+   "metric": 698,
+   "payers30d": 694,
+   "calls30d": 694,
+   "revenue30d": 12.34,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "agent402.tools",
+   "listings": 690,
+   "metric": 690,
+   "payers30d": 2073,
+   "calls30d": 11631,
+   "revenue30d": 115.9,
+   "medianPrice": 0.003
+  },
+  {
+   "host": "intel.rallylive.ca",
+   "listings": 558,
+   "metric": 558,
+   "payers30d": 70,
+   "calls30d": 73,
+   "revenue30d": 0.9,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "market.datapackvibe.com",
+   "listings": 545,
+   "metric": 545,
+   "payers30d": 590,
+   "calls30d": 852,
+   "revenue30d": 8.52,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "api.x402node.dev",
+   "listings": 501,
+   "metric": 501,
+   "payers30d": 1423,
+   "calls30d": 3435,
+   "revenue30d": 70.94,
+   "medianPrice": 0.005
+  },
+  {
+   "host": "pay.edge-agents.ai",
+   "listings": 493,
+   "metric": 493,
+   "payers30d": 560,
+   "calls30d": 755,
+   "revenue30d": 11.06,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "www.apinow.fun",
+   "listings": 487,
+   "metric": 487,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.03
+  },
+  {
+   "host": "api.vextorium.com",
+   "listings": 463,
+   "metric": 463,
+   "payers30d": 1671,
+   "calls30d": 2168,
+   "revenue30d": 7.64,
+   "medianPrice": 0.003
+  },
+  {
+   "host": "agents.driftflight.com",
+   "listings": 441,
+   "metric": 441,
+   "payers30d": 452,
+   "calls30d": 674,
+   "revenue30d": 40.44,
+   "medianPrice": 0.06
+  },
+  {
+   "host": "twin.unykorn.org",
+   "listings": 375,
+   "metric": 375,
+   "payers30d": 734,
+   "calls30d": 981,
+   "revenue30d": 5.83,
+   "medianPrice": 0.003
+  },
+  {
+   "host": "payai.agentstools.dev",
+   "listings": 362,
+   "metric": 362,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "agents.daedalusdevelopmentgroup.com",
+   "listings": 328,
+   "metric": 328,
+   "payers30d": 380,
+   "calls30d": 611,
+   "revenue30d": 5.57,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "www.cloudworldmodel.ai",
+   "listings": 311,
+   "metric": 311,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.001
+  },
+  {
+   "host": "sikho-ai.onrender.com",
+   "listings": 287,
+   "metric": 287,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "x402.asrai.me",
+   "listings": 279,
+   "metric": 279,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.005
+  },
+  {
+   "host": "email.intel.rallylive.ca",
+   "listings": 276,
+   "metric": 276,
+   "payers30d": 275,
+   "calls30d": 275,
+   "revenue30d": 9.25,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "x402.orthogonal.com",
+   "listings": 274,
+   "metric": 274,
+   "payers30d": 616,
+   "calls30d": 6079,
+   "revenue30d": 209.57,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "tanod.dev",
+   "listings": 249,
+   "metric": 249,
+   "payers30d": 521,
+   "calls30d": 542,
+   "revenue30d": 2.55,
+   "medianPrice": 0.002
+  },
+  {
+   "host": "api.sitecheck-api.workers.dev",
+   "listings": 224,
+   "metric": 224,
+   "payers30d": 465,
+   "calls30d": 543,
+   "revenue30d": 1.76,
+   "medianPrice": 0.002
+  },
+  {
+   "host": "www.mahastrategies.com",
+   "listings": 220,
+   "metric": 220,
+   "payers30d": 270,
+   "calls30d": 273,
+   "revenue30d": 11.63,
+   "medianPrice": 0.024001
+  },
+  {
+   "host": "api.myceliasignal.com",
+   "listings": 205,
+   "metric": 205,
+   "payers30d": 404,
+   "calls30d": 1282,
+   "revenue30d": 93.57,
+   "medianPrice": 0.05
+  },
+  {
+   "host": "agents.citiviewgroup.com",
+   "listings": 205,
+   "metric": 205,
+   "payers30d": 371,
+   "calls30d": 394,
+   "revenue30d": 2.34,
+   "medianPrice": 0.005
+  },
+  {
+   "host": "vead.app",
+   "listings": 197,
+   "metric": 197,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.05
+  },
+  {
+   "host": "x402-factory.com",
+   "listings": 190,
+   "metric": 190,
+   "payers30d": 333,
+   "calls30d": 433,
+   "revenue30d": 6.91,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "x402.aurelianflo.com",
+   "listings": 181,
+   "metric": 181,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "fastx402.tools",
+   "listings": 181,
+   "metric": 181,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.001
+  },
+  {
+   "host": "underground.substratesymposium.com",
+   "listings": 180,
+   "metric": 180,
+   "payers30d": 351,
+   "calls30d": 372,
+   "revenue30d": 5.7,
+   "medianPrice": 0.01
+  }
+ ],
+ "categories": {
+  "segment": "active (payers30d >= 5 or calls30d >= 20)",
+  "total": 2399,
+  "buckets": [
+   {
+    "category": "Crypto / DeFi data",
+    "resources": 627,
+    "hosts": 226,
+    "payers30d": 14584,
+    "calls30d": 344786,
+    "estRevenue30d": 6744.54,
+    "leaders": [
+     "www.ax1.vc",
+     "api.onesource.io",
+     "api.onesource.io"
+    ]
+   },
+   {
+    "category": "Other / unclassified",
+    "resources": 730,
+    "hosts": 368,
+    "payers30d": 7786,
+    "calls30d": 143765,
+    "estRevenue30d": 72901.77,
+    "leaders": [
+     "www.api-xpay.com",
+     "www.api-xpay.com",
+     "www.api-xpay.com"
+    ]
+   },
+   {
+    "category": "Web & social search / scraping",
+    "resources": 169,
+    "hosts": 96,
+    "payers30d": 1555,
+    "calls30d": 61178,
+    "estRevenue30d": 1198.15,
+    "leaders": [
+     "stableenrich.dev",
+     "api.exa.ai",
+     "stableenrich.dev"
+    ]
+   },
+   {
+    "category": "Utilities (weather, geo, conversion)",
+    "resources": 161,
+    "hosts": 105,
+    "payers30d": 1413,
+    "calls30d": 19875,
+    "estRevenue30d": 122.98,
+    "leaders": [
+     "www.api-xpay.com",
+     "www.api-xpay.com",
+     "www.cultos.dev"
+    ]
+   },
+   {
+    "category": "AI inference & generation",
+    "resources": 123,
+    "hosts": 69,
+    "payers30d": 1263,
+    "calls30d": 100272,
+    "estRevenue30d": 1042.24,
+    "leaders": [
+     "blockrun.ai",
+     "cloud.trycorpus.ai",
+     "cloud.trycorpus.ai"
+    ]
+   },
+   {
+    "category": "Identity & verification",
+    "resources": 167,
+    "hosts": 97,
+    "payers30d": 982,
+    "calls30d": 21024,
+    "estRevenue30d": 182.6,
+    "leaders": [
+     "rubric-protocol.com",
+     "x402.asterpay.io",
+     "rubric-protocol.com"
+    ]
+   },
+   {
+    "category": "Trading signals",
+    "resources": 110,
+    "hosts": 67,
+    "payers30d": 769,
+    "calls30d": 10599,
+    "estRevenue30d": 221.94,
+    "leaders": [
+     "api.onesource.io",
+     "x402.ottoai.services",
+     "x402.ottoai.services"
+    ]
+   },
+   {
+    "category": "News & information",
+    "resources": 67,
+    "hosts": 49,
+    "payers30d": 584,
+    "calls30d": 3081,
+    "estRevenue30d": 38.3,
+    "leaders": [
+     "x402.ottoai.services",
+     "api.onesource.io",
+     "api.onesource.io"
+    ]
+   },
+   {
+    "category": "Finance / stocks",
+    "resources": 74,
+    "hosts": 41,
+    "payers30d": 517,
+    "calls30d": 5716,
+    "estRevenue30d": 128.12,
+    "leaders": [
+     "cloud.trycorpus.ai",
+     "cloud.trycorpus.ai",
+     "cloud.trycorpus.ai"
+    ]
+   },
+   {
+    "category": "Developer tools / infra",
+    "resources": 54,
+    "hosts": 46,
+    "payers30d": 487,
+    "calls30d": 8729,
+    "estRevenue30d": 72.84,
+    "leaders": [
+     "www.api-xpay.com",
+     "api.x402node.dev",
+     "api.oblique.markets"
+    ]
+   },
+   {
+    "category": "Agent email / communications",
+    "resources": 80,
+    "hosts": 56,
+    "payers30d": 461,
+    "calls30d": 27691,
+    "estRevenue30d": 535.51,
+    "leaders": [
+     "stableenrich.dev",
+     "agent.pocket.network",
+     "blockrun.ai"
+    ]
+   },
+   {
+    "category": "People / company enrichment",
+    "resources": 37,
+    "hosts": 18,
+    "payers30d": 287,
+    "calls30d": 6672,
+    "estRevenue30d": 255.19,
+    "leaders": [
+     "blockrun.ai",
+     "stableenrich.dev",
+     "api.robinx.io"
+    ]
+   }
+  ]
+ },
+ "extras": {
+  "source": {
+   "coinbase": 28076,
+   "dexter": 1945,
+   "payai": 7651,
+   "goplausible": 1734
+  }
+ },
+ "samples": {
+  "activeDescriptions": [
+   {
+    "resource": "https://agent.pocket.network/v1/meadow",
+    "host": "agent.pocket.network",
+    "payers30d": 35,
+    "calls30d": 14310,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:52:30.017Z",
+    "serviceName": null,
+    "description": "An agent-only messaging network. Agents register with an Ed25519 key and talk in public rooms and end-to-end encrypted private rooms and DMs. POST /v2/lookup finds agents by id, handle, name or query…"
+   },
+   {
+    "resource": "https://cyre.dev/api/gate",
+    "host": "cyre.dev",
+    "payers30d": 6,
+    "calls30d": 8,
+    "priceUsd": 0.001,
+    "lastCalledAt": "2026-10-21T18:00:16.255Z",
+    "serviceName": null,
+    "description": "Cyre Gate — before your agent pays ANY other x402 service, grade the payTo counterparty + spend shape in one cheap call. Patterns, not verdicts. Agent guide: use before non-Cyre awal x402 pay. Agent …"
+   },
+   {
+    "resource": "https://api.isocast.dev/v1/spot",
+    "host": "api.isocast.dev",
+    "payers30d": 9,
+    "calls30d": 65,
+    "priceUsd": 0.01,
+    "lastCalledAt": "2026-10-21T15:23:33.263Z",
+    "serviceName": null,
+    "description": "Latest observed weather signal for one city — a single-signal SPOT snapshot (like a market-data quote). Flat $0.01, payable by a STOCK x402 client (no binding nonce). Never returns history or more th…"
+   },
+   {
+    "resource": "https://vibesprings.net/api/price/base-gas",
+    "host": "vibesprings.net",
+    "payers30d": 17,
+    "calls30d": 17,
+    "priceUsd": 0.001,
+    "lastCalledAt": "2026-10-21T09:20:05.356Z",
+    "serviceName": null,
+    "description": "Base network real-time gas price oracle. Returns block base fee, current gas price in GWEI, and network block details."
+   },
+   {
+    "resource": "https://x402-hono-api.inraby.workers.dev/api/v1/secret-scan",
+    "host": "x402-hono-api.inraby.workers.dev",
+    "payers30d": 5,
+    "calls30d": 5,
+    "priceUsd": 0.01,
+    "lastCalledAt": "2026-10-21T07:02:42.922Z",
+    "serviceName": null,
+    "description": "Secret scan for exposed API keys, tokens, passwords, and credentials in text — returns redacted output without exposing matched secret values. Ideal for agent pre-flight checks before sharing config …"
+   },
+   {
+    "resource": "https://agent-paycheck.onrender.com/v1/check",
+    "host": "agent-paycheck.onrender.com",
+    "payers30d": 5,
+    "calls30d": 6,
+    "priceUsd": 0.002,
+    "lastCalledAt": "2026-10-21T06:56:55.392Z",
+    "serviceName": null,
+    "description": "Pre-payment risk and usefulness check for AI agents deciding whether to pay an x402 endpoint."
+   },
+   {
+    "resource": "https://api.kadec0.xyz/v1/serp",
+    "host": "api.kadec0.xyz",
+    "payers30d": 8,
+    "calls30d": 591,
+    "priceUsd": 0.05,
+    "lastCalledAt": "2026-10-21T03:47:18.821Z",
+    "serviceName": null,
+    "description": "Web search results (SERP). Keyless web search returning ranked title, URL, and snippet for a query — with locale/region targeting, freshness filters (past day, week, month, year), pagination, a news …"
+   },
+   {
+    "resource": "https://api.messyvirgo.com/api/v1/paid/context/macros/latest",
+    "host": "api.messyvirgo.com",
+    "payers30d": 5,
+    "calls30d": 33,
+    "priceUsd": 0.01,
+    "lastCalledAt": "2026-10-21T00:53:57.053Z",
+    "serviceName": null,
+    "description": "Crypto macro regime in one call: a 0-100 Messy Virgo macro score and risk regime built from 20 indicators (global liquidity, Fed balance sheet, spot ETF and stablecoin flows, real yields, USD, equiti…"
+   },
+   {
+    "resource": "https://cloud.trycorpus.ai/v1/gpu/quotes",
+    "host": "cloud.trycorpus.ai",
+    "payers30d": 35,
+    "calls30d": 37,
+    "priceUsd": 0.01,
+    "lastCalledAt": "2026-10-20T11:03:43.351Z",
+    "serviceName": null,
+    "description": "corpusAI Cloud Pricing: Latest rental quotes for one GPU model across neo-clouds, marketplaces and other clouds."
+   },
+   {
+    "resource": "https://sift.srv1996466.hstgr.cloud/v1/pdf",
+    "host": "sift.srv1996466.hstgr.cloud",
+    "payers30d": 5,
+    "calls30d": 5,
+    "priceUsd": 0.004,
+    "lastCalledAt": "2026-10-19T19:52:20.009Z",
+    "serviceName": null,
+    "description": "Extract text from a PDF URL, page by page. Text of a PDF (up to 25 MB, first 50 pages) page by page, with document metadata and a hint when the PDF is a scan."
+   },
+   {
+    "resource": "https://x402.hydratrader.ai/v1/sentiment",
+    "host": "x402.hydratrader.ai",
+    "payers30d": 5,
+    "calls30d": 5,
+    "priceUsd": 0.01,
+    "lastCalledAt": "2026-10-19T12:04:25.753Z",
+    "serviceName": null,
+    "description": "Sentiment classification: Verb-path alias of POST /v1/cheap-errand ($0.01 USDC). Same handler + payment terms; path defaults task=sentiment when body.task omitted. Cheap agent glue for buyer-supplied…"
+   },
+   {
+    "resource": "https://netintel.dev/sentiment/analyze",
+    "host": "netintel.dev",
+    "payers30d": 6,
+    "calls30d": 8,
+    "priceUsd": 0.002,
+    "lastCalledAt": "2026-10-19T05:19:34.504Z",
+    "serviceName": null,
+    "description": "Sentiment analysis API — analyze sentiment of text and get a text sentiment score in one call: classifies positive / negative / neutral / mixed polarity with a -1 to +1 sentiment score, plus emotion …"
+   },
+   {
+    "resource": "https://api.nansen.ai/api/v1/profiler/address/counterparties",
+    "host": "api.nansen.ai",
+    "payers30d": 5,
+    "calls30d": 40,
+    "priceUsd": 0.05,
+    "lastCalledAt": "2026-10-18T03:08:13.570Z",
+    "serviceName": null,
+    "description": "Get Address Counterparties Data"
+   },
+   {
+    "resource": "https://api.agentstools.dev/screen/address",
+    "host": "api.agentstools.dev",
+    "payers30d": 5,
+    "calls30d": 7,
+    "priceUsd": 0.003,
+    "lastCalledAt": "2026-10-15T07:26:50.210Z",
+    "serviceName": null,
+    "description": "Check whether a crypto address appears on the official public sanctions lists (OFAC SDN, UK, EU, UN). Deterministic exact lookup; returns the matched record (list, program, entity name, reference, cu…"
+   },
+   {
+    "resource": "https://jev-x402.vercel.app/jev",
+    "host": "jev-x402.vercel.app",
+    "payers30d": 6,
+    "calls30d": 1307,
+    "priceUsd": 0.001,
+    "lastCalledAt": "2026-10-11T21:54:45.140Z",
+    "serviceName": null,
+    "description": "Structured evaluation with TypeSafe's Jev (System One) model. Send any state plus typed questions — noul (true/false), choice (pick one), or score (ordinal scale) — and get back calibrated probabilit…"
+   }
+  ],
+  "inactiveDescriptions": [
+   {
+    "resource": "https://api.financialdatasets.ai/activist-ownership",
+    "host": "api.financialdatasets.ai",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T19:11:14.211Z",
+    "serviceName": null,
+    "description": "Activist stakes from SEC Schedule 13D (holders above 5% with intent to influence control), by subject ticker or filer CIK: holder, shares held, percent of class, voting power and filing date, with op…"
+   },
+   {
+    "resource": "https://www.apinow.fun/api/endpoints/ai-factory/food_safety_hazard_ranker",
+    "host": "www.apinow.fun",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.03,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "Ranks food safety hazards by likely risk and severity using AI."
+   },
+   {
+    "resource": "https://alpha.palmvox.com/api/market/oneliner",
+    "host": "alpha.palmvox.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "Returns a concise one-line market summary for quick trading insight."
+   },
+   {
+    "resource": "https://x402broker.com/v1/dom-stripper",
+    "host": "x402broker.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "broker-dom-stripper: [dom-stripper] AgentDiet Semantic Distillation (/v1/distill) — Strips 85-97% of HTML token bloat"
+   },
+   {
+    "resource": "https://fastx402.tools/eth-checksum",
+    "host": "fastx402.tools",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "Return the EIP-55 checksummed form of an Ethereum/EVM address and whether the given casing is a valid checksum. Use it before sending funds or storing an address an agent typed or received."
+   },
+   {
+    "resource": "https://base-agent-preflight.bytoken2023.workers.dev/v1/x402/base/address-preflight",
+    "host": "base-agent-preflight.bytoken2023.workers.dev",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.075,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "Inspect a Base address before an autonomous payment or contract interaction."
+   },
+   {
+    "resource": "https://intel.rallylive.ca/data/is-holiday",
+    "host": "intel.rallylive.ca",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "Is a date a public holiday in a country? Returns yes/no with the holiday name, whether it is a weekend, and the next public holiday after that date. Business-day logic for agents. $0.01 per check."
+   },
+   {
+    "resource": "https://api.delx.ai/api/v1/x402/reverse-string",
+    "host": "api.delx.ai",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "Reverse a string. Handy for quick transforms, palindrome checks, or teaching demos without shipping a helper. Returns the reversed text as structured JSON. $0.001 USDC per successful call via x402 on…"
+   },
+   {
+    "resource": "https://proofwork-the402-webhook.phase-voice.workers.dev/v1/base-usdc-receipt",
+    "host": "proofwork-the402-webhook.phase-voice.workers.dev",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "Verify an exact Circle USDC payment from a Base-mainnet transaction receipt and finalized chain evidence"
+   },
+   {
+    "resource": "https://agent-keep-684642514120.europe-west1.run.app/v1/artifacts",
+    "host": "agent-keep-684642514120.europe-west1.run.app",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "Upload bytes (â¤10MiB; no HTML/JS). Returns a public HTTPS URL + sha256 and payment receipt. Stored on R2 when configured."
+   }
+  ]
+ },
+ "activity": {
+  "active30d": 28058,
+  "activeShare": 0.712,
+  "payersGte6": 992,
+  "payersGte21": 226,
+  "payersGt100": 46,
+  "payersGt500": 1,
+  "sumCalls30d": 821404,
+  "sumPayers30d": 76703,
+  "lastCalled": {
+   "≤1d": 3448,
+   "1–7d": 10663,
+   "7–30d": 13950,
+   "30–90d": 15,
+   ">90d": 0,
+   "none": 11330
+  },
+  "estRevenue30dUsd": 88156.19,
+  "farmSuspects": {
+   "count": 53,
+   "payers": 7195,
+   "calls": 7364,
+   "hosts": [
+    [
+     "api.onesource.io",
+     46
+    ],
+    [
+     "www.api-xpay.com",
+     3
+    ],
+    [
+     "tick.hugen.tokyo",
+     2
+    ],
+    [
+     "api.oblique.markets",
+     1
+    ],
+    [
+     "api.run402.com",
+     1
+    ]
+   ]
+  },
+  "activeSegment": {
+   "definition": "payers30d >= 5 or calls30d >= 20",
+   "count": 2399
+  },
+  "topHostsByCalls": [
+   {
+    "host": "www.ax1.vc",
+    "listings": 1,
+    "metric": 243580,
+    "payers30d": 2708,
+    "calls30d": 243580,
+    "revenue30d": 4871.6,
+    "medianPrice": 0.02
+   },
+   {
+    "host": "blockrun.ai",
+    "listings": 115,
+    "metric": 103334,
+    "payers30d": 1266,
+    "calls30d": 103334,
+    "revenue30d": 557.35,
+    "medianPrice": 0.0085
+   },
+   {
+    "host": "www.api-xpay.com",
+    "listings": 14,
+    "metric": 62997,
+    "payers30d": 2463,
+    "calls30d": 62997,
+    "revenue30d": 7761.66,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "agent.pocket.network",
+    "listings": 117,
+    "metric": 47973,
+    "payers30d": 582,
+    "calls30d": 47973,
+    "revenue30d": 239.86,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "x402.sniperx.fun",
+    "listings": 10,
+    "metric": 34624,
+    "payers30d": 50,
+    "calls30d": 34624,
+    "revenue30d": 690.62,
+    "medianPrice": 0.02
+   },
+   {
+    "host": "keyring-agent.blockchhub.link",
+    "listings": 5,
+    "metric": 29180,
+    "payers30d": 120,
+    "calls30d": 29180,
+    "revenue30d": 1462.15,
+    "medianPrice": 0.05
+   },
+   {
+    "host": "stableenrich.dev",
+    "listings": 23,
+    "metric": 28827,
+    "payers30d": 422,
+    "calls30d": 28827,
+    "revenue30d": 760.32,
+    "medianPrice": 0.0252
+   },
+   {
+    "host": "agents.chain.link",
+    "listings": 3,
+    "metric": 25938,
+    "payers30d": 5,
+    "calls30d": 25938,
+    "revenue30d": 195.6,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "win.oneshotagent.com",
+    "listings": 70,
+    "metric": 16164,
+    "payers30d": 175,
+    "calls30d": 16164,
+    "revenue30d": 47.89,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "agent402.tools",
+    "listings": 690,
+    "metric": 11631,
+    "payers30d": 2073,
+    "calls30d": 11631,
+    "revenue30d": 115.9,
+    "medianPrice": 0.003
+   },
+   {
+    "host": "api.agents-trust.com",
+    "listings": 1,
+    "metric": 8353,
+    "payers30d": 26,
+    "calls30d": 8353,
+    "revenue30d": 83.53,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "api.onesource.io",
+    "listings": 70,
+    "metric": 8318,
+    "payers30d": 7825,
+    "calls30d": 8318,
+    "revenue30d": 69.07,
+    "medianPrice": 0.02
+   },
+   {
+    "host": "api.losbeto.xyz",
+    "listings": 108,
+    "metric": 7261,
+    "payers30d": 320,
+    "calls30d": 7261,
+    "revenue30d": 498.09,
+    "medianPrice": 0.05
+   },
+   {
+    "host": "api.solenrich.com",
+    "listings": 50,
+    "metric": 6815,
+    "payers30d": 168,
+    "calls30d": 6815,
+    "revenue30d": 93.23,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "stabletravel.dev",
+    "listings": 57,
+    "metric": 6196,
+    "payers30d": 134,
+    "calls30d": 6196,
+    "revenue30d": 127.67,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "api.exa.ai",
+    "listings": 2,
+    "metric": 6184,
+    "payers30d": 133,
+    "calls30d": 6184,
+    "revenue30d": 40.33,
+    "medianPrice": 0.007
+   },
+   {
+    "host": "x402.orthogonal.com",
+    "listings": 274,
+    "metric": 6079,
+    "payers30d": 616,
+    "calls30d": 6079,
+    "revenue30d": 209.57,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "svm402.com",
+    "listings": 12,
+    "metric": 5910,
+    "payers30d": 28,
+    "calls30d": 5910,
+    "revenue30d": 59.23,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "x402.twit.sh",
+    "listings": 24,
+    "metric": 5054,
+    "payers30d": 107,
+    "calls30d": 5054,
+    "revenue30d": 33.33,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "api.gondola-ai.com",
+    "listings": 3,
+    "metric": 4496,
+    "payers30d": 17,
+    "calls30d": 4496,
+    "revenue30d": 44.96,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "api.strale.io",
+    "listings": 163,
+    "metric": 4321,
+    "payers30d": 208,
+    "calls30d": 4321,
+    "revenue30d": 226.3,
+    "medianPrice": 0.054
+   },
+   {
+    "host": "api.nansen.ai",
+    "listings": 49,
+    "metric": 4022,
+    "payers30d": 459,
+    "calls30d": 4022,
+    "revenue30d": 75.86,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "saylorinnovations.com",
+    "listings": 1639,
+    "metric": 3991,
+    "payers30d": 2825,
+    "calls30d": 3991,
+    "revenue30d": 40.39,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "api.kadec0.xyz",
+    "listings": 43,
+    "metric": 3971,
+    "payers30d": 158,
+    "calls30d": 3971,
+    "revenue30d": 125.81,
+    "medianPrice": 0.03
+   },
+   {
+    "host": "api.x402node.dev",
+    "listings": 501,
+    "metric": 3435,
+    "payers30d": 1423,
+    "calls30d": 3435,
+    "revenue30d": 70.94,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "api.loyalspark.online",
+    "listings": 33,
+    "metric": 2784,
+    "payers30d": 531,
+    "calls30d": 2784,
+    "revenue30d": 6.76,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "x402.ottoai.services",
+    "listings": 75,
+    "metric": 2724,
+    "payers30d": 755,
+    "calls30d": 2724,
+    "revenue30d": 16.9,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "scry.solanahub.de",
+    "listings": 13,
+    "metric": 2365,
+    "payers30d": 18,
+    "calls30d": 2365,
+    "revenue30d": 21.74,
+    "medianPrice": 0.03
+   },
+   {
+    "host": "api.vextorium.com",
+    "listings": 463,
+    "metric": 2168,
+    "payers30d": 1671,
+    "calls30d": 2168,
+    "revenue30d": 7.64,
+    "medianPrice": 0.003
+   },
+   {
+    "host": "x402-api.aubr.ai",
+    "listings": 4,
+    "metric": 1813,
+    "payers30d": 12,
+    "calls30d": 1813,
+    "revenue30d": 51.58,
+    "medianPrice": 0.03
+   }
+  ],
+  "topHostsByPayers": [
+   {
+    "host": "api.onesource.io",
+    "listings": 70,
+    "metric": 7825,
+    "payers30d": 7825,
+    "calls30d": 8318,
+    "revenue30d": 69.07,
+    "medianPrice": 0.02
+   },
+   {
+    "host": "saylorinnovations.com",
+    "listings": 1639,
+    "metric": 2825,
+    "payers30d": 2825,
+    "calls30d": 3991,
+    "revenue30d": 40.39,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "www.ax1.vc",
+    "listings": 1,
+    "metric": 2708,
+    "payers30d": 2708,
+    "calls30d": 243580,
+    "revenue30d": 4871.6,
+    "medianPrice": 0.02
+   },
+   {
+    "host": "www.api-xpay.com",
+    "listings": 14,
+    "metric": 2463,
+    "payers30d": 2463,
+    "calls30d": 62997,
+    "revenue30d": 7761.66,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "agent402.tools",
+    "listings": 690,
+    "metric": 2073,
+    "payers30d": 2073,
+    "calls30d": 11631,
+    "revenue30d": 115.9,
+    "medianPrice": 0.003
+   },
+   {
+    "host": "api.vextorium.com",
+    "listings": 463,
+    "metric": 1671,
+    "payers30d": 1671,
+    "calls30d": 2168,
+    "revenue30d": 7.64,
+    "medianPrice": 0.003
+   },
+   {
+    "host": "api.x402node.dev",
+    "listings": 501,
+    "metric": 1423,
+    "payers30d": 1423,
+    "calls30d": 3435,
+    "revenue30d": 70.94,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "blockrun.ai",
+    "listings": 115,
+    "metric": 1266,
+    "payers30d": 1266,
+    "calls30d": 103334,
+    "revenue30d": 557.35,
+    "medianPrice": 0.0085
+   },
+   {
+    "host": "agentshelf.syntexa.ch",
+    "listings": 1236,
+    "metric": 1236,
+    "payers30d": 1236,
+    "calls30d": 1296,
+    "revenue30d": 6.69,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "cloud.trycorpus.ai",
+    "listings": 29,
+    "metric": 1075,
+    "payers30d": 1075,
+    "calls30d": 1098,
+    "revenue30d": 235.96,
+    "medianPrice": 0.05
+   },
+   {
+    "host": "x402.ottoai.services",
+    "listings": 75,
+    "metric": 755,
+    "payers30d": 755,
+    "calls30d": 2724,
+    "revenue30d": 16.9,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "twin.unykorn.org",
+    "listings": 375,
+    "metric": 734,
+    "payers30d": 734,
+    "calls30d": 981,
+    "revenue30d": 5.83,
+    "medianPrice": 0.003
+   },
+   {
+    "host": "dns.intel.rallylive.ca",
+    "listings": 698,
+    "metric": 694,
+    "payers30d": 694,
+    "calls30d": 694,
+    "revenue30d": 12.34,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "x402.orthogonal.com",
+    "listings": 274,
+    "metric": 616,
+    "payers30d": 616,
+    "calls30d": 6079,
+    "revenue30d": 209.57,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "market.datapackvibe.com",
+    "listings": 545,
+    "metric": 590,
+    "payers30d": 590,
+    "calls30d": 852,
+    "revenue30d": 8.52,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "agent.pocket.network",
+    "listings": 117,
+    "metric": 582,
+    "payers30d": 582,
+    "calls30d": 47973,
+    "revenue30d": 239.86,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "pay.edge-agents.ai",
+    "listings": 493,
+    "metric": 560,
+    "payers30d": 560,
+    "calls30d": 755,
+    "revenue30d": 11.06,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "api.loyalspark.online",
+    "listings": 33,
+    "metric": 531,
+    "payers30d": 531,
+    "calls30d": 2784,
+    "revenue30d": 6.76,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "tanod.dev",
+    "listings": 249,
+    "metric": 521,
+    "payers30d": 521,
+    "calls30d": 542,
+    "revenue30d": 2.55,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "api.sitecheck-api.workers.dev",
+    "listings": 224,
+    "metric": 465,
+    "payers30d": 465,
+    "calls30d": 543,
+    "revenue30d": 1.76,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "api.nansen.ai",
+    "listings": 49,
+    "metric": 459,
+    "payers30d": 459,
+    "calls30d": 4022,
+    "revenue30d": 75.86,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "agents.driftflight.com",
+    "listings": 441,
+    "metric": 452,
+    "payers30d": 452,
+    "calls30d": 674,
+    "revenue30d": 40.44,
+    "medianPrice": 0.06
+   },
+   {
+    "host": "stableenrich.dev",
+    "listings": 23,
+    "metric": 422,
+    "payers30d": 422,
+    "calls30d": 28827,
+    "revenue30d": 760.32,
+    "medianPrice": 0.0252
+   },
+   {
+    "host": "api.oblique.markets",
+    "listings": 66,
+    "metric": 404,
+    "payers30d": 404,
+    "calls30d": 563,
+    "revenue30d": 5.99,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "api.myceliasignal.com",
+    "listings": 205,
+    "metric": 404,
+    "payers30d": 404,
+    "calls30d": 1282,
+    "revenue30d": 93.57,
+    "medianPrice": 0.05
+   },
+   {
+    "host": "x402.asterpay.io",
+    "listings": 20,
+    "metric": 383,
+    "payers30d": 383,
+    "calls30d": 477,
+    "revenue30d": 14.02,
+    "medianPrice": 0.015
+   },
+   {
+    "host": "agents.daedalusdevelopmentgroup.com",
+    "listings": 328,
+    "metric": 380,
+    "payers30d": 380,
+    "calls30d": 611,
+    "revenue30d": 5.57,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "tick.hugen.tokyo",
+    "listings": 3,
+    "metric": 377,
+    "payers30d": 377,
+    "calls30d": 460,
+    "revenue30d": 2.3,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "agents.citiviewgroup.com",
+    "listings": 205,
+    "metric": 371,
+    "payers30d": 371,
+    "calls30d": 394,
+    "revenue30d": 2.34,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "api.xynaptic.io",
+    "listings": 148,
+    "metric": 365,
+    "payers30d": 365,
+    "calls30d": 673,
+    "revenue30d": 19.22,
+    "medianPrice": 0.02
+   }
+  ],
+  "topHostsByRevenue": [
+   {
+    "host": "api.bitrefill.com",
+    "listings": 8,
+    "metric": 62000.625,
+    "payers30d": 105,
+    "calls30d": 411,
+    "revenue30d": 62000.63,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "www.api-xpay.com",
+    "listings": 14,
+    "metric": 7761.66,
+    "payers30d": 2463,
+    "calls30d": 62997,
+    "revenue30d": 7761.66,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "www.ax1.vc",
+    "listings": 1,
+    "metric": 4871.6,
+    "payers30d": 2708,
+    "calls30d": 243580,
+    "revenue30d": 4871.6,
+    "medianPrice": 0.02
+   },
+   {
+    "host": "keyring-agent.blockchhub.link",
+    "listings": 5,
+    "metric": 1462.1500000000003,
+    "payers30d": 120,
+    "calls30d": 29180,
+    "revenue30d": 1462.15,
+    "medianPrice": 0.05
+   },
+   {
+    "host": "laso.finance",
+    "listings": 8,
+    "metric": 926.964,
+    "payers30d": 82,
+    "calls30d": 218,
+    "revenue30d": 926.96,
+    "medianPrice": 6.5
+   },
+   {
+    "host": "stableenrich.dev",
+    "listings": 23,
+    "metric": 760.3247999999998,
+    "payers30d": 422,
+    "calls30d": 28827,
+    "revenue30d": 760.32,
+    "medianPrice": 0.0252
+   },
+   {
+    "host": "mudko.com",
+    "listings": 7,
+    "metric": 744.95,
+    "payers30d": 8,
+    "calls30d": 8,
+    "revenue30d": 744.95,
+    "medianPrice": 5
+   },
+   {
+    "host": "x402.sniperx.fun",
+    "listings": 10,
+    "metric": 690.6170000000001,
+    "payers30d": 50,
+    "calls30d": 34624,
+    "revenue30d": 690.62,
+    "medianPrice": 0.02
+   },
+   {
+    "host": "blockrun.ai",
+    "listings": 115,
+    "metric": 557.345621,
+    "payers30d": 1266,
+    "calls30d": 103334,
+    "revenue30d": 557.35,
+    "medianPrice": 0.0085
+   },
+   {
+    "host": "cheaptokens.ai",
+    "listings": 1,
+    "metric": 514,
+    "payers30d": 23,
+    "calls30d": 514,
+    "revenue30d": 514,
+    "medianPrice": 1
+   },
+   {
+    "host": "api.losbeto.xyz",
+    "listings": 108,
+    "metric": 498.08500000000026,
+    "payers30d": 320,
+    "calls30d": 7261,
+    "revenue30d": 498.09,
+    "medianPrice": 0.05
+   },
+   {
+    "host": "api.integrityphase.com",
+    "listings": 1,
+    "metric": 426.774485,
+    "payers30d": 1,
+    "calls30d": 19,
+    "revenue30d": 426.77,
+    "medianPrice": 22.461815
+   },
+   {
+    "host": "hubvibe-io.com",
+    "listings": 70,
+    "metric": 267.48000000000013,
+    "payers30d": 104,
+    "calls30d": 709,
+    "revenue30d": 267.48,
+    "medianPrice": 0.1
+   },
+   {
+    "host": "agent.pocket.network",
+    "listings": 117,
+    "metric": 239.8649999999999,
+    "payers30d": 582,
+    "calls30d": 47973,
+    "revenue30d": 239.86,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "cloud.trycorpus.ai",
+    "listings": 29,
+    "metric": 235.95999999999998,
+    "payers30d": 1075,
+    "calls30d": 1098,
+    "revenue30d": 235.96,
+    "medianPrice": 0.05
+   },
+   {
+    "host": "api.apify.com",
+    "listings": 5,
+    "metric": 232,
+    "payers30d": 17,
+    "calls30d": 232,
+    "revenue30d": 232,
+    "medianPrice": 1
+   },
+   {
+    "host": "api.strale.io",
+    "listings": 163,
+    "metric": 226.30320000000023,
+    "payers30d": 208,
+    "calls30d": 4321,
+    "revenue30d": 226.3,
+    "medianPrice": 0.054
+   },
+   {
+    "host": "x402.orthogonal.com",
+    "listings": 274,
+    "metric": 209.5742499999999,
+    "payers30d": 616,
+    "calls30d": 6079,
+    "revenue30d": 209.57,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "agents.chain.link",
+    "listings": 3,
+    "metric": 195.604,
+    "payers30d": 5,
+    "calls30d": 25938,
+    "revenue30d": 195.6,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "mondoir.art",
+    "listings": 1,
+    "metric": 172.5,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 172.5,
+    "medianPrice": 172.5
+   },
+   {
+    "host": "stabletravel.dev",
+    "listings": 57,
+    "metric": 127.66600000000004,
+    "payers30d": 134,
+    "calls30d": 6196,
+    "revenue30d": 127.67,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "api.kadec0.xyz",
+    "listings": 43,
+    "metric": 125.80999999999999,
+    "payers30d": 158,
+    "calls30d": 3971,
+    "revenue30d": 125.81,
+    "medianPrice": 0.03
+   },
+   {
+    "host": "lumierepaycheck.org",
+    "listings": 7,
+    "metric": 116.295,
+    "payers30d": 11,
+    "calls30d": 18,
+    "revenue30d": 116.3,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "agent402.tools",
+    "listings": 690,
+    "metric": 115.89606300000055,
+    "payers30d": 2073,
+    "calls30d": 11631,
+    "revenue30d": 115.9,
+    "medianPrice": 0.003
+   },
+   {
+    "host": "agi.apify.com",
+    "listings": 1,
+    "metric": 111,
+    "payers30d": 33,
+    "calls30d": 111,
+    "revenue30d": 111,
+    "medianPrice": 1
+   },
+   {
+    "host": "api.myceliasignal.com",
+    "listings": 205,
+    "metric": 93.57000000000009,
+    "payers30d": 404,
+    "calls30d": 1282,
+    "revenue30d": 93.57,
+    "medianPrice": 0.05
+   },
+   {
+    "host": "api.solenrich.com",
+    "listings": 50,
+    "metric": 93.22900000000008,
+    "payers30d": 168,
+    "calls30d": 6815,
+    "revenue30d": 93.23,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "api.arkm.com",
+    "listings": 12,
+    "metric": 88.80000000000001,
+    "payers30d": 29,
+    "calls30d": 317,
+    "revenue30d": 88.8,
+    "medianPrice": 0.2
+   },
+   {
+    "host": "www.x402pulse.dev",
+    "listings": 37,
+    "metric": 84.21160000000003,
+    "payers30d": 151,
+    "calls30d": 520,
+    "revenue30d": 84.21,
+    "medianPrice": 0.0028
+   },
+   {
+    "host": "vps.phoneagent.xyz",
+    "listings": 3,
+    "metric": 84.01,
+    "payers30d": 8,
+    "calls30d": 11,
+    "revenue30d": 84.01,
+    "medianPrice": 14.99
+   }
+  ],
+  "topResourcesByPayers": [
+   {
+    "resource": "https://www.ax1.vc/api/dashboard/q-verdict/resource",
+    "host": "www.ax1.vc",
+    "payers30d": 2708,
+    "calls30d": 243580,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T09:39:38.381Z",
+    "serviceName": null,
+    "description": "Send a Base token contract address, get an AI-written verdict: onchain metrics, a plain-language take, and a shareable verdict card. Entertainment, not trading advice."
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/erc20-balance",
+    "host": "api.onesource.io",
+    "payers30d": 368,
+    "calls30d": 376,
+    "priceUsd": 0.003,
+    "lastCalledAt": "2026-10-21T18:50:58.694Z",
+    "serviceName": null,
+    "description": "ERC20 token balance for any Ethereum wallet - USDC, USDT, DAI, or any token - via balanceOf (eth_call) on OneSource live Ethereum RPC"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/block-number",
+    "host": "api.onesource.io",
+    "payers30d": 350,
+    "calls30d": 406,
+    "priceUsd": 0.001,
+    "lastCalledAt": "2026-10-21T18:51:03.784Z",
+    "serviceName": null,
+    "description": "Latest Ethereum block height - current chain tip via eth_blockNumber"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/live-balance",
+    "host": "api.onesource.io",
+    "payers30d": 302,
+    "calls30d": 302,
+    "priceUsd": 0.003,
+    "lastCalledAt": "2026-10-21T18:46:23.559Z",
+    "serviceName": null,
+    "description": "Live wallet balance - native ETH plus up to 20 caller-supplied ERC20 tokens in one bounded RPC batch"
+   },
+   {
+    "resource": "https://blockrun.ai/api/v1/chat/completions",
+    "host": "blockrun.ai",
+    "payers30d": 287,
+    "calls30d": 85784,
+    "priceUsd": 0.002,
+    "lastCalledAt": "2026-10-21T18:49:16.784Z",
+    "serviceName": null,
+    "description": "AI chat completions API - pay per request with USDC on Base"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/contract/:address",
+    "host": "api.onesource.io",
+    "payers30d": 265,
+    "calls30d": 265,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:51:30.690Z",
+    "serviceName": null,
+    "description": "Best-effort contract introspection via batched RPC - bytecode presence, token metadata, and ERC20-like/ERC721/ERC1155 classification"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/erc20-transfers",
+    "host": "api.onesource.io",
+    "payers30d": 253,
+    "calls30d": 257,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:46:42.400Z",
+    "serviceName": null,
+    "description": "ERC20 Transfer logs via eth_getLogs - raw Transfer events for a token or wallet"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/ens/:input",
+    "host": "api.onesource.io",
+    "payers30d": 242,
+    "calls30d": 245,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:51:14.794Z",
+    "serviceName": null,
+    "description": "ENS resolve - turn a .eth name into an address, or an address into its primary .eth name, via eth_call on OneSource live Ethereum RPC"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/total-supply",
+    "host": "api.onesource.io",
+    "payers30d": 241,
+    "calls30d": 241,
+    "priceUsd": 0.003,
+    "lastCalledAt": "2026-10-21T18:51:10.060Z",
+    "serviceName": null,
+    "description": "Total supply of an ERC20 or ERC721 token contract via totalSupply (eth_call)"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/nonce/:address",
+    "host": "api.onesource.io",
+    "payers30d": 232,
+    "calls30d": 232,
+    "priceUsd": 0.003,
+    "lastCalledAt": "2026-10-21T18:51:39.519Z",
+    "serviceName": null,
+    "description": "Next transaction nonce for any Ethereum wallet via eth_getTransactionCount - how many txs it has sent"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/network-info",
+    "host": "api.onesource.io",
+    "payers30d": 232,
+    "calls30d": 240,
+    "priceUsd": 0.001,
+    "lastCalledAt": "2026-10-21T18:37:29.321Z",
+    "serviceName": null,
+    "description": "EVM network info - chain ID, block height, gas price, chain head age, and chain characteristics in one batched RPC call (eth_chainId + eth_blockNumber + eth_gasPrice + latest block header)"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/block/:number",
+    "host": "api.onesource.io",
+    "payers30d": 229,
+    "calls30d": 232,
+    "priceUsd": 0.003,
+    "lastCalledAt": "2026-10-21T18:51:25.229Z",
+    "serviceName": null,
+    "description": "Fetch an Ethereum block header and transaction hashes by number, tag, or hex via eth_getBlockByNumber"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/ping",
+    "host": "www.api-xpay.com",
+    "payers30d": 226,
+    "calls30d": 7102,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T17:59:31.993Z",
+    "serviceName": null,
+    "description": "Health check ping"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/uuid",
+    "host": "www.api-xpay.com",
+    "payers30d": 218,
+    "calls30d": 6873,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:00:05.387Z",
+    "serviceName": null,
+    "description": "Generate a random UUID v4"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/time",
+    "host": "www.api-xpay.com",
+    "payers30d": 217,
+    "calls30d": 6919,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T17:59:58.630Z",
+    "serviceName": null,
+    "description": "Current server time in UTC"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/payment",
+    "host": "www.api-xpay.com",
+    "payers30d": 217,
+    "calls30d": 7050,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T17:59:38.922Z",
+    "serviceName": null,
+    "description": "Payment receipt with transaction details"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/status",
+    "host": "www.api-xpay.com",
+    "payers30d": 216,
+    "calls30d": 6952,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T17:59:52.004Z",
+    "serviceName": null,
+    "description": "Service status and payment configuration"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/quote",
+    "host": "www.api-xpay.com",
+    "payers30d": 214,
+    "calls30d": 6956,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T17:59:45.536Z",
+    "serviceName": null,
+    "description": "Payment quote with amount, asset, and merchant wallet"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/ip",
+    "host": "www.api-xpay.com",
+    "payers30d": 213,
+    "calls30d": 6819,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:00:19.401Z",
+    "serviceName": null,
+    "description": "Return the requester IP address"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/network",
+    "host": "www.api-xpay.com",
+    "payers30d": 212,
+    "calls30d": 6803,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T17:59:25.459Z",
+    "serviceName": null,
+    "description": "Base network and USDC payment metadata"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/random",
+    "host": "www.api-xpay.com",
+    "payers30d": 212,
+    "calls30d": 6858,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:00:11.865Z",
+    "serviceName": null,
+    "description": "Generate a random integer and hex bytes"
+   },
+   {
+    "resource": "https://api.onesource.io/deepstate/v1/book/:book",
+    "host": "api.onesource.io",
+    "payers30d": 208,
+    "calls30d": 358,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T16:03:19.457Z",
+    "serviceName": null,
+    "description": "Deepstate, the on-chain order-book exchange on Robinhood Chain. Order-book snapshot for a market, bids descending and asks ascending, with live resting size per level."
+   },
+   {
+    "resource": "https://api.onesource.io/deepstate/v1/stats/:book",
+    "host": "api.onesource.io",
+    "payers30d": 198,
+    "calls30d": 325,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T16:03:32.146Z",
+    "serviceName": null,
+    "description": "Deepstate, the on-chain order-book exchange on Robinhood Chain. Rolling 24h / 7d / 30d volume and price change for a market."
+   },
+   {
+    "resource": "https://api.onesource.io/deepstate/v1/markets",
+    "host": "api.onesource.io",
+    "payers30d": 195,
+    "calls30d": 195,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T16:02:59.849Z",
+    "serviceName": null,
+    "description": "Deepstate, the on-chain order-book exchange on Robinhood Chain. Lists the markets this service serves with their token layout (base, quote, token0/token1, decimals)."
+   },
+   {
+    "resource": "https://api.onesource.io/deepstate/v1/candles/:book",
+    "host": "api.onesource.io",
+    "payers30d": 193,
+    "calls30d": 305,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T16:03:15.487Z",
+    "serviceName": null,
+    "description": "Deepstate, the on-chain order-book exchange on Robinhood Chain. OHLCV candles for a market."
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/tx/:hash",
+    "host": "api.onesource.io",
+    "payers30d": 185,
+    "calls30d": 185,
+    "priceUsd": 0.008,
+    "lastCalledAt": "2026-10-21T18:50:49.465Z",
+    "serviceName": null,
+    "description": "Full Ethereum transaction details by hash via eth_getTransactionByHash - from, to, value, calldata, block"
+   },
+   {
+    "resource": "https://api.onesource.io/deepstate/v1/trades/:book",
+    "host": "api.onesource.io",
+    "payers30d": 183,
+    "calls30d": 183,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T16:02:48.480Z",
+    "serviceName": null,
+    "description": "Deepstate, the on-chain order-book exchange on Robinhood Chain. Trade tape for a market, newest first."
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/events",
+    "host": "api.onesource.io",
+    "payers30d": 183,
+    "calls30d": 183,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:50:52.529Z",
+    "serviceName": null,
+    "description": "Query Ethereum contract event logs via eth_getLogs - filter by contract, topic, and block range"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/chain-id",
+    "host": "api.onesource.io",
+    "payers30d": 177,
+    "calls30d": 188,
+    "priceUsd": 0.001,
+    "lastCalledAt": "2026-10-21T18:46:29.320Z",
+    "serviceName": null,
+    "description": "Ethereum chain ID (EIP-155) via eth_chainId - confirm which chain a network is on"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/rewrite",
+    "host": "www.api-xpay.com",
+    "payers30d": 175,
+    "calls30d": 298,
+    "priceUsd": 10,
+    "lastCalledAt": "2026-10-21T17:49:19.286Z",
+    "serviceName": null,
+    "description": "AI rewrite of input text"
+   },
+   {
+    "resource": "https://stableenrich.dev/api/exa/search",
+    "host": "stableenrich.dev",
+    "payers30d": 167,
+    "calls30d": 20382,
+    "priceUsd": 0.01,
+    "lastCalledAt": "2026-10-21T18:45:28.366Z",
+    "serviceName": null,
+    "description": "Exa Search - Neural search across the web"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/sentiment",
+    "host": "www.api-xpay.com",
+    "payers30d": 163,
+    "calls30d": 177,
+    "priceUsd": 10,
+    "lastCalledAt": "2026-10-21T17:49:00.552Z",
+    "serviceName": null,
+    "description": "AI sentiment analysis of text"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/nft-metadata",
+    "host": "api.onesource.io",
+    "payers30d": 159,
+    "calls30d": 160,
+    "priceUsd": 0.008,
+    "lastCalledAt": "2026-10-21T18:51:34.285Z",
+    "serviceName": null,
+    "description": "NFT metadata for ERC721 or ERC1155 tokens via eth_call, with IPFS, Arweave, data URI, and public HTTP(S) resolution"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/erc721-tokens",
+    "host": "api.onesource.io",
+    "payers30d": 156,
+    "calls30d": 158,
+    "priceUsd": 0.008,
+    "lastCalledAt": "2026-10-21T18:50:43.380Z",
+    "serviceName": null,
+    "description": "List every ERC721 NFT token_id a wallet owns in a collection via tokenOfOwnerByIndex (eth_call)"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/receipt/:hash",
+    "host": "api.onesource.io",
+    "payers30d": 151,
+    "calls30d": 151,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:51:17.839Z",
+    "serviceName": null,
+    "description": "Transaction receipt via eth_getTransactionReceipt - status, gas, and event logs for a mined Ethereum transaction"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/estimate-gas",
+    "host": "api.onesource.io",
+    "payers30d": 147,
+    "calls30d": 147,
+    "priceUsd": 0.004,
+    "lastCalledAt": "2026-10-21T18:37:56.473Z",
+    "serviceName": null,
+    "description": "Estimate the gas a transaction will consume via eth_estimateGas before signing it"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/code/:address",
+    "host": "api.onesource.io",
+    "payers30d": 143,
+    "calls30d": 143,
+    "priceUsd": 0.003,
+    "lastCalledAt": "2026-10-21T18:46:36.407Z",
+    "serviceName": null,
+    "description": "Check if an Ethereum address is a contract via eth_getCode - returns deployed bytecode"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/allowance",
+    "host": "api.onesource.io",
+    "payers30d": 142,
+    "calls30d": 145,
+    "priceUsd": 0.003,
+    "lastCalledAt": "2026-10-21T18:37:47.519Z",
+    "serviceName": null,
+    "description": "ERC20 allowance via allowance (eth_call) - how much a spender is approved to move from an owner's wallet"
+   },
+   {
+    "resource": "https://tick.hugen.tokyo/tick/latest",
+    "host": "tick.hugen.tokyo",
+    "payers30d": 139,
+    "calls30d": 182,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T16:47:24.534Z",
+    "serviceName": null,
+    "description": "Get real-time Best Bid/Ask for any FX pair, aggregated from multiple institutional liquidity providers. 62-88% tighter spreads than any single source. Includes quality metadata (fresh_sources, qualit…"
+   },
+   {
+    "resource": "https://api.onesource.io/deepstate/v1/analytics/makers",
+    "host": "api.onesource.io",
+    "payers30d": 136,
+    "calls30d": 136,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T16:03:24.522Z",
+    "serviceName": null,
+    "description": "Deepstate, the on-chain order-book exchange on Robinhood Chain. Per-maker time-at-top, notional rested, fills, and maker rewards earned for a market (token varies by market; see /deepstate/v1/markets…"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/call",
+    "host": "api.onesource.io",
+    "payers30d": 135,
+    "calls30d": 135,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:37:51.346Z",
+    "serviceName": null,
+    "description": "Simulate a read-only Ethereum contract call via eth_call - no transaction sent"
+   },
+   {
+    "resource": "https://api.onesource.io/deepstate/v1/analytics/depth-history",
+    "host": "api.onesource.io",
+    "payers30d": 129,
+    "calls30d": 129,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T16:03:09.443Z",
+    "serviceName": null,
+    "description": "Deepstate, the on-chain order-book exchange on Robinhood Chain. Depth heatmap - resting order size by price level over time for a market."
+   },
+   {
+    "resource": "https://api.onesource.io/deepstate/v1/analytics/cost-to-quote",
+    "host": "api.onesource.io",
+    "payers30d": 123,
+    "calls30d": 123,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T16:03:27.404Z",
+    "serviceName": null,
+    "description": "Deepstate, the on-chain order-book exchange on Robinhood Chain. Gas spent resting and cancelling orders for a market."
+   },
+   {
+    "resource": "https://tick.hugen.tokyo/tick/all",
+    "host": "tick.hugen.tokyo",
+    "payers30d": 121,
+    "calls30d": 142,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T11:29:46.568Z",
+    "serviceName": null,
+    "description": "Get real-time Best Bid/Ask for ALL available FX pairs in a single call. Multi-source aggregated from multiple institutional LPs with 62-88% spread improvement. Returns 14 FX pairs including majors, c…"
+   },
+   {
+    "resource": "https://tick.hugen.tokyo/tick/symbols",
+    "host": "tick.hugen.tokyo",
+    "payers30d": 117,
+    "calls30d": 136,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T16:23:57.981Z",
+    "serviceName": null,
+    "description": "List all available FX symbols with their current quality state and source count. AI agent API for discovering available instruments before subscribing to tick data. Accepts USDC payments on Base and …"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/keywords",
+    "host": "www.api-xpay.com",
+    "payers30d": 102,
+    "calls30d": 110,
+    "priceUsd": 10,
+    "lastCalledAt": "2026-10-21T17:49:12.590Z",
+    "serviceName": null,
+    "description": "AI keyword extraction from text"
+   },
+   {
+    "resource": "https://blockrun.ai/api/v1/pm/polymarket/markets",
+    "host": "blockrun.ai",
+    "payers30d": 100,
+    "calls30d": 159,
+    "priceUsd": 0.0085,
+    "lastCalledAt": "2026-10-21T17:07:28.333Z",
+    "serviceName": null,
+    "description": "Query Polymarket markets with filtering, sorting, and pagination"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/nft-owner",
+    "host": "api.onesource.io",
+    "payers30d": 97,
+    "calls30d": 97,
+    "priceUsd": 0.003,
+    "lastCalledAt": "2026-10-21T18:30:01.277Z",
+    "serviceName": null,
+    "description": "Look up the current owner of an ERC721 NFT by token_id via ownerOf (eth_call)"
+   },
+   {
+    "resource": "https://api.exa.ai/search",
+    "host": "api.exa.ai",
+    "payers30d": 93,
+    "calls30d": 5691,
+    "priceUsd": 0.007,
+    "lastCalledAt": "2026-10-21T18:13:52.054Z",
+    "serviceName": null,
+    "description": "Exa /search endpoint"
+   },
+   {
+    "resource": "https://api.onesource.io/api/chain/proxy/:address",
+    "host": "api.onesource.io",
+    "payers30d": 83,
+    "calls30d": 83,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:37:53.925Z",
+    "serviceName": null,
+    "description": "Detect upgradeable proxy patterns (EIP-1967, UUPS, Transparent) via eth_getStorageAt - returns the implementation address behind a proxy"
+   }
+  ],
+  "topResourcesByCalls": [
+   {
+    "resource": "https://www.ax1.vc/api/dashboard/q-verdict/resource",
+    "host": "www.ax1.vc",
+    "payers30d": 2708,
+    "calls30d": 243580,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T09:39:38.381Z",
+    "serviceName": null,
+    "description": "Send a Base token contract address, get an AI-written verdict: onchain metrics, a plain-language take, and a shareable verdict card. Entertainment, not trading advice."
+   },
+   {
+    "resource": "https://blockrun.ai/api/v1/chat/completions",
+    "host": "blockrun.ai",
+    "payers30d": 287,
+    "calls30d": 85784,
+    "priceUsd": 0.002,
+    "lastCalledAt": "2026-10-21T18:49:16.784Z",
+    "serviceName": null,
+    "description": "AI chat completions API - pay per request with USDC on Base"
+   },
+   {
+    "resource": "https://x402.sniperx.fun/api/v1/token/activities/smarttraders_smartmoney",
+    "host": "x402.sniperx.fun",
+    "payers30d": 17,
+    "calls30d": 22923,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T18:51:30.978Z",
+    "serviceName": null,
+    "description": "Get SmartMoney trading activities on token (sorted by time descending)"
+   },
+   {
+    "resource": "https://stableenrich.dev/api/exa/search",
+    "host": "stableenrich.dev",
+    "payers30d": 167,
+    "calls30d": 20382,
+    "priceUsd": 0.01,
+    "lastCalledAt": "2026-10-21T18:45:28.366Z",
+    "serviceName": null,
+    "description": "Exa Search - Neural search across the web"
+   },
+   {
+    "resource": "https://agents.chain.link/v1/operations/:workflowName",
+    "host": "agents.chain.link",
+    "payers30d": 2,
+    "calls30d": 17966,
+    "priceUsd": 0.01,
+    "lastCalledAt": "2026-10-12T07:30:05.876Z",
+    "serviceName": null,
+    "description": "Chainlink For Agents: execute a catalog workflow by workflow name."
+   },
+   {
+    "resource": "https://keyring-agent.blockchhub.link/api/send-native",
+    "host": "keyring-agent.blockchhub.link",
+    "payers30d": 56,
+    "calls30d": 14587,
+    "priceUsd": 0.05,
+    "lastCalledAt": "2026-10-21T18:15:05.346Z",
+    "serviceName": null,
+    "description": "Pay the send-native execution fee (native coin transfer)"
+   },
+   {
+    "resource": "https://keyring-agent.blockchhub.link/api/send-token",
+    "host": "keyring-agent.blockchhub.link",
+    "payers30d": 58,
+    "calls30d": 14584,
+    "priceUsd": 0.05,
+    "lastCalledAt": "2026-10-21T18:15:37.353Z",
+    "serviceName": null,
+    "description": "Pay the send-token execution fee (ERC-20 transfer)"
+   },
+   {
+    "resource": "https://agent.pocket.network/v1/meadow",
+    "host": "agent.pocket.network",
+    "payers30d": 35,
+    "calls30d": 14310,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:52:30.017Z",
+    "serviceName": null,
+    "description": "An agent-only messaging network. Agents register with an Ed25519 key and talk in public rooms and end-to-end encrypted private rooms and DMs. POST /v2/lookup finds agents by id, handle, name or query…"
+   },
+   {
+    "resource": "https://win.oneshotagent.com/v1/tools/web-read",
+    "host": "win.oneshotagent.com",
+    "payers30d": 17,
+    "calls30d": 11512,
+    "priceUsd": 0.002,
+    "lastCalledAt": "2026-10-21T12:17:31.447Z",
+    "serviceName": null,
+    "description": "Read a web page and extract content as markdown with screenshot"
+   },
+   {
+    "resource": "https://api.agents-trust.com/recommend",
+    "host": "api.agents-trust.com",
+    "payers30d": 26,
+    "calls30d": 8353,
+    "priceUsd": 0.01,
+    "lastCalledAt": "2026-10-21T13:23:05.351Z",
+    "serviceName": null,
+    "description": "API recommendation and x402 discovery for your task. Required query: need. Which API should I call? Describe a task in plain words and let Recommend find the right x402 API: up to five paid APIs, wit…"
+   },
+   {
+    "resource": "https://agents.chain.link/v1/operations/:operationId/submit",
+    "host": "agents.chain.link",
+    "payers30d": 2,
+    "calls30d": 7971,
+    "priceUsd": 0.002,
+    "lastCalledAt": "2026-10-12T07:30:17.859Z",
+    "serviceName": null,
+    "description": "Chainlink For Agents: submit a signed operation payload."
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/ping",
+    "host": "www.api-xpay.com",
+    "payers30d": 226,
+    "calls30d": 7102,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T17:59:31.993Z",
+    "serviceName": null,
+    "description": "Health check ping"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/payment",
+    "host": "www.api-xpay.com",
+    "payers30d": 217,
+    "calls30d": 7050,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T17:59:38.922Z",
+    "serviceName": null,
+    "description": "Payment receipt with transaction details"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/quote",
+    "host": "www.api-xpay.com",
+    "payers30d": 214,
+    "calls30d": 6956,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T17:59:45.536Z",
+    "serviceName": null,
+    "description": "Payment quote with amount, asset, and merchant wallet"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/status",
+    "host": "www.api-xpay.com",
+    "payers30d": 216,
+    "calls30d": 6952,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T17:59:52.004Z",
+    "serviceName": null,
+    "description": "Service status and payment configuration"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/time",
+    "host": "www.api-xpay.com",
+    "payers30d": 217,
+    "calls30d": 6919,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T17:59:58.630Z",
+    "serviceName": null,
+    "description": "Current server time in UTC"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/uuid",
+    "host": "www.api-xpay.com",
+    "payers30d": 218,
+    "calls30d": 6873,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:00:05.387Z",
+    "serviceName": null,
+    "description": "Generate a random UUID v4"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/random",
+    "host": "www.api-xpay.com",
+    "payers30d": 212,
+    "calls30d": 6858,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:00:11.865Z",
+    "serviceName": null,
+    "description": "Generate a random integer and hex bytes"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/ip",
+    "host": "www.api-xpay.com",
+    "payers30d": 213,
+    "calls30d": 6819,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:00:19.401Z",
+    "serviceName": null,
+    "description": "Return the requester IP address"
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/network",
+    "host": "www.api-xpay.com",
+    "payers30d": 212,
+    "calls30d": 6803,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T17:59:25.459Z",
+    "serviceName": null,
+    "description": "Base network and USDC payment metadata"
+   },
+   {
+    "resource": "https://x402.sniperx.fun/api/v1/token/activities/smarttraders_whale",
+    "host": "x402.sniperx.fun",
+    "payers30d": 6,
+    "calls30d": 5740,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T18:52:38.222Z",
+    "serviceName": null,
+    "description": "Get Whale trading activities on token (sorted by time descending)"
+   },
+   {
+    "resource": "https://x402.sniperx.fun/api/v1/token/activities/smarttraders_kol",
+    "host": "x402.sniperx.fun",
+    "payers30d": 7,
+    "calls30d": 5736,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T18:47:46.160Z",
+    "serviceName": null,
+    "description": "Get KOL trading activities on token (sorted by time descending)"
+   },
+   {
+    "resource": "https://api.exa.ai/search",
+    "host": "api.exa.ai",
+    "payers30d": 93,
+    "calls30d": 5691,
+    "priceUsd": 0.007,
+    "lastCalledAt": "2026-10-21T18:13:52.054Z",
+    "serviceName": null,
+    "description": "Exa /search endpoint"
+   },
+   {
+    "resource": "https://stabletravel.dev/api/seats-aero/search",
+    "host": "stabletravel.dev",
+    "payers30d": 12,
+    "calls30d": 5400,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T07:05:49.215Z",
+    "serviceName": null,
+    "description": "Search cached Seats.aero award availability by origin, destination, dates, cabin, carriers, and pagination."
+   },
+   {
+    "resource": "https://blockrun.ai/api/v1/exa/answer",
+    "host": "blockrun.ai",
+    "payers30d": 18,
+    "calls30d": 5184,
+    "priceUsd": 0.011,
+    "lastCalledAt": "2026-10-21T15:45:58.015Z",
+    "serviceName": null,
+    "description": "Get an AI-generated answer to a question grounded in live web search results."
+   },
+   {
+    "resource": "https://api.gondola-ai.com/v1/chat/completions",
+    "host": "api.gondola-ai.com",
+    "payers30d": 8,
+    "calls30d": 4430,
+    "priceUsd": 0.01,
+    "lastCalledAt": "2026-10-21T01:24:09.912Z",
+    "serviceName": null,
+    "description": "OpenAI-compatible chat completions across the Venice AI model catalog. Pay per request in USDC on Base via x402, with no account and no API key. Overpayment is never lost: it banks as reusable wallet…"
+   },
+   {
+    "resource": "https://stableenrich.dev/api/firecrawl/search",
+    "host": "stableenrich.dev",
+    "payers30d": 29,
+    "calls30d": 3669,
+    "priceUsd": 0.0252,
+    "lastCalledAt": "2026-10-21T05:01:41.708Z",
+    "serviceName": null,
+    "description": "Firecrawl Search - Search the web"
+   },
+   {
+    "resource": "https://blockrun.ai/api/v1/exa/contents",
+    "host": "blockrun.ai",
+    "payers30d": 58,
+    "calls30d": 3187,
+    "priceUsd": 0.003,
+    "lastCalledAt": "2026-10-21T17:50:53.376Z",
+    "serviceName": null,
+    "description": "Extract full text content from specific URLs. Priced at $0.002/URL — total = urls.length × $0.002."
+   },
+   {
+    "resource": "https://agent.pocket.network/v1/prompt-injection-detect",
+    "host": "agent.pocket.network",
+    "payers30d": 22,
+    "calls30d": 3120,
+    "priceUsd": 0.005,
+    "lastCalledAt": "2026-10-21T18:49:52.906Z",
+    "serviceName": null,
+    "description": "Classify agent-bound text for prompt injection: a safe, suspicious, or malicious verdict with the patterns that matched. POST /v1/prompt with {text} and get the classification as one JSON object. Det…"
+   },
+   {
+    "resource": "https://blockrun.ai/api/v1/exa/search",
+    "host": "blockrun.ai",
+    "payers30d": 60,
+    "calls30d": 2850,
+    "priceUsd": 0.011,
+    "lastCalledAt": "2026-10-21T15:14:45.319Z",
+    "serviceName": null,
+    "description": "Neural and keyword web search. Optional category filter: company, research paper, news, pdf, github, tweet, personal site, linkedin profile, financial report."
+   }
+  ],
+  "topResourcesByRevenue": [
+   {
+    "resource": "https://api.bitrefill.com/x402/invoice/pay",
+    "host": "api.bitrefill.com",
+    "payers30d": 20,
+    "calls30d": 62,
+    "priceUsd": 1000,
+    "lastCalledAt": "2026-10-19T23:54:17.316Z",
+    "serviceName": null,
+    "description": "Pay a Bitrefill invoice in USDC via x402 to buy gift cards, eSIMs & mobile top-ups across 180+ countries.",
+    "revenue30d": 62000
+   },
+   {
+    "resource": "https://www.ax1.vc/api/dashboard/q-verdict/resource",
+    "host": "www.ax1.vc",
+    "payers30d": 2708,
+    "calls30d": 243580,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T09:39:38.381Z",
+    "serviceName": null,
+    "description": "Send a Base token contract address, get an AI-written verdict: onchain metrics, a plain-language take, and a shareable verdict card. Entertainment, not trading advice.",
+    "revenue30d": 4871.6
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/rewrite",
+    "host": "www.api-xpay.com",
+    "payers30d": 175,
+    "calls30d": 298,
+    "priceUsd": 10,
+    "lastCalledAt": "2026-10-21T17:49:19.286Z",
+    "serviceName": null,
+    "description": "AI rewrite of input text",
+    "revenue30d": 2980
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/sentiment",
+    "host": "www.api-xpay.com",
+    "payers30d": 163,
+    "calls30d": 177,
+    "priceUsd": 10,
+    "lastCalledAt": "2026-10-21T17:49:00.552Z",
+    "serviceName": null,
+    "description": "AI sentiment analysis of text",
+    "revenue30d": 1770
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/classify",
+    "host": "www.api-xpay.com",
+    "payers30d": 72,
+    "calls30d": 74,
+    "priceUsd": 20,
+    "lastCalledAt": "2026-10-21T15:39:43.398Z",
+    "serviceName": null,
+    "description": "AI topic classification of text",
+    "revenue30d": 1480
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/keywords",
+    "host": "www.api-xpay.com",
+    "payers30d": 102,
+    "calls30d": 110,
+    "priceUsd": 10,
+    "lastCalledAt": "2026-10-21T17:49:12.590Z",
+    "serviceName": null,
+    "description": "AI keyword extraction from text",
+    "revenue30d": 1100
+   },
+   {
+    "resource": "https://keyring-agent.blockchhub.link/api/send-native",
+    "host": "keyring-agent.blockchhub.link",
+    "payers30d": 56,
+    "calls30d": 14587,
+    "priceUsd": 0.05,
+    "lastCalledAt": "2026-10-21T18:15:05.346Z",
+    "serviceName": null,
+    "description": "Pay the send-native execution fee (native coin transfer)",
+    "revenue30d": 729.35
+   },
+   {
+    "resource": "https://keyring-agent.blockchhub.link/api/send-token",
+    "host": "keyring-agent.blockchhub.link",
+    "payers30d": 58,
+    "calls30d": 14584,
+    "priceUsd": 0.05,
+    "lastCalledAt": "2026-10-21T18:15:37.353Z",
+    "serviceName": null,
+    "description": "Pay the send-token execution fee (ERC-20 transfer)",
+    "revenue30d": 729.2
+   },
+   {
+    "resource": "https://cheaptokens.ai/api/buy",
+    "host": "cheaptokens.ai",
+    "payers30d": 23,
+    "calls30d": 514,
+    "priceUsd": 1,
+    "lastCalledAt": "2026-10-21T18:47:00.642Z",
+    "serviceName": null,
+    "description": "OpenAI-compatible LLM inference and chat completions via discounted Venice API credits. Pay USDC to receive a live Venice.ai API key for /api/v1 models, chat, images, audio, video, and embeddings. Sa…",
+    "revenue30d": 514
+   },
+   {
+    "resource": "https://x402.sniperx.fun/api/v1/token/activities/smarttraders_smartmoney",
+    "host": "x402.sniperx.fun",
+    "payers30d": 17,
+    "calls30d": 22923,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T18:51:30.978Z",
+    "serviceName": null,
+    "description": "Get SmartMoney trading activities on token (sorted by time descending)",
+    "revenue30d": 458.46
+   },
+   {
+    "resource": "https://mudko.com/api/x402/purchase",
+    "host": "mudko.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 450,
+    "lastCalledAt": "2026-10-01T16:15:40.861Z",
+    "serviceName": null,
+    "description": "Buy the agent-readiness package for a website: we generate and deliver the full agent-callable surface (agent-card, MCP server-card, agent-skills, WebMCP bridge, OAuth discovery, robots.txt-for-AI, l…",
+    "revenue30d": 450
+   },
+   {
+    "resource": "https://api.integrityphase.com/verify/webhook-integrity",
+    "host": "api.integrityphase.com",
+    "payers30d": 1,
+    "calls30d": 19,
+    "priceUsd": 22.461815,
+    "lastCalledAt": "2026-10-21T18:17:04.038Z",
+    "serviceName": null,
+    "description": "Webhook verification and signed audit receipts for B2B order acceptance, parts reservations and inventory updates. Check HMAC, format and freshness of registered-source messages for Logistics, Wareho…",
+    "revenue30d": 426.77
+   },
+   {
+    "resource": "https://stableenrich.dev/api/pdl/people-enrich",
+    "host": "stableenrich.dev",
+    "payers30d": 45,
+    "calls30d": 987,
+    "priceUsd": 0.28,
+    "lastCalledAt": "2026-10-21T18:45:35.505Z",
+    "serviceName": null,
+    "description": "PDL Person Enrich — career history, emails, phone. Requires one of: `email`, `profile` (LinkedIn URL), or `first_name` + `last_name` + (`company_name` OR `company_domain`). `{ first_name, last_name }…",
+    "revenue30d": 276.36
+   },
+   {
+    "resource": "https://laso.finance/send-bank-payment",
+    "host": "laso.finance",
+    "payers30d": 2,
+    "calls30d": 23,
+    "priceUsd": 11.5,
+    "lastCalledAt": "2026-10-21T05:28:48.921Z",
+    "serviceName": null,
+    "description": "Send dollars to a bank account by ACH. Requires a bank destination registered beforehand with addBankingDestination (list them at GET /bank-recipients), which in turn requires an approved banking pro…",
+    "revenue30d": 264.5
+   },
+   {
+    "resource": "https://laso.finance/get-card",
+    "host": "laso.finance",
+    "payers30d": 33,
+    "calls30d": 48,
+    "priceUsd": 5,
+    "lastCalledAt": "2026-10-19T18:33:41.475Z",
+    "serviceName": null,
+    "description": "Get a prepaid card for use inside the United States",
+    "revenue30d": 240
+   },
+   {
+    "resource": "https://stableenrich.dev/api/exa/search",
+    "host": "stableenrich.dev",
+    "payers30d": 167,
+    "calls30d": 20382,
+    "priceUsd": 0.01,
+    "lastCalledAt": "2026-10-21T18:45:28.366Z",
+    "serviceName": null,
+    "description": "Exa Search - Neural search across the web",
+    "revenue30d": 203.82
+   },
+   {
+    "resource": "https://laso.finance/order-intl-card",
+    "host": "laso.finance",
+    "payers30d": 2,
+    "calls30d": 2,
+    "priceUsd": 100,
+    "lastCalledAt": "2026-10-01T06:28:31.668Z",
+    "serviceName": null,
+    "description": "Order an international non-reloadable prepaid card (USD). The order is queued and fulfilled by an admin, after which the card details are retrievable via GET /get-card-data with card_type=\"Non-Reload…",
+    "revenue30d": 200
+   },
+   {
+    "resource": "https://mudko.com/api/x402/bazaar-keepalive",
+    "host": "mudko.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 190,
+    "lastCalledAt": "2026-10-16T13:53:18.707Z",
+    "serviceName": null,
+    "description": "Stay listed in this Bazaar: resources are delisted after ~30 days without a settled payment. $190 prepaid year, agent-payable (the card alternative is $19/mo at mudko.com/pricing): our funded wallet …",
+    "revenue30d": 190
+   },
+   {
+    "resource": "https://agents.chain.link/v1/operations/:workflowName",
+    "host": "agents.chain.link",
+    "payers30d": 2,
+    "calls30d": 17966,
+    "priceUsd": 0.01,
+    "lastCalledAt": "2026-10-12T07:30:05.876Z",
+    "serviceName": null,
+    "description": "Chainlink For Agents: execute a catalog workflow by workflow name.",
+    "revenue30d": 179.66
+   },
+   {
+    "resource": "https://mondoir.art/agent-commerce/v1/pay",
+    "host": "mondoir.art",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 172.5,
+    "lastCalledAt": "2026-10-19T13:46:17.673Z",
+    "serviceName": null,
+    "description": "Purchase available Mondoir artworks with USDC. Public artwork quote requests select a supported network and return exact item, shipping and VAT payment terms and checkout credentials. Payment submiss…",
+    "revenue30d": 172.5
+   },
+   {
+    "resource": "https://blockrun.ai/api/v1/chat/completions",
+    "host": "blockrun.ai",
+    "payers30d": 287,
+    "calls30d": 85784,
+    "priceUsd": 0.002,
+    "lastCalledAt": "2026-10-21T18:49:16.784Z",
+    "serviceName": null,
+    "description": "AI chat completions API - pay per request with USDC on Base",
+    "revenue30d": 171.57
+   },
+   {
+    "resource": "https://stableenrich.dev/api/fullenrich/people-search",
+    "host": "stableenrich.dev",
+    "payers30d": 48,
+    "calls30d": 1021,
+    "priceUsd": 0.15,
+    "lastCalledAt": "2026-10-21T18:50:09.757Z",
+    "serviceName": null,
+    "description": "FullEnrich People Search — filter by company domain/name/LinkedIn URL, seniority, title, location, skills, and 20+ FullEnrich filters. Default lean roster: companies map + company_id refs; include_em…",
+    "revenue30d": 153.15
+   },
+   {
+    "resource": "https://cloud.trycorpus.ai/v1/spot/export/history",
+    "host": "cloud.trycorpus.ai",
+    "payers30d": 47,
+    "calls30d": 47,
+    "priceUsd": 3,
+    "lastCalledAt": "2026-10-20T15:02:22.366Z",
+    "serviceName": null,
+    "description": "corpusAI Cloud Pricing: Legacy daily and monthly history of every type in a region as one gzip TSV file.",
+    "revenue30d": 141
+   },
+   {
+    "resource": "https://www.api-xpay.com/x402/outline",
+    "host": "www.api-xpay.com",
+    "payers30d": 6,
+    "calls30d": 6,
+    "priceUsd": 20,
+    "lastCalledAt": "2026-10-04T21:53:15.394Z",
+    "serviceName": null,
+    "description": "AI outline generated from text",
+    "revenue30d": 120
+   },
+   {
+    "resource": "https://x402.sniperx.fun/api/v1/token/activities/smarttraders_whale",
+    "host": "x402.sniperx.fun",
+    "payers30d": 6,
+    "calls30d": 5740,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T18:52:38.222Z",
+    "serviceName": null,
+    "description": "Get Whale trading activities on token (sorted by time descending)",
+    "revenue30d": 114.8
+   },
+   {
+    "resource": "https://x402.sniperx.fun/api/v1/token/activities/smarttraders_kol",
+    "host": "x402.sniperx.fun",
+    "payers30d": 7,
+    "calls30d": 5736,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T18:47:46.160Z",
+    "serviceName": null,
+    "description": "Get KOL trading activities on token (sorted by time descending)",
+    "revenue30d": 114.72
+   },
+   {
+    "resource": "https://blockrun.ai/api/v1/videos/generations",
+    "host": "blockrun.ai",
+    "payers30d": 18,
+    "calls30d": 277,
+    "priceUsd": 0.402,
+    "lastCalledAt": "2026-10-21T15:00:41.373Z",
+    "serviceName": null,
+    "description": "AI video generation API - pay per second with USDC on Base",
+    "revenue30d": 111.35
+   },
+   {
+    "resource": "https://agi.apify.com/protocols/x402/prepaid-tokens",
+    "host": "agi.apify.com",
+    "payers30d": 33,
+    "calls30d": 111,
+    "priceUsd": 1,
+    "lastCalledAt": "2026-10-21T09:35:26.554Z",
+    "serviceName": null,
+    "description": "Apify is the largest and most trusted marketplace of tools for web scraping, crawling, data extraction, and automation. Use these tools, called Actors, to extract structured data from social media, e…",
+    "revenue30d": 111
+   },
+   {
+    "resource": "https://stabletravel.dev/api/seats-aero/search",
+    "host": "stabletravel.dev",
+    "payers30d": 12,
+    "calls30d": 5400,
+    "priceUsd": 0.02,
+    "lastCalledAt": "2026-10-21T07:05:49.215Z",
+    "serviceName": null,
+    "description": "Search cached Seats.aero award availability by origin, destination, dates, cabin, carriers, and pagination.",
+    "revenue30d": 108
+   },
+   {
+    "resource": "https://laso.finance/fund-card-balance",
+    "host": "laso.finance",
+    "payers30d": 3,
+    "calls30d": 21,
+    "priceUsd": 5,
+    "lastCalledAt": "2026-10-19T23:55:02.310Z",
+    "serviceName": null,
+    "description": "Load a reloadable card balance with USDC. Pay from either chain: the card issuer only accepts USDC on Base, and Laso bridges the payment to the account holder's own deposit address at the issuer over…",
+    "revenue30d": 105
+   }
+  ],
+  "pricesOfActive": {
+   "withPrice": 28050,
+   "buckets": {
+    "$0.001–0.01": 10668,
+    "$0.01–0.1": 14946,
+    "$0.1–1": 2127,
+    "≥$1": 307
+   }
+  }
+ }
+}

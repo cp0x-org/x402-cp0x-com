@@ -1,11 +1,9 @@
 window._env_ = {
-  // Base URL of facilitators-proxy (the facilitator list lives in its config).
-  // Leave empty when the proxy is reachable on the same origin under /api/
-  // (docker-compose + nginx do this); set e.g. 'http://localhost:8090' in dev.
-  FACILITATORS_API_URL: '',
-  // Base URL of the cp0x x402 API serving our own paid resources
-  // (/api/free/cp0x-resources), shown on the Resources (cp0x) page. Can point to
-  // a different host than the facilitators proxy; falls back to
-  // FACILITATORS_API_URL when left empty.
-  CP0X_SERVICES_API_URL: '',
+  // Public base URL of the x402-api backend (its x402 server) — the only API
+  // setting. The interface reads /openapi.json and /api/v1/free/... from it, and
+  // every endpoint URL on the Services page is built from it, so it must be the
+  // absolute address people and agents call: https://x402-api.cp0x.com in
+  // production, http://localhost:8081 for a local `make run`.
+  // Empty or missing → https://x402-api.cp0x.com.
+  X402_API_URL: 'https://x402-api.cp0x.com',
 };

@@ -1,9 +1,8 @@
-// Client for this API's own paid x402 catalog. GET /api/free/cp0x-resources is
-// served by the backend (see internal/handler/cp0x) and, like the facilitator
-// proxy, goes through the same origin (nginx routes /api/) or cp0xServicesApiUrl
-// in local development. Values are validated here and malformed entries dropped.
+// Client for this API's own paid x402 catalog. GET /api/v1/free/cp0x-resources is
+// served by the backend (see x402-api internal/controller/restapi/v1/cp0x) at
+// x402ApiUrl (X402_API_URL in config.js). Values are validated here and malformed entries dropped.
 
-import { cp0xServicesApiUrl } from '@/config';
+import { x402ApiUrl } from '@/config';
 import type { Cp0xResource, Cp0xResourcesPage } from './types';
 
 const REQUEST_TIMEOUT_MS = 25_000;
@@ -48,9 +47,9 @@ function parseResource(value: unknown): Cp0xResource | null {
   };
 }
 
-/** GET /api/free/cp0x-resources — this API's own paid x402 endpoints. */
+/** GET /api/v1/free/cp0x-resources — this API's own paid x402 endpoints. */
 export async function fetchCp0xResources(): Promise<Cp0xResourcesPage> {
-  const data = await fetchJson(`${cp0xServicesApiUrl}/api/free/cp0x-resources`);
+  const data = await fetchJson(`${x402ApiUrl}/api/v1/free/cp0x-resources`);
   if (!isRecord(data)) throw new Error('unexpected response shape');
   const items = Array.isArray(data.items)
     ? data.items.map(parseResource).filter((r): r is Cp0xResource => r !== null)

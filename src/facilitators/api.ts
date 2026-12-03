@@ -122,12 +122,12 @@ function parsePagination(value: unknown): DiscoveryPagination | undefined {
 }
 
 function facilitatorEndpoint(facilitatorId: string, suffix: string): string {
-  return `${facilitatorsApiUrl}/api/free/facilitators/${encodeURIComponent(facilitatorId)}${suffix}`;
+  return `${facilitatorsApiUrl}/api/v1/free/facilitators/${encodeURIComponent(facilitatorId)}${suffix}`;
 }
 
-/** GET /api/free/facilitators — the facilitator list configured on the proxy. */
+/** GET /api/v1/free/facilitators — the facilitator list configured on the proxy. */
 export async function fetchFacilitators(): Promise<FacilitatorConfig[]> {
-  const data = await fetchJson(`${facilitatorsApiUrl}/api/free/facilitators`);
+  const data = await fetchJson(`${facilitatorsApiUrl}/api/v1/free/facilitators`);
   if (!Array.isArray(data)) throw new Error('unexpected response shape');
   const result: FacilitatorConfig[] = [];
   for (const entry of data) {

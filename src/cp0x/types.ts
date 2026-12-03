@@ -1,6 +1,6 @@
-// Types for this API's own paid x402 catalog (GET /api/free/cp0x-resources).
+// Types for this API's own paid x402 catalog (GET /api/v1/free/cp0x-resources).
 // The response mirrors a facilitator discovery response, but is built from the
-// backend's x402 pricing config (see internal/handler/cp0x). Every field except
+// backend's x402 pricing config (see x402-api internal/controller/restapi/v1/cp0x). Every field except
 // `resource` is treated as optional and validated at the fetch boundary.
 
 export interface Cp0xResource {

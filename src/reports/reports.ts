@@ -6,6 +6,8 @@
 
 import x402Bazaar20260708En from './content/x402-bazaar-2026-07-08.md?raw';
 import x402Bazaar20260708Ru from './content/x402-bazaar-2026-07-08.ru.md?raw';
+import x402Bazaar20261021En from './content/x402-bazaar-2026-10-21.md?raw';
+import x402Bazaar20261021Ru from './content/x402-bazaar-2026-10-21.ru.md?raw';
 
 export type Lang = 'en' | 'ru';
 
@@ -35,6 +37,23 @@ export interface Report {
 }
 
 export const reports: Report[] = [
+  {
+    id: 'x402-bazaar-2026-10-21',
+    date: '2026-10-21',
+    defaultLang: 'en',
+    variants: {
+      en: {
+        title: 'The x402 Machine-Payments Marketplace, October 2026',
+        blurb: 'Coinbase discovery catalog three months on — 28,428 resources vs the July snapshot, plus the catalogs of eight other facilitators (50,909 unique resources).',
+        content: x402Bazaar20261021En,
+      },
+      ru: {
+        title: 'Рынок машинных платежей x402, октябрь 2026',
+        blurb: 'Discovery-каталог Coinbase три месяца спустя — 28 428 ресурсов против июльского снимка, плюс каталоги восьми других фасилитаторов (50 909 уникальных ресурсов).',
+        content: x402Bazaar20261021Ru,
+      },
+    },
+  },
   {
     id: 'x402-bazaar-2026-07-08',
     date: '2026-07-08',

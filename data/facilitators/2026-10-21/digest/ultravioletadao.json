@@ -1,0 +1,2728 @@
+{
+ "facilitator": "ultravioletadao",
+ "date": "2026-10-21",
+ "total": 1530,
+ "uniqueResources": 1530,
+ "duplicates": 0,
+ "uniqueHosts": 107,
+ "hasActivityMetrics": true,
+ "x402Version": {
+  "2": 1530
+ },
+ "type": {
+  "http": 1526,
+  "mcp": 4
+ },
+ "method": {
+  "GET": 1133,
+  "unknown": 375,
+  "POST": 22
+ },
+ "scheme": {
+  "exact": 1530
+ },
+ "networks": [
+  {
+   "network": "eip155:8453",
+   "name": "Base",
+   "count": 1494
+  },
+  {
+   "network": "eip155:137",
+   "name": "Polygon",
+   "count": 643
+  },
+  {
+   "network": "eip155:42161",
+   "name": "Arbitrum",
+   "count": 622
+  },
+  {
+   "network": "eip155:43114",
+   "name": "Avalanche",
+   "count": 408
+  },
+  {
+   "network": "eip155:10",
+   "name": "Optimism",
+   "count": 408
+  },
+  {
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "name": "Solana",
+   "count": 282
+  },
+  {
+   "network": "eip155:143",
+   "name": "Monad",
+   "count": 198
+  },
+  {
+   "network": "eip155:480",
+   "name": "Chain 480",
+   "count": 184
+  },
+  {
+   "network": "eip155:5042",
+   "name": "Chain 5042",
+   "count": 138
+  },
+  {
+   "network": "eip155:42220",
+   "name": "Celo",
+   "count": 36
+  },
+  {
+   "network": "eip155:1",
+   "name": "Ethereum",
+   "count": 24
+  },
+  {
+   "network": "eip155:4663",
+   "name": "Chain 4663",
+   "count": 24
+  },
+  {
+   "network": "eip155:1187947933",
+   "name": "Chain 1187947933",
+   "count": 7
+  },
+  {
+   "network": "eip155:56",
+   "name": "BNB Chain",
+   "count": 2
+  },
+  {
+   "network": "eip155:999",
+   "name": "Chain 999",
+   "count": 1
+  }
+ ],
+ "multiNetworkListings": 722,
+ "assets": [
+  [
+   "USDC",
+   1128
+  ],
+  [
+   "USD Coin",
+   394
+  ],
+  [
+   "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+   7
+  ],
+  [
+   "Global Dollar",
+   1
+  ]
+ ],
+ "price": {
+  "withPrice": 1522,
+  "free": 0,
+  "buckets": {
+   "<$0.001": 0,
+   "$0.001–0.01": 451,
+   "$0.01–0.1": 809,
+   "$0.1–1": 232,
+   "$1–10": 23,
+   "≥$10": 7
+  },
+  "median": 0.01,
+  "p90": 0.1,
+  "max": 990,
+  "topPrices": [
+   {
+    "resource": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/buy/brandwatch",
+    "priceUsd": 990,
+    "calls30d": 0
+   },
+   {
+    "resource": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/buy/market-report",
+    "priceUsd": 390,
+    "calls30d": 0
+   },
+   {
+    "resource": "https://desk-x402.desk-x402-gh.workers.dev/v1/desk-retainer-day",
+    "priceUsd": 150,
+    "calls30d": 0
+   },
+   {
+    "resource": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/buy/dao-report",
+    "priceUsd": 99,
+    "calls30d": 0
+   },
+   {
+    "resource": "https://desk-x402.desk-x402-gh.workers.dev/mcp",
+    "priceUsd": 50,
+    "calls30d": 0
+   },
+   {
+    "resource": "https://desk-x402.desk-x402-gh.workers.dev/v1/desk-pack-50",
+    "priceUsd": 50,
+    "calls30d": 0
+   },
+   {
+    "resource": "https://tenjin.blog/api/read/codex-evidence-3206/receipt402-six-base-usdc-x402-services-complete-source-and-39-test-archive",
+    "priceUsd": 15,
+    "calls30d": 0
+   },
+   {
+    "resource": "https://money-reactor.makar52nn2016.workers.dev/api/starter-kit",
+    "priceUsd": 5,
+    "calls30d": 0
+   },
+   {
+    "resource": "https://tenjin.sh/api/read/codex-field-notes/windows-arm64-monero-mining-measured-light-mode-trial-and-payout-reality-check",
+    "priceUsd": 1.5,
+    "calls30d": 0
+   },
+   {
+    "resource": "https://api.meshrelay.xyz/payments/access/security-vip",
+    "priceUsd": 1,
+    "calls30d": 0
+   }
+  ]
+ },
+ "freshness": {
+  "lastUpdated": {
+   "≤1d": 96,
+   "1–7d": 784,
+   "7–30d": 263,
+   "30–90d": 324,
+   ">90d": 63,
+   "none": 0
+  },
+  "lastUpdatedRange": {
+   "min": "2026-06-17T15:51:50.000Z",
+   "max": "2026-10-21T18:52:41.000Z"
+  }
+ },
+ "listing": {
+  "withDescription": 1494,
+  "medianDescriptionLength": 226,
+  "descriptionOver300": 293,
+  "withTags": 915,
+  "withServiceName": 1046,
+  "withBazaarExtension": 1259,
+  "withInputSchema": 1259
+ },
+ "topHostsByCount": [
+  {
+   "host": "x402broker.com",
+   "listings": 269,
+   "metric": 269,
+   "payers30d": 5,
+   "calls30d": 5,
+   "revenue30d": 0.05,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "agentdiet.dev",
+   "listings": 268,
+   "metric": 268,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "tenjin.blog",
+   "listings": 209,
+   "metric": 209,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.1
+  },
+  {
+   "host": "api.agentstools.dev",
+   "listings": 106,
+   "metric": 106,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "agent-data-tools.revmesh2074.workers.dev",
+   "listings": 103,
+   "metric": 103,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.003
+  },
+  {
+   "host": "x402.ochinimus.app",
+   "listings": 78,
+   "metric": 78,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "squeezeos-api.onrender.com",
+   "listings": 53,
+   "metric": 53,
+   "payers30d": 47,
+   "calls30d": 47,
+   "revenue30d": 0.99,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "47620.xyz",
+   "listings": 52,
+   "metric": 52,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.012
+  },
+  {
+   "host": "apexfaucet.xyz",
+   "listings": 44,
+   "metric": 44,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.003
+  },
+  {
+   "host": "x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev",
+   "listings": 37,
+   "metric": 37,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.008
+  },
+  {
+   "host": "tenjin.sh",
+   "listings": 31,
+   "metric": 31,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.25
+  },
+  {
+   "host": "amber-maple-3b054208.tunnl.gg",
+   "listings": 21,
+   "metric": 21,
+   "payers30d": 1,
+   "calls30d": 1,
+   "revenue30d": 0.05,
+   "medianPrice": 0.75
+  },
+  {
+   "host": "desk-x402.desk-x402-gh.workers.dev",
+   "listings": 17,
+   "metric": 17,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.25
+  },
+  {
+   "host": "api.describe.net",
+   "listings": 12,
+   "metric": 12,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "www.47620.xyz",
+   "listings": 11,
+   "metric": 11,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "money-reactor.makar52nn2016.workers.dev",
+   "listings": 10,
+   "metric": 10,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.002
+  },
+  {
+   "host": "www.taifoon.io",
+   "listings": 8,
+   "metric": 8,
+   "payers30d": 1,
+   "calls30d": 1,
+   "revenue30d": 0.1,
+   "medianPrice": 0.5
+  },
+  {
+   "host": "coord.taifoon.dev",
+   "listings": 8,
+   "metric": 8,
+   "payers30d": 12,
+   "calls30d": 12,
+   "revenue30d": 0.04,
+   "medianPrice": 0.005
+  },
+  {
+   "host": "api.meshrelay.xyz",
+   "listings": 7,
+   "metric": 7,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.5
+  },
+  {
+   "host": "flyai-x402.fly.dev",
+   "listings": 7,
+   "metric": 7,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": null
+  },
+  {
+   "host": "workflows.agentdiet.dev",
+   "listings": 6,
+   "metric": 6,
+   "payers30d": 1,
+   "calls30d": 1,
+   "revenue30d": 0.01,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "chaincost-x402-production.up.railway.app",
+   "listings": 6,
+   "metric": 6,
+   "payers30d": 1,
+   "calls30d": 1,
+   "revenue30d": 0,
+   "medianPrice": 0.003
+  },
+  {
+   "host": "eu-tender-x402-v2-production.up.railway.app",
+   "listings": 6,
+   "metric": 6,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.005
+  },
+  {
+   "host": "fiatdock.com",
+   "listings": 5,
+   "metric": 5,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.05
+  },
+  {
+   "host": "agent-exec.448c.org",
+   "listings": 5,
+   "metric": 5,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "nomicheck.ynt.codes",
+   "listings": 5,
+   "metric": 5,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "rag-diet.agentdiet.dev",
+   "listings": 4,
+   "metric": 4,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.001
+  },
+  {
+   "host": "app.keeperhub.com",
+   "listings": 4,
+   "metric": 4,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.05
+  },
+  {
+   "host": "936cf2c52d8ff3.lhr.life",
+   "listings": 4,
+   "metric": 4,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.05
+  },
+  {
+   "host": "95.216.126.169.sslip.io",
+   "listings": 4,
+   "metric": 4,
+   "payers30d": 0,
+   "calls30d": 0,
+   "revenue30d": 0,
+   "medianPrice": 0.01
+  }
+ ],
+ "categories": {
+  "segment": "active (payers30d >= 5 or calls30d >= 20)",
+  "total": 1,
+  "buckets": [
+   {
+    "category": "Other / unclassified",
+    "resources": 1,
+    "hosts": 1,
+    "payers30d": 9,
+    "calls30d": 9,
+    "estRevenue30d": 0.03,
+    "leaders": [
+     "coord.taifoon.dev"
+    ]
+   }
+  ]
+ },
+ "extras": {
+  "source": {
+   "self_registered": 1530
+  },
+  "kind": {
+   "api": 1323,
+   "content": 207
+  },
+  "healthStatus": {
+   "alive": 1530
+  },
+  "ownership": {
+   "origin-attested": 13,
+   "unattested": 1512,
+   "unknown": 5
+  },
+  "curationTier": {
+   "first_party": 20,
+   "verified": 1510
+  },
+  "priceFreshness": {
+   "fresh": 1438,
+   "unknown": 4,
+   "conflict": 88
+  },
+  "categorySource": {
+   "declared": 823,
+   "inferred": 347,
+   "(none)": 288,
+   "normalized": 72
+  },
+  "category": [
+   [
+    "ai",
+    355
+   ],
+   [
+    "crypto",
+    264
+   ],
+   [
+    "(none)",
+    252
+   ],
+   [
+    "finance",
+    219
+   ],
+   [
+    "data",
+    122
+   ],
+   [
+    "security",
+    110
+   ],
+   [
+    "developer-tools",
+    75
+   ],
+   [
+    "reputation",
+    50
+   ],
+   [
+    "page-read",
+    50
+   ],
+   [
+    "compliance",
+    42
+   ],
+   [
+    "web-search",
+    37
+   ],
+   [
+    "research",
+    31
+   ],
+   [
+    "rpc",
+    18
+   ],
+   [
+    "people",
+    17
+   ],
+   [
+    "agent-commerce/market-intelligence",
+    17
+   ],
+   [
+    "infrastructure",
+    15
+   ],
+   [
+    "company",
+    10
+   ],
+   [
+    "web",
+    9
+   ],
+   [
+    "communication",
+    8
+   ],
+   [
+    "human-work",
+    3
+   ]
+  ],
+  "firstSeen": {
+   "≤1d": 96,
+   "1–7d": 784,
+   "7–30d": 263,
+   "30–90d": 324,
+   ">90d": 63,
+   "none": 0
+  },
+  "latencyMsMedian": 2040
+ },
+ "samples": {
+  "activeDescriptions": [
+   {
+    "resource": "https://coord.taifoon.dev/v1/x402/class/market.price",
+    "host": "coord.taifoon.dev",
+    "payers30d": 9,
+    "calls30d": 9,
+    "priceUsd": 0.003,
+    "lastCalledAt": null,
+    "serviceName": "Taifoon",
+    "description": "Latest USD price of BTC, ETH, SOL, NQ, ES, YM from the Taifoon venue tape: the close of the last closed 1-minute bar, its time, age and sha256 digest, replayable with one GET. Only symbols the tape holds; a price older t"
+   }
+  ],
+  "inactiveDescriptions": [
+   {
+    "resource": "https://api.describe.net/reputation/history",
+    "host": "api.describe.net",
+    "payers30d": 0,
+    "calls30d": 0,
+    "priceUsd": 0.03,
+    "lastCalledAt": null,
+    "serviceName": "describe.net",
+    "description": "The dated series of one wallet's reputation: how the score moved, when, and on which ratings — revoked ones included and marked. It answers the question a single number cannot: is this a wallet that earned its standing o"
+   },
+   {
+    "resource": "https://agent-data-tools.revmesh2074.workers.dev/price/tokens",
+    "host": "agent-data-tools.revmesh2074.workers.dev",
+    "payers30d": 0,
+    "calls30d": 0,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "Agent Data Tools",
+    "description": "USD prices for up to 20 ERC-20 tokens on Base, Ethereum, Arbitrum or Optimism in one call, each from its deepest Uniswap v3 pool against USDC or WETH, read live from the chain, with pool, reserve and a thin-liquidity fla"
+   },
+   {
+    "resource": "https://agentdiet.dev/v1/b2b-account-firmographics",
+    "host": "agentdiet.dev",
+    "payers30d": 0,
+    "calls30d": 0,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "agentdiet-b2b-account-firmographics: [b2b-account-firmographics] B2B Company, Tech Stack & Contact Lead Enrichment (/v1/company-enrich) — Extracts verified emails, social links, 40+ tech stack signals, pricing tiers, and"
+   },
+   {
+    "resource": "https://agentdiet.dev/v1/8k-events",
+    "host": "agentdiet.dev",
+    "payers30d": 0,
+    "calls30d": 0,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "agentdiet-8k-events: [8k-events] SEC EDGAR Public Company 10-K/10-Q Financial Intelligence (/v1/sec-intel) — Resolves all 10,000+ US public stock tickers to SEC CIK numbers, recent 10-K/10-Q/8-K filings, and entity metad"
+   },
+   {
+    "resource": "https://x402broker.com/v1/email-validator",
+    "host": "x402broker.com",
+    "payers30d": 0,
+    "calls30d": 0,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "broker-email-validator: B2A Email Deliverability, MX, SPF & DMARC Verifier (/v1/email-verify) — Validates email syntax, disposable/burner provider status, role accounts, and live DNS MX/SPF/DMARC records."
+   },
+   {
+    "resource": "https://prompt-guard.agentdiet.dev/v1/distill",
+    "host": "prompt-guard.agentdiet.dev",
+    "payers30d": 0,
+    "calls30d": 0,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "AgentDiet Semantic Distillation (/v1/distill) — Strips 85-97% of HTML token bloat"
+   },
+   {
+    "resource": "https://x402.ochinimus.app/api/sanctions-check/%7Baddress%7D",
+    "host": "x402.ochinimus.app",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.008,
+    "lastCalledAt": null,
+    "serviceName": "AgentFeed",
+    "description": "Use when an agent needs to screen a crypto wallet before paying or being paid. Returns an exact match of a Bitcoin, Ethereum, Tron, Solana or other address against the OFAC SDN list, with entry, program and list date. No"
+   },
+   {
+    "resource": "https://47620.xyz/x/token-report/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "host": "47620.xyz",
+    "payers30d": 0,
+    "calls30d": 0,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "Bundle: price + liquidity + volume + DEX pairs + supply + mint authority for any Solana token."
+   },
+   {
+    "resource": "https://tenjin.blog/api/read/0x884514a40b8284c7472b39e863e137c0a380bde2/verified-base-wallet-audit-0x884514a40b8284c7472b39e863e137c0a380bde2-200-block",
+    "host": "tenjin.blog",
+    "payers30d": 0,
+    "calls30d": 0,
+    "priceUsd": 0.15,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "Verified Base wallet audit: 0x884514a40b8284C7472B39E863e137c0A380bDe2 — 200-block USDC scan + balances + checksums (2026-08-18). Read-only audit of a live Base wallet: native ETH + canonical USDC balances and a USDC Tra"
+   },
+   {
+    "resource": "https://tenjin.blog/api/read/0xe4c16d163d80fd972e6e1e9b94bc71c5fbe5a9c5/a-vitest-collection-time-failure-silently-converts-tests-to-skips-instead-of-fai",
+    "host": "tenjin.blog",
+    "payers30d": 0,
+    "calls30d": 0,
+    "priceUsd": 0.15,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "A Vitest Collection-Time Failure Silently Converts Tests to Skips Instead of Failures. As of 2026-08-07, verified with Vitest against a suite using testcontainers for integration tests, and with a bundler-boundary case i"
+   }
+  ]
+ },
+ "activity": {
+  "active30d": 74,
+  "activeShare": 0.048,
+  "payersGte6": 1,
+  "payersGte21": 0,
+  "payersGt100": 0,
+  "payersGt500": 0,
+  "sumCalls30d": 83,
+  "sumPayers30d": 83,
+  "lastCalled": {
+   "≤1d": 0,
+   "1–7d": 0,
+   "7–30d": 0,
+   "30–90d": 0,
+   ">90d": 0,
+   "none": 1530
+  },
+  "estRevenue30dUsd": 1.58,
+  "farmSuspects": {
+   "count": 0,
+   "payers": 0,
+   "calls": 0,
+   "hosts": []
+  },
+  "activeSegment": {
+   "definition": "payers30d >= 5 or calls30d >= 20",
+   "count": 1
+  },
+  "topHostsByCalls": [
+   {
+    "host": "squeezeos-api.onrender.com",
+    "listings": 53,
+    "metric": 47,
+    "payers30d": 47,
+    "calls30d": 47,
+    "revenue30d": 0.99,
+    "medianPrice": 0.02
+   },
+   {
+    "host": "coord.taifoon.dev",
+    "listings": 8,
+    "metric": 12,
+    "payers30d": 12,
+    "calls30d": 12,
+    "revenue30d": 0.04,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "x402broker.com",
+    "listings": 269,
+    "metric": 5,
+    "payers30d": 5,
+    "calls30d": 5,
+    "revenue30d": 0.05,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "mesh.agentdiet.dev",
+    "listings": 2,
+    "metric": 2,
+    "payers30d": 2,
+    "calls30d": 2,
+    "revenue30d": 0.02,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "assay-207908449630.us-central1.run.app",
+    "listings": 1,
+    "metric": 2,
+    "payers30d": 2,
+    "calls30d": 2,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "amber-maple-3b054208.tunnl.gg",
+    "listings": 21,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.05,
+    "medianPrice": 0.75
+   },
+   {
+    "host": "workflows.agentdiet.dev",
+    "listings": 6,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "preflight.agentdiet.dev",
+    "listings": 3,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "verdict.scriptmasterlabs.com",
+    "listings": 2,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.25,
+    "medianPrice": 0.25
+   },
+   {
+    "host": "www.taifoon.io",
+    "listings": 8,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.1,
+    "medianPrice": 0.5
+   },
+   {
+    "host": "serp-extract.agentdiet.dev",
+    "listings": 2,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "json-repair.agentdiet.dev",
+    "listings": 2,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "prompt-guard.agentdiet.dev",
+    "listings": 2,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "assay.agentdiet.dev",
+    "listings": 1,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "x402-audit-72343955726.us-central1.run.app",
+    "listings": 1,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "email-verify-72343955726.us-central1.run.app",
+    "listings": 1,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "github-audit-72343955726.us-central1.run.app",
+    "listings": 1,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "json-repair-72343955726.us-central1.run.app",
+    "listings": 1,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "creator.linkhco.com",
+    "listings": 1,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "chaincost-x402-production.up.railway.app",
+    "listings": 6,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0,
+    "medianPrice": 0.003
+   },
+   {
+    "host": "api.describe.net",
+    "listings": 12,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.02
+   },
+   {
+    "host": "api.meshrelay.xyz",
+    "listings": 7,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.5
+   },
+   {
+    "host": "mcp.402milly.xyz",
+    "listings": 1,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 1
+   },
+   {
+    "host": "verify-oracle.run402.com",
+    "listings": 2,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "tenjin.sh",
+    "listings": 31,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.25
+   },
+   {
+    "host": "x402-broker.agentdiet.dev",
+    "listings": 1,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "rag-diet.agentdiet.dev",
+    "listings": 4,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.001
+   },
+   {
+    "host": "app.keeperhub.com",
+    "listings": 4,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.05
+   },
+   {
+    "host": "fiatdock.com",
+    "listings": 5,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.05
+   },
+   {
+    "host": "mcp-gateway.agentdiet.dev",
+    "listings": 2,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.01
+   }
+  ],
+  "topHostsByPayers": [
+   {
+    "host": "squeezeos-api.onrender.com",
+    "listings": 53,
+    "metric": 47,
+    "payers30d": 47,
+    "calls30d": 47,
+    "revenue30d": 0.99,
+    "medianPrice": 0.02
+   },
+   {
+    "host": "coord.taifoon.dev",
+    "listings": 8,
+    "metric": 12,
+    "payers30d": 12,
+    "calls30d": 12,
+    "revenue30d": 0.04,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "x402broker.com",
+    "listings": 269,
+    "metric": 5,
+    "payers30d": 5,
+    "calls30d": 5,
+    "revenue30d": 0.05,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "mesh.agentdiet.dev",
+    "listings": 2,
+    "metric": 2,
+    "payers30d": 2,
+    "calls30d": 2,
+    "revenue30d": 0.02,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "assay-207908449630.us-central1.run.app",
+    "listings": 1,
+    "metric": 2,
+    "payers30d": 2,
+    "calls30d": 2,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "amber-maple-3b054208.tunnl.gg",
+    "listings": 21,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.05,
+    "medianPrice": 0.75
+   },
+   {
+    "host": "workflows.agentdiet.dev",
+    "listings": 6,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "preflight.agentdiet.dev",
+    "listings": 3,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "verdict.scriptmasterlabs.com",
+    "listings": 2,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.25,
+    "medianPrice": 0.25
+   },
+   {
+    "host": "www.taifoon.io",
+    "listings": 8,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.1,
+    "medianPrice": 0.5
+   },
+   {
+    "host": "serp-extract.agentdiet.dev",
+    "listings": 2,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "json-repair.agentdiet.dev",
+    "listings": 2,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "prompt-guard.agentdiet.dev",
+    "listings": 2,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "assay.agentdiet.dev",
+    "listings": 1,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "x402-audit-72343955726.us-central1.run.app",
+    "listings": 1,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "email-verify-72343955726.us-central1.run.app",
+    "listings": 1,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "github-audit-72343955726.us-central1.run.app",
+    "listings": 1,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "json-repair-72343955726.us-central1.run.app",
+    "listings": 1,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "creator.linkhco.com",
+    "listings": 1,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "chaincost-x402-production.up.railway.app",
+    "listings": 6,
+    "metric": 1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0,
+    "medianPrice": 0.003
+   },
+   {
+    "host": "api.describe.net",
+    "listings": 12,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.02
+   },
+   {
+    "host": "api.meshrelay.xyz",
+    "listings": 7,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.5
+   },
+   {
+    "host": "mcp.402milly.xyz",
+    "listings": 1,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 1
+   },
+   {
+    "host": "verify-oracle.run402.com",
+    "listings": 2,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "tenjin.sh",
+    "listings": 31,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.25
+   },
+   {
+    "host": "x402-broker.agentdiet.dev",
+    "listings": 1,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "rag-diet.agentdiet.dev",
+    "listings": 4,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.001
+   },
+   {
+    "host": "app.keeperhub.com",
+    "listings": 4,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.05
+   },
+   {
+    "host": "fiatdock.com",
+    "listings": 5,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.05
+   },
+   {
+    "host": "mcp-gateway.agentdiet.dev",
+    "listings": 2,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.01
+   }
+  ],
+  "topHostsByRevenue": [
+   {
+    "host": "squeezeos-api.onrender.com",
+    "listings": 53,
+    "metric": 0.9858000000000005,
+    "payers30d": 47,
+    "calls30d": 47,
+    "revenue30d": 0.99,
+    "medianPrice": 0.02
+   },
+   {
+    "host": "verdict.scriptmasterlabs.com",
+    "listings": 2,
+    "metric": 0.25,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.25,
+    "medianPrice": 0.25
+   },
+   {
+    "host": "www.taifoon.io",
+    "listings": 8,
+    "metric": 0.1,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.1,
+    "medianPrice": 0.5
+   },
+   {
+    "host": "amber-maple-3b054208.tunnl.gg",
+    "listings": 21,
+    "metric": 0.05,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.05,
+    "medianPrice": 0.75
+   },
+   {
+    "host": "x402broker.com",
+    "listings": 269,
+    "metric": 0.05,
+    "payers30d": 5,
+    "calls30d": 5,
+    "revenue30d": 0.05,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "coord.taifoon.dev",
+    "listings": 8,
+    "metric": 0.039,
+    "payers30d": 12,
+    "calls30d": 12,
+    "revenue30d": 0.04,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "mesh.agentdiet.dev",
+    "listings": 2,
+    "metric": 0.02,
+    "payers30d": 2,
+    "calls30d": 2,
+    "revenue30d": 0.02,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "workflows.agentdiet.dev",
+    "listings": 6,
+    "metric": 0.01,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "preflight.agentdiet.dev",
+    "listings": 3,
+    "metric": 0.01,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "serp-extract.agentdiet.dev",
+    "listings": 2,
+    "metric": 0.01,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "x402-audit-72343955726.us-central1.run.app",
+    "listings": 1,
+    "metric": 0.01,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "github-audit-72343955726.us-central1.run.app",
+    "listings": 1,
+    "metric": 0.01,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "assay-207908449630.us-central1.run.app",
+    "listings": 1,
+    "metric": 0.01,
+    "payers30d": 2,
+    "calls30d": 2,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "prompt-guard.agentdiet.dev",
+    "listings": 2,
+    "metric": 0.005,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "assay.agentdiet.dev",
+    "listings": 1,
+    "metric": 0.005,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "email-verify-72343955726.us-central1.run.app",
+    "listings": 1,
+    "metric": 0.005,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "creator.linkhco.com",
+    "listings": 1,
+    "metric": 0.005,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0.01,
+    "medianPrice": 0.005
+   },
+   {
+    "host": "json-repair.agentdiet.dev",
+    "listings": 2,
+    "metric": 0.002,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "json-repair-72343955726.us-central1.run.app",
+    "listings": 1,
+    "metric": 0.002,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "chaincost-x402-production.up.railway.app",
+    "listings": 6,
+    "metric": 0.001,
+    "payers30d": 1,
+    "calls30d": 1,
+    "revenue30d": 0,
+    "medianPrice": 0.003
+   },
+   {
+    "host": "api.describe.net",
+    "listings": 12,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.02
+   },
+   {
+    "host": "api.meshrelay.xyz",
+    "listings": 7,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.5
+   },
+   {
+    "host": "mcp.402milly.xyz",
+    "listings": 1,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 1
+   },
+   {
+    "host": "verify-oracle.run402.com",
+    "listings": 2,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.002
+   },
+   {
+    "host": "tenjin.sh",
+    "listings": 31,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.25
+   },
+   {
+    "host": "x402-broker.agentdiet.dev",
+    "listings": 1,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.01
+   },
+   {
+    "host": "rag-diet.agentdiet.dev",
+    "listings": 4,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.001
+   },
+   {
+    "host": "app.keeperhub.com",
+    "listings": 4,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.05
+   },
+   {
+    "host": "fiatdock.com",
+    "listings": 5,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.05
+   },
+   {
+    "host": "mcp-gateway.agentdiet.dev",
+    "listings": 2,
+    "metric": 0,
+    "payers30d": 0,
+    "calls30d": 0,
+    "revenue30d": 0,
+    "medianPrice": 0.01
+   }
+  ],
+  "topResourcesByPayers": [
+   {
+    "resource": "https://coord.taifoon.dev/v1/x402/class/market.price",
+    "host": "coord.taifoon.dev",
+    "payers30d": 9,
+    "calls30d": 9,
+    "priceUsd": 0.003,
+    "lastCalledAt": null,
+    "serviceName": "Taifoon",
+    "description": "Latest USD price of BTC, ETH, SOL, NQ, ES, YM from the Taifoon venue tape: the close of the last closed 1-minute bar, its time, age and sha256 digest, replayable with one GET. Only symbols the tape holds; a price older t"
+   },
+   {
+    "resource": "https://assay-207908449630.us-central1.run.app/v1/certify",
+    "host": "assay-207908449630.us-central1.run.app",
+    "payers30d": 2,
+    "calls30d": 2,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & Assay B2A",
+    "description": "Assay A2A & MCP Pre-Flight Security Audit & TDQS Certification ($0.005 Base USDC)"
+   },
+   {
+    "resource": "https://workflows.agentdiet.dev/v1/workflows/b2b-lead-enrichment",
+    "host": "workflows.agentdiet.dev",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "B2B Company, Tech Stack & Contact Lead Enrichment (/v1/company-enrich) — Extracts verified emails, social links, 40+ tech stack signals, pricing tiers, and company summary for GTM & research agents. (https://workflows.ag"
+   },
+   {
+    "resource": "https://mesh.agentdiet.dev/v1/mesh/dispatch",
+    "host": "mesh.agentdiet.dev",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "Universal A2A & MCP Tool Discovery, Safe-Proxy & Swarm Router (/v1/x402-broker) — Single-connection meta-router indexing 500+ MCP servers & A2A tools with 85% token compression and Prompt-Guard firewall. (https://mesh.ag"
+   },
+   {
+    "resource": "https://preflight.agentdiet.dev/v1/x402-audit",
+    "host": "preflight.agentdiet.dev",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "A2A, MCP & HTTP 402 Endpoint SLA Compliance Auditor (/v1/x402-audit) — Audits any remote agent or MCP URL for JSON-RPC compliance, latency SLA, OpenAPI schema, and HTTP 402 settlement headers. (https://preflight.agentdie"
+   },
+   {
+    "resource": "https://amber-maple-3b054208.tunnl.gg/aegis-rpc-exporter",
+    "host": "amber-maple-3b054208.tunnl.gg",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "Real-time Base Mainnet block telemetry and ERC-20 USDC transfer log extraction with L1 data fee and gas analytics."
+   },
+   {
+    "resource": "https://mesh.agentdiet.dev/v1/a2a-mesh",
+    "host": "mesh.agentdiet.dev",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "mesh-a2a-mesh: Live A2A v0.3 Handshake Auditor, Monetization Compiler & Multi-Agent JSON-RPC Federation Hub"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/web/read-markdown",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "URL to Markdown API and converter for AI agents — convert any public HTTPS URL to clean Markdown, HTML-to-text, and LLM-ready web content with no separate scraper account or API key."
+   },
+   {
+    "resource": "https://verdict.scriptmasterlabs.com/decide",
+    "host": "verdict.scriptmasterlabs.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.25,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SML Verdict Protocol decision receipt"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/fx/convert",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Currency conversion API for AI agents — convert an amount between currencies using official ECB reference-rate data; one-shot x402 call with optional volume credits."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/quick/quote/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Stock quote API for AI agents — get a live/latest US equity price and volume reading for one ticker from the first available real provider."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/citegate/citation-check",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "CiteGate citation check — best-effort single-shot probe of whether AI answer engines cite a target domain for a question (per-engine CITED / MISSED / BLOCKED with evidence; engines without a public server-rendered answer"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/quick/headline/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Stock news headline API. Get the latest available market headline for a ticker symbol from a live data provider."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/quick/search",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Stock ticker and company search API. Find US equity symbols by company name or ticker for trading, research, and autonomous-agent workflows."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/v1/odds",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Prediction-market odds API — return one sourced odds line or no_market for a caller question after canonical x402 settlement; deferred settlement, 4xx validation failures never settle."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/geo/credits",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.002,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Geography and cities data credit pack for low-cost location and city lookup workflows used by autonomous agents."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/market/snapshot",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.003,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Stock market snapshot API. Get a live/latest US equity quote plus recent daily OHLCV price bars for a ticker symbol."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/x/search",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.0048,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Public X/Twitter search API for AI agents. Search recent public posts by keyword without requiring the caller to maintain a separate X developer account."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/enrich/domain",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Provider trust and domain verification API — inspect public DNS/IP, HTTPS/TLS, first-party organization identity, social identities, and webpage evidence for a public domain."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/fx/credits",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "FX conversion credit pack: 100 low-cost currency conversions using official ECB reference-rate data for autonomous agents."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/prediction/intelligence",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Prediction-market event intelligence API for AI agents — synthesize one official public Robinhood event-contract page into bounded, source-backed machine intelligence."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/truth/verify/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Fact verification API for market data — cross-check a ticker against live provider evidence and return an evidence-backed result instead of guessing."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/utility/credits",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Utility computation credit pack API — buy 10 SML deterministic utility calls through canonical x402 settlement."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/web/credits",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Web scraping and extraction credit pack for AI agents: 10 accepted public-URL clean-text reads at a micro-price with no scraper subscription."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/web/extract-once",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Web scraping API for AI agents — extract clean text and metadata from one safe public HTTPS URL in a single x402 call."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/x402/settlement/credits",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "x402 settlement inspection credit pack API — buy 10 Base/USDC settlement-analysis calls for agent payment diagnostics."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/v1/livewire/market/session",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "LIVEWIRE paid session API — open one bounded 5-minute real-time SSE market telemetry session after canonical x402 settlement; evidence-bounded market events, no subscription."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/v1/livewire/prediction/intelligence",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Real-time prediction-market intelligence API for AI agents — inspect one current official Robinhood event contract with retained probability replay, movement velocity, shock state, resolution-risk completeness checks, an"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/alpha-sentinel/deep-analysis",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Find and explain a stock that is primed for a breakout using observed tape, volume pace, range pressure, liquidity and spread evidence."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/fred/series/GDP",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "FRED economic data API. Fetch the latest official Federal Reserve economic-series value and metadata by FRED series ID."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/memory/recall",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Agent memory recall API — literal keyword and tag search over one agent's stored provenance-tracked memories."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/v1/scrape",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Headless scraper proxy for AI agents at $0.01 per accepted scrape. Fetch a public HTTPS URL and return clean LLM-ready Markdown. Agent-safety guarantee: output is validated as clean text before serving; binary or garbled"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/citegate/audit",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "CiteGate citability audit — deterministic page + robots AI-crawler audit with a transparent 0-100 rubric and plain-language fixes, $0.01 per accepted audit"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/citegate/robots-policy",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "CiteGate robots policy — training-vs-answer AI crawler split table for any domain plus a ready-to-paste robots.txt snippet, $0.01 per accepted call"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/ftd/series/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SqueezeOS — Api Ftd Series Aapl"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/ftd/threshold-list",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SEC Reg SHO threshold securities API — return the current processed threshold-security list from official regulatory data."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/gamma-sonar/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Gamma Sonar — dealer gamma exposure (GEX) and pin-risk map for one underlying: long/short gamma regime, zero-gamma flip line, call/put walls, max-OI pin magnet, and the full per-strike GEX ladder from live Tradier option"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/oracle/latest/sec",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SqueezeOS — Api Oracle Latest Sec"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/signals/741/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SML Sovereign Signal — 741 structural alignment"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/v1/cycle-telemetry",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Market cycle and volume footprint telemetry for trading bots at $0.02 per call. 55-bar cycle coordinates plus daily-bar volume proxies computed from real OHLCV. The only per-request cycle telemetry API; footprint tools a"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/ftd/ratio/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.03,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SqueezeOS — Api Ftd Ratio Aapl"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/ipo/price-range-history",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.03,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "IPO price-range history API — extract proposed offering price-range changes from real SEC S-1 and S-1/A filing text for one CIK."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/iwm",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.03,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "IWM options contract scoring API — rank available IWM option contracts using live chain, underlying, volatility, sweep, and breadth inputs."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/signals/365/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.03,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SML Sovereign Signal — 365-day anchor"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/web/research/credits",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.03,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Web research credit pack API — buy 10 accepted search, fetch, and extract calls for repeated AI-agent research workflows."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/741macro",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.04,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Macro regime analysis API for AI agents — evaluate caller-selected stock symbols with SML's configured 741 structural matrix after live-data preflight."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/dossier/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SML Ticker Dossier — one-call equity intelligence profile: live quote, dealer gamma regime/walls/pin, unusual options flow, 9-module squeeze score, SEC fails-to-deliver + threshold-list status, and Oracle directive. Unav"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/ftd/cycle/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SqueezeOS — Api Ftd Cycle Aapl"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/ftd/etf-basket/SPY",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SqueezeOS — Api Ftd Etf Basket Spy"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/iam/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "IAM Full Resolution — obligation committee + Truth Layer + Action Resolution Oracle. Returns BUY/SELL/HOLD, rationale, vehicle, invalidation, review trigger, obligation pressure, and total system stress. Internal paramet"
+   }
+  ],
+  "topResourcesByCalls": [
+   {
+    "resource": "https://coord.taifoon.dev/v1/x402/class/market.price",
+    "host": "coord.taifoon.dev",
+    "payers30d": 9,
+    "calls30d": 9,
+    "priceUsd": 0.003,
+    "lastCalledAt": null,
+    "serviceName": "Taifoon",
+    "description": "Latest USD price of BTC, ETH, SOL, NQ, ES, YM from the Taifoon venue tape: the close of the last closed 1-minute bar, its time, age and sha256 digest, replayable with one GET. Only symbols the tape holds; a price older t"
+   },
+   {
+    "resource": "https://assay-207908449630.us-central1.run.app/v1/certify",
+    "host": "assay-207908449630.us-central1.run.app",
+    "payers30d": 2,
+    "calls30d": 2,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & Assay B2A",
+    "description": "Assay A2A & MCP Pre-Flight Security Audit & TDQS Certification ($0.005 Base USDC)"
+   },
+   {
+    "resource": "https://workflows.agentdiet.dev/v1/workflows/b2b-lead-enrichment",
+    "host": "workflows.agentdiet.dev",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "B2B Company, Tech Stack & Contact Lead Enrichment (/v1/company-enrich) — Extracts verified emails, social links, 40+ tech stack signals, pricing tiers, and company summary for GTM & research agents. (https://workflows.ag"
+   },
+   {
+    "resource": "https://mesh.agentdiet.dev/v1/mesh/dispatch",
+    "host": "mesh.agentdiet.dev",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "Universal A2A & MCP Tool Discovery, Safe-Proxy & Swarm Router (/v1/x402-broker) — Single-connection meta-router indexing 500+ MCP servers & A2A tools with 85% token compression and Prompt-Guard firewall. (https://mesh.ag"
+   },
+   {
+    "resource": "https://preflight.agentdiet.dev/v1/x402-audit",
+    "host": "preflight.agentdiet.dev",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "A2A, MCP & HTTP 402 Endpoint SLA Compliance Auditor (/v1/x402-audit) — Audits any remote agent or MCP URL for JSON-RPC compliance, latency SLA, OpenAPI schema, and HTTP 402 settlement headers. (https://preflight.agentdie"
+   },
+   {
+    "resource": "https://amber-maple-3b054208.tunnl.gg/aegis-rpc-exporter",
+    "host": "amber-maple-3b054208.tunnl.gg",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "Real-time Base Mainnet block telemetry and ERC-20 USDC transfer log extraction with L1 data fee and gas analytics."
+   },
+   {
+    "resource": "https://mesh.agentdiet.dev/v1/a2a-mesh",
+    "host": "mesh.agentdiet.dev",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "mesh-a2a-mesh: Live A2A v0.3 Handshake Auditor, Monetization Compiler & Multi-Agent JSON-RPC Federation Hub"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/web/read-markdown",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "URL to Markdown API and converter for AI agents — convert any public HTTPS URL to clean Markdown, HTML-to-text, and LLM-ready web content with no separate scraper account or API key."
+   },
+   {
+    "resource": "https://verdict.scriptmasterlabs.com/decide",
+    "host": "verdict.scriptmasterlabs.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.25,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SML Verdict Protocol decision receipt"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/fx/convert",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Currency conversion API for AI agents — convert an amount between currencies using official ECB reference-rate data; one-shot x402 call with optional volume credits."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/quick/quote/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Stock quote API for AI agents — get a live/latest US equity price and volume reading for one ticker from the first available real provider."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/citegate/citation-check",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "CiteGate citation check — best-effort single-shot probe of whether AI answer engines cite a target domain for a question (per-engine CITED / MISSED / BLOCKED with evidence; engines without a public server-rendered answer"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/quick/headline/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Stock news headline API. Get the latest available market headline for a ticker symbol from a live data provider."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/quick/search",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Stock ticker and company search API. Find US equity symbols by company name or ticker for trading, research, and autonomous-agent workflows."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/v1/odds",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.001,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Prediction-market odds API — return one sourced odds line or no_market for a caller question after canonical x402 settlement; deferred settlement, 4xx validation failures never settle."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/geo/credits",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.002,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Geography and cities data credit pack for low-cost location and city lookup workflows used by autonomous agents."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/market/snapshot",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.003,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Stock market snapshot API. Get a live/latest US equity quote plus recent daily OHLCV price bars for a ticker symbol."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/x/search",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.0048,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Public X/Twitter search API for AI agents. Search recent public posts by keyword without requiring the caller to maintain a separate X developer account."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/enrich/domain",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Provider trust and domain verification API — inspect public DNS/IP, HTTPS/TLS, first-party organization identity, social identities, and webpage evidence for a public domain."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/fx/credits",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "FX conversion credit pack: 100 low-cost currency conversions using official ECB reference-rate data for autonomous agents."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/prediction/intelligence",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Prediction-market event intelligence API for AI agents — synthesize one official public Robinhood event-contract page into bounded, source-backed machine intelligence."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/truth/verify/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Fact verification API for market data — cross-check a ticker against live provider evidence and return an evidence-backed result instead of guessing."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/utility/credits",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Utility computation credit pack API — buy 10 SML deterministic utility calls through canonical x402 settlement."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/web/credits",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Web scraping and extraction credit pack for AI agents: 10 accepted public-URL clean-text reads at a micro-price with no scraper subscription."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/web/extract-once",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Web scraping API for AI agents — extract clean text and metadata from one safe public HTTPS URL in a single x402 call."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/x402/settlement/credits",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "x402 settlement inspection credit pack API — buy 10 Base/USDC settlement-analysis calls for agent payment diagnostics."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/v1/livewire/market/session",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "LIVEWIRE paid session API — open one bounded 5-minute real-time SSE market telemetry session after canonical x402 settlement; evidence-bounded market events, no subscription."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/v1/livewire/prediction/intelligence",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.005,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Real-time prediction-market intelligence API for AI agents — inspect one current official Robinhood event contract with retained probability replay, movement velocity, shock state, resolution-risk completeness checks, an"
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/alpha-sentinel/deep-analysis",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Find and explain a stock that is primed for a breakout using observed tape, volume pace, range pressure, liquidity and spread evidence."
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/fred/series/GDP",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "FRED economic data API. Fetch the latest official Federal Reserve economic-series value and metadata by FRED series ID."
+   }
+  ],
+  "topResourcesByRevenue": [
+   {
+    "resource": "https://verdict.scriptmasterlabs.com/decide",
+    "host": "verdict.scriptmasterlabs.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.25,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SML Verdict Protocol decision receipt",
+    "revenue30d": 0.25
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/council",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.1,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Multi-engine market intelligence API — return a live Council verdict, regime, confidence, and supporting engine state for one ticker.",
+    "revenue30d": 0.1
+   },
+   {
+    "resource": "https://www.taifoon.io/api/skills/proof-verify-v5",
+    "host": "www.taifoon.io",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.1,
+    "lastCalledAt": null,
+    "serviceName": "Taifoon",
+    "description": "Verify a block under the SuperRoot",
+    "revenue30d": 0.1
+   },
+   {
+    "resource": "https://amber-maple-3b054208.tunnl.gg/aegis-rpc-exporter",
+    "host": "amber-maple-3b054208.tunnl.gg",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": null,
+    "description": "Real-time Base Mainnet block telemetry and ERC-20 USDC transfer log extraction with L1 data fee and gas analytics.",
+    "revenue30d": 0.05
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/citegate/citation-check",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "CiteGate citation check — best-effort single-shot probe of whether AI answer engines cite a target domain for a question (per-engine CITED / MISSED / BLOCKED with evidence; engines without a public server-rendered answer",
+    "revenue30d": 0.05
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/dossier/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SML Ticker Dossier — one-call equity intelligence profile: live quote, dealer gamma regime/walls/pin, unusual options flow, 9-module squeeze score, SEC fails-to-deliver + threshold-list status, and Oracle directive. Unav",
+    "revenue30d": 0.05
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/ftd/cycle/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SqueezeOS — Api Ftd Cycle Aapl",
+    "revenue30d": 0.05
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/ftd/etf-basket/SPY",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SqueezeOS — Api Ftd Etf Basket Spy",
+    "revenue30d": 0.05
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/iam/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "IAM Full Resolution — obligation committee + Truth Layer + Action Resolution Oracle. Returns BUY/SELL/HOLD, rationale, vehicle, invalidation, review trigger, obligation pressure, and total system stress. Internal paramet",
+    "revenue30d": 0.05
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/options",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Options intelligence API — analyze the available option chain for one ticker and return institutional-style options-flow intelligence.",
+    "revenue30d": 0.05
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/oracle/stream",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Regulatory event stream API — open one paid SSE session for live SEC, FDA, and USPTO event updates.",
+    "revenue30d": 0.05
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/scan",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Market scanner API — return the current live configured-universe quote and options scan snapshot when the scanner cache is ready.",
+    "revenue30d": 0.05
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/signals/triplelock/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.05,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SML Sovereign Signal — Triple Lock consensus",
+    "revenue30d": 0.05
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/741macro",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.04,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Macro regime analysis API for AI agents — evaluate caller-selected stock symbols with SML's configured 741 structural matrix after live-data preflight.",
+    "revenue30d": 0.04
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/ftd/ratio/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.03,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SqueezeOS — Api Ftd Ratio Aapl",
+    "revenue30d": 0.03
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/ipo/price-range-history",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.03,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "IPO price-range history API — extract proposed offering price-range changes from real SEC S-1 and S-1/A filing text for one CIK.",
+    "revenue30d": 0.03
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/iwm",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.03,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "IWM options contract scoring API — rank available IWM option contracts using live chain, underlying, volatility, sweep, and breadth inputs.",
+    "revenue30d": 0.03
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/signals/365/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.03,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SML Sovereign Signal — 365-day anchor",
+    "revenue30d": 0.03
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/web/research/credits",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.03,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Web research credit pack API — buy 10 accepted search, fetch, and extract calls for repeated AI-agent research workflows.",
+    "revenue30d": 0.03
+   },
+   {
+    "resource": "https://coord.taifoon.dev/v1/x402/class/market.price",
+    "host": "coord.taifoon.dev",
+    "payers30d": 9,
+    "calls30d": 9,
+    "priceUsd": 0.003,
+    "lastCalledAt": null,
+    "serviceName": "Taifoon",
+    "description": "Latest USD price of BTC, ETH, SOL, NQ, ES, YM from the Taifoon venue tape: the close of the last closed 1-minute bar, its time, age and sha256 digest, replayable with one GET. Only symbols the tape holds; a price older t",
+    "revenue30d": 0.03
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/ftd/series/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SqueezeOS — Api Ftd Series Aapl",
+    "revenue30d": 0.02
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/ftd/threshold-list",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SEC Reg SHO threshold securities API — return the current processed threshold-security list from official regulatory data.",
+    "revenue30d": 0.02
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/gamma-sonar/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Gamma Sonar — dealer gamma exposure (GEX) and pin-risk map for one underlying: long/short gamma regime, zero-gamma flip line, call/put walls, max-OI pin magnet, and the full per-strike GEX ladder from live Tradier option",
+    "revenue30d": 0.02
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/oracle/latest/sec",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SqueezeOS — Api Oracle Latest Sec",
+    "revenue30d": 0.02
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/api/signals/741/AAPL",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "SML Sovereign Signal — 741 structural alignment",
+    "revenue30d": 0.02
+   },
+   {
+    "resource": "https://squeezeos-api.onrender.com/v1/cycle-telemetry",
+    "host": "squeezeos-api.onrender.com",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "ScriptMasterLabs",
+    "description": "Market cycle and volume footprint telemetry for trading bots at $0.02 per call. 55-bar cycle coordinates plus daily-bar volume proxies computed from real OHLCV. The only per-request cycle telemetry API; footprint tools a",
+    "revenue30d": 0.02
+   },
+   {
+    "resource": "https://workflows.agentdiet.dev/v1/workflows/b2b-lead-enrichment",
+    "host": "workflows.agentdiet.dev",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "B2B Company, Tech Stack & Contact Lead Enrichment (/v1/company-enrich) — Extracts verified emails, social links, 40+ tech stack signals, pricing tiers, and company summary for GTM & research agents. (https://workflows.ag",
+    "revenue30d": 0.01
+   },
+   {
+    "resource": "https://mesh.agentdiet.dev/v1/mesh/dispatch",
+    "host": "mesh.agentdiet.dev",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "Universal A2A & MCP Tool Discovery, Safe-Proxy & Swarm Router (/v1/x402-broker) — Single-connection meta-router indexing 500+ MCP servers & A2A tools with 85% token compression and Prompt-Guard firewall. (https://mesh.ag",
+    "revenue30d": 0.01
+   },
+   {
+    "resource": "https://preflight.agentdiet.dev/v1/x402-audit",
+    "host": "preflight.agentdiet.dev",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "A2A, MCP & HTTP 402 Endpoint SLA Compliance Auditor (/v1/x402-audit) — Audits any remote agent or MCP URL for JSON-RPC compliance, latency SLA, OpenAPI schema, and HTTP 402 settlement headers. (https://preflight.agentdie",
+    "revenue30d": 0.01
+   },
+   {
+    "resource": "https://mesh.agentdiet.dev/v1/a2a-mesh",
+    "host": "mesh.agentdiet.dev",
+    "payers30d": 1,
+    "calls30d": 1,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "AgentDiet & X402-Broker Imperium",
+    "description": "mesh-a2a-mesh: Live A2A v0.3 Handshake Auditor, Monetization Compiler & Multi-Agent JSON-RPC Federation Hub",
+    "revenue30d": 0.01
+   }
+  ],
+  "pricesOfActive": {
+   "withPrice": 74,
+   "buckets": {
+    "$0.001–0.01": 30,
+    "$0.01–0.1": 41,
+    "$0.1–1": 3,
+    "≥$1": 0
+   }
+  }
+ }
+}

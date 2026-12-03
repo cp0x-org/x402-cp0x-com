@@ -1,0 +1,370 @@
+{
+ "facilitator": "p2flux",
+ "date": "2026-10-21",
+ "total": 58,
+ "uniqueResources": 58,
+ "duplicates": 0,
+ "uniqueHosts": 6,
+ "hasActivityMetrics": false,
+ "x402Version": {
+  "2": 58
+ },
+ "type": {
+  "http": 58
+ },
+ "method": {
+  "unknown": 58
+ },
+ "scheme": {
+  "exact": 58
+ },
+ "networks": [
+  {
+   "network": "eip155:8453",
+   "name": "Base",
+   "count": 58
+  }
+ ],
+ "multiNetworkListings": 0,
+ "assets": [
+  [
+   "USD Coin",
+   58
+  ]
+ ],
+ "price": {
+  "withPrice": 58,
+  "free": 0,
+  "buckets": {
+   "<$0.001": 0,
+   "$0.001–0.01": 0,
+   "$0.01–0.1": 58,
+   "$0.1–1": 0,
+   "$1–10": 0,
+   "≥$10": 0
+  },
+  "median": 0.02,
+  "p90": 0.02,
+  "max": 0.02,
+  "topPrices": [
+   {
+    "resource": "https://kiviac.com/2026/10/20/new-ski-brand-spotlight/",
+    "priceUsd": 0.02,
+    "calls30d": null
+   },
+   {
+    "resource": "https://kiviac.com/2026/10/19/finger-skateboard-park-set-2-in-1-transforming-truck-vehicle-with-3-fingerboards-finger-bike-skatepark-deck-ramps-storage-caseskateboard-finger-toys-gift-for-boys-girls-ages-3/",
+    "priceUsd": 0.02,
+    "calls30d": null
+   },
+   {
+    "resource": "https://kiviac.com/2026/10/19/i-turned-a-hoverboard-into-an-insane-minibike/",
+    "priceUsd": 0.02,
+    "calls30d": null
+   },
+   {
+    "resource": "https://kiviac.com/2026/10/19/podcasting-lessons-and-tales-from-thrasher-with-schmitty/",
+    "priceUsd": 0.02,
+    "calls30d": null
+   },
+   {
+    "resource": "https://kiviac.com/2026/10/17/indias-hyperloop-revolution-building-the-worlds-longest-test-track-future-of-transportation/",
+    "priceUsd": 0.02,
+    "calls30d": null
+   },
+   {
+    "resource": "https://kiviac.com/2026/10/16/european-car-companies-cant-compete-with-chinese-tech-in-paris-they-leaned-on-heritage-instead/",
+    "priceUsd": 0.02,
+    "calls30d": null
+   },
+   {
+    "resource": "https://kiviac.com/2026/10/16/edward-tellers-brilliant-hydrogen-bmb-theory-oppenheimer-shorts/",
+    "priceUsd": 0.02,
+    "calls30d": null
+   },
+   {
+    "resource": "https://kiviac.com/2026/10/15/alomejor-skateboard-trucks-aluminum-and-metal-alloy-lightweight-5-9-inch-integrated-design-fast-reaction-set-of-2/",
+    "priceUsd": 0.02,
+    "calls30d": null
+   },
+   {
+    "resource": "https://kiviac.com/2026/10/14/copterpack-gen3-this-electric-backpack-helicopter-wants-to-make-you-fly/",
+    "priceUsd": 0.02,
+    "calls30d": null
+   },
+   {
+    "resource": "https://kiviac.com/2026/10/13/2021-update-a-few-photos-my-cycling-challenge/",
+    "priceUsd": 0.02,
+    "calls30d": null
+   }
+  ]
+ },
+ "freshness": {
+  "lastUpdated": {
+   "≤1d": 58,
+   "1–7d": 0,
+   "7–30d": 0,
+   "30–90d": 0,
+   ">90d": 0,
+   "none": 0
+  },
+  "lastUpdatedRange": {
+   "min": "2026-10-21T11:47:46.104Z",
+   "max": "2026-10-21T11:47:54.911Z"
+  }
+ },
+ "listing": {
+  "withDescription": 58,
+  "medianDescriptionLength": 55,
+  "descriptionOver300": 0,
+  "withTags": 0,
+  "withServiceName": 58,
+  "withBazaarExtension": 0,
+  "withInputSchema": 0
+ },
+ "topHostsByCount": [
+  {
+   "host": "kiviac.com",
+   "listings": 10,
+   "metric": 10,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "moderntunics.com",
+   "listings": 10,
+   "metric": 10,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "paprikaspice.page",
+   "listings": 10,
+   "metric": 10,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "professionalwrestlingusa.com",
+   "listings": 10,
+   "metric": 10,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.02
+  },
+  {
+   "host": "www.bettors.club",
+   "listings": 10,
+   "metric": 10,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  },
+  {
+   "host": "api.sportstatsapi.com",
+   "listings": 8,
+   "metric": 8,
+   "payers30d": null,
+   "calls30d": null,
+   "revenue30d": null,
+   "medianPrice": 0.01
+  }
+ ],
+ "categories": {
+  "segment": "all listings",
+  "total": 58,
+  "buckets": [
+   {
+    "category": "Other / unclassified",
+    "resources": 57,
+    "hosts": 6,
+    "leaders": [
+     "moderntunics.com",
+     "paprikaspice.page",
+     "professionalwrestlingusa.com"
+    ]
+   },
+   {
+    "category": "Developer tools / infra",
+    "resources": 1,
+    "hosts": 1,
+    "leaders": [
+     "kiviac.com"
+    ]
+   }
+  ]
+ },
+ "extras": {
+  "site": {
+   "https://kiviac.com": 10,
+   "https://moderntunics.com": 10,
+   "https://paprikaspice.page": 10,
+   "https://professionalwrestlingusa.com": 10,
+   "https://www.bettors.club": 10,
+   "https://api.sportstatsapi.com": 8
+  }
+ },
+ "samples": {
+  "activeDescriptions": [
+   {
+    "resource": "https://kiviac.com/2026/10/20/new-ski-brand-spotlight/",
+    "host": "kiviac.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "KIVIAC",
+    "description": "New Ski Brand Spotlight &#8211;"
+   },
+   {
+    "resource": "https://kiviac.com/2026/10/19/podcasting-lessons-and-tales-from-thrasher-with-schmitty/",
+    "host": "kiviac.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "KIVIAC",
+    "description": "Podcasting Lessons and Tales from Thrasher with Schmitty"
+   },
+   {
+    "resource": "https://kiviac.com/2026/10/15/alomejor-skateboard-trucks-aluminum-and-metal-alloy-lightweight-5-9-inch-integrated-design-fast-reaction-set-of-2/",
+    "host": "kiviac.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "KIVIAC",
+    "description": "Alomejor Skateboard Trucks, Aluminum and Metal Alloy, Lightweight, 5.9 Inch, Integrated Design, Fast Reaction, Set of 2"
+   },
+   {
+    "resource": "https://moderntunics.com/download-shoes-hats-and-fashion-accessories-a-pictorial-archive-1850-1940-dover-pictorial-ar-pdf/",
+    "host": "moderntunics.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "Modern Tunics",
+    "description": "Download Shoes, Hats and Fashion Accessories: A Pictorial Archive, 1850-1940 (Dover Pictorial Ar PDF"
+   },
+   {
+    "resource": "https://moderntunics.com/one-centuries-womens-dress-fashion-in-the-world-1910-2010/",
+    "host": "moderntunics.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "Modern Tunics",
+    "description": "ONE CENTURIES WOMEN&#39;S DRESS FASHION IN THE WORLD 1910-2010"
+   },
+   {
+    "resource": "https://moderntunics.com/1780s-dressing-the-different-social-classes-english-fashion/",
+    "host": "moderntunics.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "Modern Tunics",
+    "description": "1780s dressing the different social classes, english fashion"
+   },
+   {
+    "resource": "https://paprikaspice.page/turkish-pasta-protein-prep-pots-easynutrition/",
+    "host": "paprikaspice.page",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "Paprika Spice",
+    "description": "Turkish Pasta Protein Prep Pots #easynutrition"
+   },
+   {
+    "resource": "https://paprikaspice.page/creamy-paprika-chicken-recipe-easy-restaurant-style-chicken-superchef/",
+    "host": "paprikaspice.page",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "Paprika Spice",
+    "description": "Creamy Paprika Chicken Recipe | Easy Restaurant Style Chicken | SuperChef"
+   },
+   {
+    "resource": "https://professionalwrestlingusa.com/dutch-mantell-on-jeff-jarretts-emotional-promo-aew-collision/",
+    "host": "professionalwrestlingusa.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "Professional Wrestling USA",
+    "description": "Dutch Mantell on Jeff Jarrett&#39;s Emotional Promo | AEW Collision"
+   },
+   {
+    "resource": "https://professionalwrestlingusa.com/cody-rhodes-kicks-off-raw-as-undisputed-wwe-universal-champion-raw-highlights-april-8-2024/",
+    "host": "professionalwrestlingusa.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "Professional Wrestling USA",
+    "description": "Cody Rhodes kicks off Raw as Undisputed WWE Universal Champion: Raw highlights, April 8, 2024"
+   },
+   {
+    "resource": "https://professionalwrestlingusa.com/russian-wrestling-workout-murad-nukhkadiev-wrestling-training-2/",
+    "host": "professionalwrestlingusa.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.02,
+    "lastCalledAt": null,
+    "serviceName": "Professional Wrestling USA",
+    "description": "RUSSIAN WRESTLING WORKOUT Murad Nukhkadiev &#8211; Wrestling training #2"
+   },
+   {
+    "resource": "https://www.bettors.club/wp-json/bettors-p2flux/v1/picks/1425261",
+    "host": "www.bettors.club",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "Bettors.Club",
+    "description": "Navbahor Namangan vs Gazalkent — public prediction 1425261"
+   },
+   {
+    "resource": "https://www.bettors.club/wp-json/bettors-p2flux/v1/picks/1425256",
+    "host": "www.bettors.club",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "Bettors.Club",
+    "description": "Nordsjaelland vs CSKA Sofia — public prediction 1425256"
+   },
+   {
+    "resource": "https://api.sportstatsapi.com/api/v1/soccer/matches",
+    "host": "api.sportstatsapi.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "SportStatsAPI",
+    "description": "Today's soccer matches"
+   },
+   {
+    "resource": "https://api.sportstatsapi.com/api/v1/basketball/matches",
+    "host": "api.sportstatsapi.com",
+    "payers30d": null,
+    "calls30d": null,
+    "priceUsd": 0.01,
+    "lastCalledAt": null,
+    "serviceName": "SportStatsAPI",
+    "description": "Today's basketball games"
+   }
+  ],
+  "inactiveDescriptions": []
+ }
+}

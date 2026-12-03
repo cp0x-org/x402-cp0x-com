@@ -353,26 +353,38 @@ function formatDate(iso: string): string {
     font-style: italic;
   }
 
-  :deep(.table-wrap),
-  :deep(table) {
-    display: block;
+  // Tables wrap their cell text and span the column; the wrapper scrolls only
+  // when a table cannot shrink to the viewport (many columns on a phone).
+  :deep(.table-wrap) {
     max-width: 100%;
     overflow-x: auto;
+    margin: 0 0 20px;
   }
 
   :deep(table) {
+    width: 100%;
     border-collapse: collapse;
-    margin: 0 0 20px;
+    margin: 0;
     font-size: 14px;
-    white-space: nowrap;
+    white-space: normal;
   }
 
   :deep(th),
   :deep(td) {
     border: 1px solid $border-color;
-    padding: 9px 14px;
+    padding: 8px 12px;
     text-align: left;
     vertical-align: top;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+
+  :deep(td code) {
+    overflow-wrap: anywhere;
+  }
+
+  :deep(td.num) {
+    white-space: nowrap;
   }
 
   :deep(th) {
