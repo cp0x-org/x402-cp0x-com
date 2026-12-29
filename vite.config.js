@@ -41,7 +41,7 @@ export default defineConfig(({ mode }) => {
     define: {
       __HASH_ROUTER__: JSON.stringify(isIpfs),
     },
-    plugins: [vue(), ...(isIpfs ? [ipfsHtmlPlugin(), viteSingleFile()] : [])],
+    plugins: [vue({ template: { compilerOptions: { isCustomElement: (tag) => tag === 'cp0x-site-menu' } } }), ...(isIpfs ? [ipfsHtmlPlugin(), viteSingleFile()] : [])],
     build: isIpfs
       ? {
           // Inline every asset (images, fonts) as a base64 data URI.

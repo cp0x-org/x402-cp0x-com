@@ -11,6 +11,7 @@
     "preview:ipfs": "vite preview --outDir dist-ipfs"
   },
   "dependencies": {
+    "@cp0x/site-menu": "https://codeload.github.com/cp0x-org/cp0x-site-menu/tar.gz/refs/tags/v0.2.0",
     "@tabler/icons-vue": "^3.35.0",
     "highlight.js": "^11.11.1",
     "markdown-it": "^14.2.0",
