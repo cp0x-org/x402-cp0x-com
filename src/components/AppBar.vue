@@ -1,6 +1,6 @@
 <template>
   <header class="main-toolbar">
-    <div class="container p-relative flex-1">
+    <div class="container flex-1">
       <div class="flex align-center">
         <router-link to="/" class="logo-wrapper flex align-center">
           <Logo />
@@ -13,10 +13,8 @@
         </div>
         <div class="desktop-menu flex-1 flex align-center justify-between">
           <div class="flex"></div>
-          <div class="product-links flex align-center">
-            <a href="https://cp0x.com/" target="_blank" rel="noopener" class="product-link">cp0x</a>
-            <a href="https://pi.cp0x.com/" target="_blank" rel="noopener" class="product-link">Permissionless Interfaces</a>
-          </div>
+          <!-- The top menu of cp0x.com, the same in every cp0x site: cp0x, Permissionless Interfaces, More. -->
+          <cp0x-site-menu compact class="site-menu" />
         </div>
         <div class="mobile-menu">
           <div
@@ -50,6 +48,8 @@
 <script setup lang="ts">
 import { ref, watch, onUnmounted } from 'vue';
 import Logo from '@/components/Logo.vue';
+// Registers <cp0x-site-menu>.
+import '@cp0x/site-menu';
 
 const menuOpen = ref(false);
 
@@ -111,8 +111,11 @@ onUnmounted(() => {
   }
 }
 
-.p-relative {
-  position: relative;
+// As tall as the toolbar, so the pointer goes from "More" down to the panel without leaving the menu.
+// The panel hangs under the toolbar across the page: nothing between the two is a positioned box.
+.site-menu {
+  height: 90px;
+  --cp0x-menu-header-h: 90px;
 }
 
 .flex { display: flex; }
